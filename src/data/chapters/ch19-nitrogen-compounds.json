@@ -1,0 +1,559 @@
+{
+  "id": "ch19",
+  "chapterNumber": 19,
+  "slug": "ch19-nitrogen-compounds",
+  "title": "第十九章 含氮有机化合物",
+  "sourceFile": "9-第十九章 含氮有机化合物.pdf",
+  "totalPages": 42,
+  "highFreqSummary": [
+    "胺的分类与命名：按氨分子中氢被取代数目分为伯(1°)、仲(2°)、叔(3°)胺，含 N+ 离子分为铵盐、季铵盐(R4N+X-)与季铵碱(R4N+OH-)；注意叔丁醇为 3° 醇，而叔丁胺为 1° 胺（第 2–3、7 页）。",
+    "水溶液中胺的碱性总顺序：季铵碱 > 脂肪仲胺 > 脂肪伯胺、脂肪叔胺 > 氨 > 芳胺（> 酰胺 > 酰亚胺）；受电子效应、溶剂化效应和空间效应综合影响（甲胺系列：二甲胺 > 甲胺 > 三甲胺）（第 15–20 页）。",
+    "伯、仲、叔胺的三大核心鉴别与反应：酰化反应（仅伯/仲胺生成中性酰胺，可用于保护苯胺氨基）、兴斯堡(Hinsberg)反应（苯磺酰氯+NaOH，伯胺沉淀溶解、仲胺沉淀不溶、叔胺不反应溶于酸）、与亚硝酸反应（脂肪伯胺定量放 N2，芳香伯胺 0–5℃ 重氮化，仲胺生成黄色 N-亚硝基胺，芳香叔胺生成对位 C-亚硝基胺）（第 21–29 页）。",
+    "芳胺亲电取代：苯胺氨基对苯环强致活，无需催化剂即与 3Br2 生成 2,4,6-三溴苯胺白色沉淀，可用于苯胺鉴别与定量分析（第 30 页）。",
+    "酰胺与尿素衍生物：酰胺因类 p-π 共轭呈近中性，酰亚胺呈一定酸性；尿素可与亚硝酸定量放 N2，150–160℃ 加热失氨生成缩二脲，在碱性极稀 CuSO4 中呈紫红色（含两个及以上酰胺键/肽键者均呈阳性）；磺胺类药物 N-4 游离氨基为抑菌必需（第 33–42 页）。"
+  ],
+  "sections": [
+    {
+      "id": "ch19-sec-01",
+      "title": "一、胺的分类、命名、立体结构与物理性质",
+      "overview": "区分伯/仲/叔胺与铵盐/季铵类化合物，掌握“氨、胺、铵”用字规范、N-取代命名、氮原子快速翻转及氢键对沸点水溶性的影响。",
+      "sourcePages": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14],
+      "points": [
+        {
+          "id": "ch19-kp-01",
+          "title": "胺的分类、“氨/胺/铵”规范与系统命名",
+          "summary": "胺是氨(NH3)分子中氢原子被烃基取代的衍生物，按取代氢原子数分为伯胺(1°)、仲胺(2°)、叔胺(3°)，另有一元/二元/多元胺与脂肪/芳香胺之分。",
+          "keyRules": [
+            "伯、仲、叔胺判定依据为氮上连接的烃基数而非碳原子级别：叔丁醇是 3° 醇，而叔丁胺 (CH3)3CNH2 是伯胺(1° 胺)（第 3 页）。",
+            "区分铵盐与季铵盐：(CH3)3NH+Cl- 是铵盐（氯化三甲基铵）而非季铵盐；季铵盐通式为 R4N+X-，季铵碱通式为 R4N+OH-（第 3、6 页）。",
+            "“氨、胺、铵”含义区分：氨气及基（氨基、氨叉基、氨爪基）用“氨”；NH3 的烃基衍生物（有机胺）用“胺”；铵盐（碱）或季铵类（含 N+）用“铵”（第 7 页）。",
+            "命名规则：简单胺以“某胺”称呼（乙胺、二甲胺、苯胺、苄胺）；较复杂脂肪仲/叔胺作为 N-取代衍生物（如 3-甲基戊-2-胺、4,N-二甲基己-2-胺）；芳香仲/叔胺以芳胺为母体并在烃基前加“N-”（如 N-甲基苯胺、N,N-二甲基苯胺、N-乙基-N-甲基苯胺）（第 4–5 页）。"
+          ],
+          "highlights": [
+            { "phrase": "叔丁胺 (CH3)3CNH2 是伯胺(1° 胺)", "hint": "按氮上取代基数分类，非按 α-碳分类" },
+            { "phrase": "(CH3)3NH+Cl- 是铵盐（氯化三甲基铵）而非季铵盐", "hint": "季铵盐必须为 R4N+X-" },
+            { "phrase": "芳香仲/叔胺以芳胺为母体并在烃基前加“N-”", "hint": "N-甲基苯胺、N,N-二甲基苯胺" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "CCN", "label": "乙胺（伯胺）", "caption": "第 4 页" },
+            { "kind": "smiles", "smiles": "CNC", "label": "二甲胺（仲胺）", "caption": "第 4 页" },
+            { "kind": "smiles", "smiles": "CC(C)(C)N", "label": "叔丁胺（伯胺）", "caption": "第 3 页" },
+            { "kind": "smiles", "smiles": "Nc1ccccc1", "label": "苯胺", "caption": "第 4 页" },
+            { "kind": "smiles", "smiles": "NCc1ccccc1", "label": "苄胺", "caption": "第 4 页" },
+            { "kind": "smiles", "smiles": "CNc1ccccc1", "label": "N-甲基苯胺", "caption": "第 5 页" },
+            { "kind": "smiles", "smiles": "CN(C)c1ccccc1", "label": "N,N-二甲基苯胺", "caption": "第 5 页" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [2, 3, 4, 5, 6, 7]
+        },
+        {
+          "id": "ch19-kp-02",
+          "title": "胺的杂化结构、手性翻转与物理性质",
+          "summary": "胺分子中氮原子为 sp3 不等性杂化（棱锥形结构），孤对电子决定了胺的碱性和亲核性；分子间氢键影响沸点与水溶性。",
+          "keyRules": [
+            "苯胺的氨基中，N 原子所在轨道与苯环上的 p 轨道虽不完全平行，但仍可与苯环形成类似的共轭（降低氮上电子云密度，致活苯环）（第 9 页）。",
+            "手性与氮翻转：氮连有 3 个不同基团的胺理论上为手性分子，但室温下氮以 10^3~10^5/s 速率快速翻转，孤电子对不能固定构型，从未拆分出对映体；若环状结构阻碍氮通过平面过渡态转化（如 Troger 氏碱），或季铵盐中心 N 连有四个不同基团，则可拆分为左旋体和右旋体（第 10–12 页）。",
+            "沸点规律：伯胺和仲胺能形成分子间氢键（N-H…N），沸点比烷烃高，但因 N-H…N 比 O-H…O 弱而低于醇或羧酸；叔胺氮上无氢，不能形成分子间氢键，故同碳数下沸点：伯胺和仲胺 > 叔胺（第 13 页）。",
+            "水溶性与毒性：6 个碳以下的低级胺因氨基能与水形成氢键而易溶于水；芳香胺具毒性（苯胺吸入或食入 0.25 mg 即中毒，联苯胺和 β-萘胺有致癌作用）（第 14 页）。"
+          ],
+          "highlights": [
+            { "phrase": "室温下氮以 10^3~10^5/s 速率快速翻转，孤电子对不能固定构型", "hint": "一般叔胺无法拆分对映体" },
+            { "phrase": "季铵盐中心 N 连有四个不同基团，则可拆分为左旋体和右旋体", "hint": "无孤电子对翻转障碍" },
+            { "phrase": "同碳数下沸点：伯胺和仲胺 > 叔胺", "hint": "叔胺不能形成分子间氢键" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "Nc1ccc(-c2ccc(N)cc2)cc1", "label": "联苯胺（致癌芳胺）", "caption": "第 14 页" },
+            { "kind": "smiles", "smiles": "Nc1ccc2ccccc2c1", "label": "β-萘胺（致癌芳胺）", "caption": "第 14 页" }
+          ],
+          "examFrequency": "medium",
+          "sourcePages": [8, 9, 10, 11, 12, 13, 14]
+        }
+      ]
+    },
+    {
+      "id": "ch19-sec-02",
+      "title": "二、胺的化学性质：碱性、酰化、兴斯堡与亚硝酸反应",
+      "overview": "掌握水溶液中胺碱性的三大影响因素及总排序，以及酰化、兴斯堡、亚硝酸、溴代反应在伯仲叔胺鉴别与有机合成保护中的应用。",
+      "sourcePages": [15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30],
+      "points": [
+        {
+          "id": "ch19-kp-03",
+          "title": "胺的碱性强弱与影响因素",
+          "summary": "胺的碱性强弱取决于氮原子上电子云密度，在水溶液中由电子效应、溶剂化效应和空间效应共同决定。",
+          "keyRules": [
+            "三种单因素对脂肪胺碱性的影响：电子效应（斥电子基越多碱性越强：叔 > 仲 > 伯）；溶剂化效应（氮上氢越多，与水形成氢键越多，铵正离子越稳定：伯 > 仲 > 叔）；空间效应（烷基越多越大位阻越大：伯 > 仲 > 叔）（第 17–18 页）。",
+            "水溶液中综合排序：脂肪仲胺最强，脂肪伯胺和脂肪叔胺次之（甲胺系列：二甲胺 > 甲胺 > 三甲胺）（第 19 页）。",
+            "不同类型含氮化合物碱性总顺序：季铵碱 > 脂肪仲胺 > 脂肪伯胺、脂肪叔胺 > 氨 > 芳胺（> 酰胺 > 酰亚胺）（第 16、19 页）。",
+            "取代基影响：氮上连吸电子基（如 -Cl、-NO2）使电子云密度下降、碱性减弱；供电子基（如 -CH3、对位 -OH 等）使碱性增强（第 20 页）。"
+          ],
+          "highlights": [
+            { "phrase": "季铵碱 > 脂肪仲胺 > 脂肪伯胺、脂肪叔胺 > 氨 > 芳胺", "hint": "水溶液碱性总顺序" },
+            { "phrase": "二甲胺 > 甲胺 > 三甲胺", "hint": "甲胺系列碱性顺序" },
+            { "phrase": "电子效应、溶剂化效应和空间效应", "hint": "影响脂肪胺水溶液碱性的三大因素" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "CNC", "label": "二甲胺", "caption": "甲胺系中碱性最强，第 19 页" },
+            { "kind": "smiles", "smiles": "CN", "label": "甲胺", "caption": "第 19 页" },
+            { "kind": "smiles", "smiles": "CN(C)C", "label": "三甲胺", "caption": "溶剂化与空间位阻不利，第 19 页" },
+            { "kind": "smiles", "smiles": "Cc1ccc(N)cc1", "label": "对甲基苯胺", "caption": "供电子基增强碱性，第 20 页" },
+            { "kind": "smiles", "smiles": "Nc1ccc([N+](=O)[O-])cc1", "label": "对硝基苯胺", "caption": "强吸电子基显著降低碱性，第 20 页" }
+          ],
+          "courseExamples": [
+            {
+              "title": "第 20 页碱性大小比较练习",
+              "prompt": "比较 CH3NH2 与 ClCH2NH2 的碱性强弱，并说明取代苯胺的碱性变化规律。",
+              "answer": "CH3NH2 > ClCH2NH2（氯原子为吸电子诱导基，降低氮上电子云密度使碱性减弱）；芳香胺中苯环连吸电子基（-NO2、-Cl 等）时碱性弱于苯胺（如 2,4-二硝基苯胺 < 对硝基苯胺 < 对氯苯胺 < 苯胺），连供电子基（-CH3 等）时碱性增强。",
+              "sourcePage": 20
+            }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [15, 16, 17, 18, 19, 20]
+        },
+        {
+          "id": "ch19-kp-04",
+          "title": "胺的酰化反应（氨基保护）与兴斯堡（Hinsberg）反应",
+          "summary": "伯、仲胺可发生酰化及苯磺酰化反应，叔胺因氮上无氢不反应；兴斯堡反应常用于分离鉴别伯、仲、叔胺。",
+          "keyRules": [
+            "酰化反应：伯、仲胺与酰卤或酸酐反应生成中性、具有固定熔点的酰胺晶体（可区分伯、仲胺），叔胺氮上无氢不反应（第 21–22 页）。",
+            "氨基保护应用：苯胺先用 CH3COCl 乙酰化生成乙酰苯胺，既防止苯胺被硝酸氧化又适当降低苯环活性（控制一取代），随后经 HNO3/H2SO4 硝化并在酸性条件下水解，即可得到对硝基苯胺（第 22–23 页）。",
+            "兴斯堡(Hinsberg)反应（苯磺酰氯 + NaOH）：伯胺生成白色苯磺酰胺沉淀，因氮上留有氢具酸性可溶于 NaOH 溶液；仲胺生成白色沉淀但不溶于 NaOH 溶液；叔胺不与苯磺酰氯反应（可溶于酸）（第 24 页）。"
+          ],
+          "highlights": [
+            { "phrase": "伯、仲胺与酰卤或酸酐反应生成中性、具有固定熔点的酰胺晶体", "hint": "叔胺氮上无氢不反应" },
+            { "phrase": "伯胺生成白色苯磺酰胺沉淀，因氮上留有氢具酸性可溶于 NaOH 溶液", "hint": "兴斯堡反应鉴别伯胺关键现象" },
+            { "phrase": "仲胺生成白色沉淀但不溶于 NaOH 溶液", "hint": "兴斯堡反应鉴别仲胺" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "CC(=O)Nc1ccccc1", "label": "乙酰苯胺（保护基产物）", "caption": "第 23 页" },
+            { "kind": "smiles", "smiles": "O=S(=O)(Cl)c1ccccc1", "label": "苯磺酰氯（兴斯堡试剂）", "caption": "第 24 页" },
+            { "kind": "smiles", "smiles": "O=S(=O)(Nc1ccccc1)c1ccccc1", "label": "N-苯基苯磺酰胺（溶于 NaOH）", "caption": "第 24 页" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [21, 22, 23, 24]
+        },
+        {
+          "id": "ch19-kp-05",
+          "title": "胺与亚硝酸反应及芳胺的溴代反应",
+          "summary": "亚硝酸很不稳定（临用时由 NaNO2 + HCl 配制），伯、仲、叔胺及脂肪/芳香胺与亚硝酸反应现象截然不同。",
+          "keyRules": [
+            "脂肪伯胺：在酸性条件下与 HNO2 反应定量放出 N2（可用于测定伯胺含量），生成醇、烯烃等混合物（第 25 页）。",
+            "芳香伯胺：在低温（0–5℃）和强酸存在下与 NaNO2/HCl 发生重氮化反应生成芳香族重氮盐（如氯化重氮苯），低温较稳定，>5℃ 遇热分解放出 N2 并生成酚（第 26 页）。",
+            "仲胺（脂肪仲胺和芳香仲胺）：与 HNO2 作用生成难溶于水的黄色油状物或固体 N-亚硝基胺（较强致癌物质）（第 27 页）。",
+            "叔胺：芳香叔胺发生苯环对位（对位受阻则邻位）亲电取代生成 C-亚硝基胺；脂肪叔胺只生成不稳定的亚硝酸盐，碱处理又重新得到游离叔胺（第 28–29 页）。",
+            "芳胺溴代：苯胺氨基强致活苯环，与 3Br2 反应直接生成 2,4,6-三溴苯胺白色沉淀，可用于苯胺的鉴别和定量分析（第 30 页）。"
+          ],
+          "highlights": [
+            { "phrase": "低温（0–5℃）和强酸存在下与 NaNO2/HCl 发生重氮化反应生成芳香族重氮盐", "hint": ">5℃ 分解生成酚并放出 N2" },
+            { "phrase": "生成难溶于水的黄色油状物或固体 N-亚硝基胺", "hint": "仲胺特征现象（强致癌物）" },
+            { "phrase": "芳香叔胺发生苯环对位（对位受阻则邻位）亲电取代生成 C-亚硝基胺", "hint": "脂肪叔胺仅成不稳定盐" },
+            { "phrase": "2,4,6-三溴苯胺白色沉淀", "hint": "苯胺 + 3Br2 鉴别与定量" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "CCN(CC)N=O", "label": "N-亚硝基二乙胺", "caption": "第 27 页" },
+            { "kind": "smiles", "smiles": "CN(N=O)c1ccccc1", "label": "N-甲基-N-亚硝基苯胺", "caption": "第 27 页" },
+            { "kind": "smiles", "smiles": "CN(C)c1ccc(N=O)cc1", "label": "对亚硝基-N,N-二甲基苯胺", "caption": "第 28 页" },
+            { "kind": "smiles", "smiles": "Nc1c(Br)cc(Br)cc1Br", "label": "2,4,6-三溴苯胺（白色沉淀）", "caption": "第 30 页" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [25, 26, 27, 28, 29, 30]
+        }
+      ]
+    },
+    {
+      "id": "ch19-sec-03",
+      "title": "三、酰胺及重要含氮衍生物（尿素、缩二脲、丙二酰脲、胍、磺胺）",
+      "overview": "掌握酰胺的类 p-π 共轭近中性与酰亚胺酸性，尿素的水解与缩二脲反应，以及磺胺类药物的构效关系。",
+      "sourcePages": [31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42],
+      "points": [
+        {
+          "id": "ch19-kp-06",
+          "title": "酰胺的结构、命名、酸碱性与水解",
+          "summary": "酰胺中氮的孤对电子与羰基形成类 p-π 共轭体系，碱性极弱呈近中性，而酰亚胺显一定酸性。",
+          "keyRules": [
+            "命名：简单酰胺在酰基名后加“胺”字（如乙酰胺、苯甲酰胺）；氮原子上连有取代基时冠以“N-”或“N,N-”（如 N-甲基苯甲酰胺、N,N-二甲基甲酰胺）（第 31–32 页）。",
+            "酸碱性：酰胺因类 p-π 共轭为近中性化合物；酰亚胺分子中氮原子受两个酰基影响使 N-H 键极性加大，显一定酸性，能与碱成盐（第 33–34 页）。",
+            "水解反应：酰胺属于羧酸衍生物，一般水解较慢，在酸或碱条件下并加热可加速水解（第 35 页）。"
+          ],
+          "highlights": [
+            { "phrase": "酰胺因类 p-π 共轭为近中性化合物", "hint": "碱性远弱于胺" },
+            { "phrase": "酰亚胺分子中氮原子受两个酰基影响使 N-H 键极性加大，显一定酸性，能与碱成盐", "hint": "与酰胺近中性区分" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "CC(=O)N", "label": "乙酰胺", "caption": "第 31 页" },
+            { "kind": "smiles", "smiles": "NC(=O)c1ccccc1", "label": "苯甲酰胺", "caption": "第 31 页" },
+            { "kind": "smiles", "smiles": "CNC(=O)c1ccccc1", "label": "N-甲基苯甲酰胺", "caption": "第 32 页" },
+            { "kind": "smiles", "smiles": "CN(C)C=O", "label": "N,N-二甲基甲酰胺", "caption": "第 32 页" }
+          ],
+          "examFrequency": "medium",
+          "sourcePages": [31, 32, 33, 34, 35]
+        },
+        {
+          "id": "ch19-kp-07",
+          "title": "尿素、缩二脲反应、丙二酰脲、胍与磺胺类药物",
+          "summary": "尿素可视为碳酸的二酰胺，其缩二脲反应是检验两个及以上肽键（酰胺键）的重要显色反应。",
+          "keyRules": [
+            "尿素（脲）性质：具弱碱性，水溶液不使石蕊变色，只能与强酸成盐（硝酸盐和草酸盐难溶于水易结晶，借此可从尿中提取尿素）；在酸、碱或脲酶作用下水解；可与亚硝酸像伯胺一样放出 N2（测 N2 体积可定量测定尿中尿素含量）（第 36–37 页）。",
+            "缩二脲反应：固体尿素缓慢加热至 150–160℃，两分子失一分子氨生成缩二脲；缩二脲难溶于水、易溶于碱，在碱性溶液中与极稀 CuSO4 溶液作用产生紫红色；凡分子中含两个或两个以上酰胺键(肽键)的化合物（如多肽和蛋白质）都能发生缩二脲反应（第 38 页）。",
+            "丙二酰脲与胍：丙二酰脲由尿素和丙二酰氯/丙二酸酯缩合生成，存在酮式-烯醇式互变异构；胍（亚氨基脲）易溶于水且具强碱性，在空气中能吸收 CO2 生成碳酸盐（第 39–40 页）。",
+            "磺胺类药物构效关系：N-4 上的游离氨基对于发挥抑菌作用是必要的（若 N-4 被取代后不能在体内恢复成游离氨基则抑菌减弱或丧失）；N-1 上的氢被杂环等基团取代能增强抑菌作用（如磺胺嘧啶 SD、磺胺对甲氧嘧啶 SMD、新诺明 SMZ、琥珀酰磺胺噻唑 SST）（第 41–42 页）。"
+          ],
+          "highlights": [
+            { "phrase": "硝酸盐和草酸盐难溶于水易结晶，借此可从尿中提取尿素", "hint": "尿素弱碱性成盐应用" },
+            { "phrase": "含两个或两个以上酰胺键(肽键)的化合物（如多肽和蛋白质）都能发生缩二脲反应", "hint": "碱性稀 CuSO4 显紫红色" },
+            { "phrase": "N-4 上的游离氨基对于发挥抑菌作用是必要的", "hint": "磺胺类药物构效关系" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "NC(N)=O", "label": "尿素（脲）", "caption": "第 36 页" },
+            { "kind": "smiles", "smiles": "NC(=O)NC(N)=O", "label": "缩二脲", "caption": "第 38 页" },
+            { "kind": "smiles", "smiles": "O=C1CC(=O)NC(=O)N1", "label": "丙二酰脲（酮式）", "caption": "第 39 页" },
+            { "kind": "smiles", "smiles": "NC(N)=N", "label": "胍（亚氨基脲）", "caption": "第 40 页" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [36, 37, 38, 39, 40, 41, 42]
+        }
+      ]
+    }
+  ],
+  "reactions": [
+    {
+      "id": "ch19-rxn-01",
+      "chapterId": "ch19",
+      "name": "苯胺的乙酰化保护、硝化与水解（对硝基苯胺合成）",
+      "substrates": [
+        { "kind": "smiles", "smiles": "Nc1ccccc1", "label": "苯胺", "formula": "C6H5NH2" }
+      ],
+      "reagentsAbove": "1)\\ \\text{CH}_3\\text{COCl} \\quad 2)\\ \\text{HNO}_3/\\text{H}_2\\text{SO}_4 \\quad 3)\\ \\text{H}^+,\\ \\text{H}_2\\text{O}",
+      "conditionsBelow": "\\text{先保护氨基，硝化后再水解除去乙酰基}",
+      "products": [
+        { "kind": "smiles", "smiles": "CC(=O)Nc1ccccc1", "label": "中间体：乙酰苯胺" },
+        { "kind": "smiles", "smiles": "Nc1ccc([N+](=O)[O-])cc1", "label": "终产物：对硝基苯胺" }
+      ],
+      "selectivityHint": "酰化保护氨基既可避免苯胺被混酸氧化，又能适当降低苯环反应活性以利单取代对位硝化。",
+      "mechanismNote": "伯胺与酰氯发生酰化生成乙酰苯胺，硝基主要进入乙酰氨基对位，最后在酸性水溶液水解恢复氨基（第 21–23 页）。",
+      "examTrap": "若不保护氨基直接硝化苯胺，强氧化性的 HNO3 会氧化氨基或导致多取代/成盐钝化。",
+      "tags": ["酰化反应", "氨基保护", "对硝基苯胺"],
+      "sourcePages": [21, 22, 23]
+    },
+    {
+      "id": "ch19-rxn-02",
+      "chapterId": "ch19",
+      "name": "兴斯堡（Hinsberg）反应（鉴别伯、仲、叔胺）",
+      "substrates": [
+        { "kind": "smiles", "smiles": "CCN", "label": "伯胺示例：乙胺" },
+        { "kind": "smiles", "smiles": "O=S(=O)(Cl)c1ccccc1", "label": "苯磺酰氯" }
+      ],
+      "reagentsAbove": "\\text{NaOH}",
+      "conditionsBelow": "\\text{水相}",
+      "products": [
+        { "kind": "smiles", "smiles": "CCNS(=O)(=O)c1ccccc1", "label": "N-乙基苯磺酰胺（白色沉淀，继而溶于 NaOH）" }
+      ],
+      "selectivityHint": "伯胺生成白色沉淀且溶于 NaOH 溶液；仲胺生成白色沉淀但不溶于 NaOH；叔胺不与苯磺酰氯反应（可溶于酸）。",
+      "mechanismNote": "伯胺产物氮上仍有一个氢原子，受强吸电子磺酰基影响呈酸性，可与 NaOH 成盐溶解；仲胺产物氮上无氢，故不溶（第 24 页）。",
+      "examTrap": "兴斯堡反应只能用含氢的伯/仲胺形成磺酰胺，叔胺氮上无活泼氢不生成磺酰胺。",
+      "tags": ["鉴别反应", "兴斯堡反应", "伯仲叔胺区分"],
+      "sourcePages": [24]
+    },
+    {
+      "id": "ch19-rxn-03",
+      "chapterId": "ch19",
+      "name": "芳香伯胺重氮化反应及重氮盐热分解",
+      "substrates": [
+        { "kind": "smiles", "smiles": "Nc1ccccc1", "label": "芳香伯胺：苯胺" }
+      ],
+      "reagentsAbove": "\\text{NaNO}_2 + \\text{HCl}",
+      "conditionsBelow": "0\\text{--}5^\\circ\\text{C}\\ (\\text{重氮化})；>5^\\circ\\text{C}\\ (\\text{分解})",
+      "products": [
+        { "kind": "smiles", "smiles": "[N+]#Nc1ccccc1.[Cl-]", "label": "氯化重氮苯（0–5℃）" },
+        { "kind": "smiles", "smiles": "Oc1ccccc1", "label": "苯酚 (+ N2↑，>5℃ 热分解)" }
+      ],
+      "selectivityHint": "低温 0–5℃ 稳定生成芳香族重氮盐；温度高于 5℃ 时遇热分解放出 N2 并生成酚。",
+      "mechanismNote": "脂肪伯胺与 HNO2 在酸中直接定量放出 N2 生成醇、烯烃混合物；而芳香伯胺因芳环稳定重氮正离子，低温可生成重氮盐（第 25–26 页）。",
+      "examTrap": "重氮化必须严格控温 0–5℃ 与强酸环境，且脂肪伯胺不能生成稳定重氮盐而是直接冒氮气泡。",
+      "tags": ["重氮化", "亚硝酸", "伯胺鉴别"],
+      "sourcePages": [25, 26]
+    },
+    {
+      "id": "ch19-rxn-04",
+      "chapterId": "ch19",
+      "name": "仲胺与亚硝酸生成 N-亚硝基胺",
+      "substrates": [
+        { "kind": "smiles", "smiles": "CNc1ccccc1", "label": "芳香仲胺：N-甲基苯胺" }
+      ],
+      "reagentsAbove": "\\text{NaNO}_2 + \\text{HCl}",
+      "conditionsBelow": "\\text{酸性条件}",
+      "products": [
+        { "kind": "smiles", "smiles": "CN(N=O)c1ccccc1", "label": "N-甲基-N-亚硝基苯胺（黄色油状物或固体）" }
+      ],
+      "selectivityHint": "无论脂肪仲胺还是芳香仲胺，与亚硝酸作用均生成难溶于水的黄色油状物或固体 N-亚硝基胺。",
+      "mechanismNote": "亚硝酸生成的亚硝酰正离子进攻仲胺氮原子脱质子得 N-亚硝基胺；该类化合物为强致癌物质（第 27 页）。",
+      "examTrap": "注意区分仲胺生成的 N-亚硝基胺（黄色不溶物）与芳香叔胺生成的对位 C-亚硝基胺（第 27–28 页）。",
+      "tags": ["亚硝酸", "仲胺鉴别", "N-亚硝基胺"],
+      "sourcePages": [27, 28, 29]
+    },
+    {
+      "id": "ch19-rxn-05",
+      "chapterId": "ch19",
+      "name": "苯胺与溴水的亲电三溴代反应",
+      "substrates": [
+        { "kind": "smiles", "smiles": "Nc1ccccc1", "label": "苯胺" }
+      ],
+      "reagentsAbove": "3\\ \\text{Br}_2",
+      "conditionsBelow": "\\text{水溶液}",
+      "products": [
+        { "kind": "smiles", "smiles": "Nc1c(Br)cc(Br)cc1Br", "label": "2,4,6-三溴苯胺（白色沉淀 + 3HBr）" }
+      ],
+      "selectivityHint": "反应迅速生成 2,4,6-三溴苯胺白色沉淀，难以停留在一卤代物阶段。",
+      "mechanismNote": "芳香胺的氨基对芳环亲电取代有很强的致活作用且为邻对位定位基，故邻、对位全部被溴取代（第 30 页）。",
+      "examTrap": "该反应与苯酚类似均生成三溴代白色沉淀，可用于苯胺的鉴别和定量分析。",
+      "tags": ["亲电取代", "芳胺鉴别", "溴代"],
+      "sourcePages": [30]
+    },
+    {
+      "id": "ch19-rxn-06",
+      "chapterId": "ch19",
+      "name": "尿素热缩合与缩二脲显色反应",
+      "substrates": [
+        { "kind": "smiles", "smiles": "NC(N)=O", "label": "尿素（2 分子）" }
+      ],
+      "reagentsAbove": "\\Delta\\ (150\\text{--}160^\\circ\\text{C})",
+      "conditionsBelow": "-\\text{NH}_3；\\text{继加碱与极稀}\\ \\text{CuSO}_4",
+      "products": [
+        { "kind": "smiles", "smiles": "NC(=O)NC(N)=O", "label": "缩二脲（碱性稀 CuSO4 中呈紫红色）" }
+      ],
+      "selectivityHint": "固体尿素需缓慢加热至 150–160℃，温度过高则分解；缩二脲难溶于水、易溶于碱溶液。",
+      "mechanismNote": "两分子尿素失一分子氨生成缩二脲；缩二脲在碱性溶液中与极稀 CuSO4 产生紫红色配合物，凡含两个及以上酰胺键(肽键)的化合物均可呈此反应（第 38 页）。",
+      "examTrap": "尿素本身只含一个羰基二氨基结构不能直接显缩二脲紫红色，必须先热缩合生成缩二脲；二肽仅含一个肽键也不发生缩二脲反应，三肽及以上（含≥2 个肽键）才显紫红色。",
+      "tags": ["尿素", "缩二脲反应", "多肽蛋白质鉴别"],
+      "sourcePages": [38]
+    }
+  ],
+  "matrices": [
+    {
+      "id": "ch19-mat-01",
+      "title": "伯胺、仲胺、叔胺（含脂肪/芳香）鉴别与碱性总对比",
+      "subtitle": "提炼自第十九章第 19、21–29 页核心反应现象",
+      "relatedChapterIds": ["ch19"],
+      "columns": [
+        { "key": "primary", "label": "伯胺 (RNH2 / ArNH2)", "accent": "primary" },
+        { "key": "secondary", "label": "仲胺 (R2NH)", "accent": "info" },
+        { "key": "tertiary", "label": "叔胺 (R3N)", "accent": "warning" }
+      ],
+      "rows": [
+        {
+          "dimension": "水溶液碱性（脂肪胺）",
+          "cells": {
+            "primary": "次之（溶剂化与空间有利，诱导弱于仲胺）",
+            "secondary": "脂肪胺中最强（二甲胺 > 甲胺 > 三甲胺）",
+            "tertiary": "与伯胺相近、弱于仲胺（位阻及溶剂化不利）"
+          }
+        },
+        {
+          "dimension": "酰化反应（酰卤/酸酐）",
+          "cells": {
+            "primary": "生成有固定熔点的中性酰胺",
+            "secondary": "生成有固定熔点的中性酰胺",
+            "tertiary": "氮上无氢，不反应"
+          }
+        },
+        {
+          "dimension": "兴斯堡反应（苯磺酰氯 + NaOH）",
+          "cells": {
+            "primary": "生成白色沉淀，沉淀可溶于 NaOH",
+            "secondary": "生成白色沉淀，沉淀不溶于 NaOH",
+            "tertiary": "不反应（产物相中叔胺可溶于酸）"
+          }
+        },
+        {
+          "dimension": "亚硝酸（NaNO2 + HCl）",
+          "cells": {
+            "primary": "脂肪伯胺定量放 N2；芳香伯胺 0–5℃ 成重氮盐（>5℃ 放 N2 成酚）",
+            "secondary": "均生成难溶于水的黄色油状物或固体 N-亚硝基胺",
+            "tertiary": "芳香叔胺生成对位(或邻位) C-亚硝基胺；脂肪叔胺成不稳定亚硝酸盐"
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "兴斯堡反应通过沉淀是否溶于 NaOH 一次性分开伯、仲、叔胺。",
+        "亚硝酸反应不仅能区分伯/仲/叔胺，还能通过是否产生稳定重氮盐或 C-亚硝基化区分脂肪胺与芳香胺。"
+      ],
+      "sourcePages": [19, 21, 22, 24, 25, 26, 27, 28, 29]
+    }
+  ],
+  "identifications": [
+    {
+      "id": "ch19-id-01",
+      "title": "兴斯堡（Hinsberg）反应鉴别与分离伯、仲、叔胺",
+      "reagent": "苯磺酰氯 + NaOH 溶液",
+      "conditions": "先与苯磺酰氯反应，再加 NaOH 观察溶解性",
+      "phenomenon": "伯胺生成白色沉淀并溶于 NaOH；仲胺生成白色沉淀但不溶于 NaOH；叔胺不反应（可溶于酸）。",
+      "targetGroups": ["伯胺", "仲胺", "叔胺"],
+      "positiveExamples": [
+        "伯胺 RNH2：生成 RNHSO2C6H5 白色沉淀，加 NaOH 溶解成钠盐",
+        "仲胺 R2NH：生成 R2NSO2C6H5 白色沉淀，加 NaOH 不溶解"
+      ],
+      "negativeOrExceptions": [
+        "叔胺 R3N：氮上无氢，不与苯磺酰氯反应"
+      ],
+      "relatedChapterIds": ["ch19"],
+      "sourcePages": [24]
+    },
+    {
+      "id": "ch19-id-02",
+      "title": "亚硝酸（NaNO2 + HCl）鉴别不同类型胺及尿素",
+      "reagent": "NaNO2 + HCl（临用配制 HNO2）",
+      "conditions": "酸性水溶液，芳香伯胺需 0–5℃ 冰浴",
+      "phenomenon": "脂肪伯胺或尿素定量放出 N2 气泡；芳香伯胺 0–5℃ 成重氮盐（>5℃ 放 N2 成酚）；仲胺析出黄色油状物或固体 N-亚硝基胺；芳香叔胺苯环上引入亚硝基。",
+      "targetGroups": ["脂肪伯胺", "芳香伯胺", "仲胺", "芳香叔胺", "尿素"],
+      "positiveExamples": [
+        "脂肪伯胺 RNH2 / 尿素：产生氮气气泡（可定量测定含量）",
+        "芳香仲胺 N-甲基苯胺 / 脂肪仲胺：生成黄色油状/固体 N-亚硝基胺"
+      ],
+      "negativeOrExceptions": [
+        "脂肪叔胺：只生成不稳定亚硝酸盐，加碱重新得到游离叔胺"
+      ],
+      "relatedChapterIds": ["ch19"],
+      "sourcePages": [25, 26, 27, 28, 29, 37]
+    },
+    {
+      "id": "ch19-id-03",
+      "title": "溴水鉴别与定量测定苯胺",
+      "reagent": "Br2 水溶液",
+      "conditions": "室温即可迅速进行，无需催化剂",
+      "phenomenon": "溴水褪色并立即生成 2,4,6-三溴苯胺白色沉淀。",
+      "targetGroups": ["苯胺及氨基未受阻芳胺"],
+      "positiveExamples": [
+        "苯胺 + 3Br2 -> 2,4,6-三溴苯胺白色沉淀 + 3HBr"
+      ],
+      "negativeOrExceptions": [
+        "脂肪胺不与溴水发生芳环亲电取代产生三溴白色沉淀"
+      ],
+      "relatedChapterIds": ["ch19"],
+      "sourcePages": [30]
+    },
+    {
+      "id": "ch19-id-04",
+      "title": "缩二脲反应鉴别含两个及以上酰胺键（肽键）化合物",
+      "reagent": "碱性溶液 + 极稀 CuSO4 溶液",
+      "conditions": "强碱性介质中滴加极稀硫酸铜",
+      "phenomenon": "溶液呈紫红色。",
+      "targetGroups": ["缩二脲", "多肽", "蛋白质"],
+      "positiveExamples": [
+        "尿素 150–160℃ 加热生成缩二脲后呈紫红色",
+        "含两个或两个以上肽键的多肽和蛋白质均呈紫红色"
+      ],
+      "negativeOrExceptions": [
+        "游离氨基酸及仅含单个酰胺键的简单酰胺/尿素（未加热缩合）不呈现缩二脲紫红色"
+      ],
+      "relatedChapterIds": ["ch19", "ch23"],
+      "sourcePages": [38]
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "ch19-q01",
+      "chapterId": "ch19",
+      "type": "nomenclature",
+      "stem": "关于叔丁胺 (CH3)3CNH2 和氯化三甲基铵 (CH3)3NH+Cl- 的分类判断，下列完全符合课件结论的是？",
+      "stemStructures": [
+        { "kind": "smiles", "smiles": "CC(C)(C)N", "label": "叔丁胺" }
+      ],
+      "options": [
+        { "id": "A", "text": "叔丁胺是叔胺(3° 胺)，氯化三甲基铵是季铵盐" },
+        { "id": "B", "text": "叔丁胺是伯胺(1° 胺)，氯化三甲基铵是铵盐而非季铵盐" },
+        { "id": "C", "text": "叔丁胺是伯胺(1° 胺)，氯化三甲基铵是季铵盐" },
+        { "id": "D", "text": "叔丁胺是叔胺(3° 胺)，氯化三甲基铵是铵盐" }
+      ],
+      "correctOptionId": "B",
+      "explanation": "课件第 3 页与第 6 页明确指出：胺的伯仲叔按氮原子上氢被烃基取代的数目划分，故叔丁胺为伯胺(1° 胺)；季铵盐通式为 R4N+X-，而 (CH3)3NH+Cl- 氮上还连有 H，属于铵盐而非季铵盐。",
+      "relatedKnowledgeId": "ch19-kp-01",
+      "sourcePages": [3, 6]
+    },
+    {
+      "id": "ch19-q02",
+      "chapterId": "ch19",
+      "type": "mechanism-comparison",
+      "stem": "在水溶液中，甲胺、二甲胺、三甲胺、氨和苯胺的碱性强弱顺序正确的是？",
+      "options": [
+        { "id": "A", "text": "三甲胺 > 二甲胺 > 甲胺 > 氨 > 苯胺" },
+        { "id": "B", "text": "二甲胺 > 甲胺 > 三甲胺 > 氨 > 苯胺" },
+        { "id": "C", "text": "甲胺 > 二甲胺 > 三甲胺 > 苯胺 > 氨" },
+        { "id": "D", "text": "二甲胺 > 三甲胺 > 苯胺 > 甲胺 > 氨" }
+      ],
+      "correctOptionId": "B",
+      "explanation": "课件第 19 页：综合电子效应、溶剂化效应和空间效应后，水溶液中脂肪仲胺碱性最强，甲胺系列顺序为 二甲胺 > 甲胺 > 三甲胺；总顺序为 季铵碱 > 脂肪仲胺 > 脂肪伯胺、脂肪叔胺 > 氨 > 芳胺。",
+      "relatedKnowledgeId": "ch19-kp-03",
+      "sourcePages": [17, 18, 19]
+    },
+    {
+      "id": "ch19-q03",
+      "chapterId": "ch19",
+      "type": "identification",
+      "stem": "某未知液态胺与苯磺酰氯反应生成白色沉淀，向反应体系加入 NaOH 溶液后白色沉淀不溶解；该胺属于？",
+      "options": [
+        { "id": "A", "text": "伯胺" },
+        { "id": "B", "text": "仲胺" },
+        { "id": "C", "text": "叔胺" },
+        { "id": "D", "text": "季铵碱" }
+      ],
+      "correctOptionId": "B",
+      "explanation": "课件第 24 页兴斯堡(Hinsberg)反应：伯胺生成白色沉淀且溶于 NaOH；仲胺生成白色沉淀但不溶于 NaOH；叔胺不与苯磺酰氯反应。",
+      "relatedReactionId": "ch19-rxn-02",
+      "sourcePages": [24]
+    },
+    {
+      "id": "ch19-q04",
+      "chapterId": "ch19",
+      "type": "identification",
+      "stem": "室温下将 N-甲基苯胺加入新配制的亚硝酸（NaNO2 + HCl）中，可观察到的典型现象及产物类型是？",
+      "stemStructures": [
+        { "kind": "smiles", "smiles": "CNc1ccccc1", "label": "N-甲基苯胺" }
+      ],
+      "options": [
+        { "id": "A", "text": "立即定量放出大量氮气气泡" },
+        { "id": "B", "text": "生成稳定的重氮盐水溶液" },
+        { "id": "C", "text": "生成难溶于水的黄色油状物或固体 N-亚硝基胺" },
+        { "id": "D", "text": "只在苯环对位生成 C-亚硝基化合物" }
+      ],
+      "correctOptionId": "C",
+      "explanation": "课件第 27 页：N-甲基苯胺属于芳香仲胺，脂肪仲胺和芳香仲胺与亚硝酸作用均生成难溶于水的黄色油状物或固体 N-亚硝基胺（强致癌物质）。",
+      "relatedReactionId": "ch19-rxn-04",
+      "sourcePages": [27]
+    },
+    {
+      "id": "ch19-q05",
+      "chapterId": "ch19",
+      "type": "product-reagent",
+      "stem": "由苯胺出发制备纯度较高的对硝基苯胺，为了防止苯胺被氧化并控制一取代反应，第一步和最后一步通常依次采用的试剂是？",
+      "stemStructures": [
+        { "kind": "smiles", "smiles": "Nc1ccccc1", "label": "苯胺" },
+        { "kind": "smiles", "smiles": "Nc1ccc([N+](=O)[O-])cc1", "label": "对硝基苯胺" }
+      ],
+      "options": [
+        { "id": "A", "text": "先用 Br2 水保护，最后加 KOH/乙醇" },
+        { "id": "B", "text": "先用 CH3COCl 乙酰化保护，硝化后再酸性水解去保护" },
+        { "id": "C", "text": "先用 NaNO2/HCl(0–5℃) 重氮化，再加 HNO3" },
+        { "id": "D", "text": "直接用浓 HNO3/H2SO4 一步硝化即可" }
+      ],
+      "correctOptionId": "B",
+      "explanation": "课件第 22–23 页：先用 CH3COCl 对苯胺进行酰化生成乙酰苯胺以保护氨基（防氧化并适度降活），再经 HNO3/H2SO4 硝化，最后 H+/H2O 水解脱乙酰基得对硝基苯胺。",
+      "relatedReactionId": "ch19-rxn-01",
+      "sourcePages": [22, 23]
+    },
+    {
+      "id": "ch19-q06",
+      "chapterId": "ch19",
+      "type": "mechanism-comparison",
+      "stem": "关于酰胺、酰亚胺、尿素与磺胺类药物的结构性质，下列说法错误的是？",
+      "options": [
+        { "id": "A", "text": "酰胺因类 p-π 共轭呈近中性，而酰亚胺因两个酰基影响显一定酸性可与碱成盐" },
+        { "id": "B", "text": "固体尿素缓慢加热至 150–160℃ 失去一分子氨生成缩二脲" },
+        { "id": "C", "text": "尿素也可与亚硝酸作用放出 N2，据此可定量测定尿中尿素含量" },
+        { "id": "D", "text": "磺胺类药物只要 N-1 上引入杂环即可抑菌，N-4 氨基是否游离不影响药效" }
+      ],
+      "correctOptionId": "D",
+      "explanation": "课件第 41 页明确指出：磺胺类药物如果 N-4 上的氢原子被取代且不能在体内分解恢复成游离氨基，则抑菌作用减弱或丧失，所以游离的 N-4 氨基对发挥抑菌作用是必要的。",
+      "relatedKnowledgeId": "ch19-kp-07",
+      "sourcePages": [33, 34, 37, 38, 41]
+    }
+  ]
+}

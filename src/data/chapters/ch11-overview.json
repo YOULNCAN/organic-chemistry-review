@@ -1,0 +1,328 @@
+{
+  "id": "ch11",
+  "chapterNumber": 11,
+  "slug": "ch11-overview",
+  "title": "第十一章 有机化学概述",
+  "sourceFile": "1-第十一章 有机化学概述.pdf",
+  "totalPages": 35,
+  "highFreqSummary": [
+    "1828 年武勒（Wöhler）由无机物氰酸铵（NH4OCN）加热合成尿素，破除“生命力学说”；肖莱马将有机化合物定义为“烃及其衍生物”（第 3–7 页）。",
+    "杂化轨道能量状态顺序：2s < sp < sp2 < sp3 < 2p；该顺序决定不同杂化碳的键长与 C-H 酸性差异（第 11–12 页）。",
+    "C-X 键极性大小顺序为 C-F > C-Cl > C-Br > C-I（取决于电负性，永久现象）；极化度大小顺序为 C-I > C-Br > C-Cl > C-F（受外电场影响，极化度越大越易反应）（第 17–18 页）。",
+    "共价键均裂引发自由基反应（光/热/过氧化物引发，气相或非极性溶剂）；异裂引发离子型反应（极性溶剂、酸碱催化，生成碳正离子或碳负离子）；协同反应无中间体，通常为 6 电子环状转移（第 26–29 页）。",
+    "亲核试剂提供电子对，相当于 Lewis 碱（如 OH-、RO-、CN-、NH3、π 电子）；亲电试剂接受电子对，相当于 Lewis 酸（如 H+、Br+、NO2+、R3C+、BF3、AlCl3、FeCl3）（第 30–33 页）。"
+  ],
+  "sections": [
+    {
+      "id": "ch11-sec-01",
+      "title": "一、有机化合物的定义、历史与基本特点",
+      "overview": "梳理“生命力学说”的破除、有机化合物的现代定义以及有机物与无机物在结构、物理化学性质上的核心区别。",
+      "sourcePages": [3, 4, 5, 6, 7, 8, 9, 10],
+      "points": [
+        {
+          "id": "ch11-kp-01",
+          "title": "有机化合物的演进与定义",
+          "summary": "从早期基于来源的“生命力学说”发展到基于元素与结构的现代定义：烃及其衍生物。",
+          "keyRules": [
+            "1806 年柏其里乌斯（Berzelius）首次定义有机化合物为“有生机之物”，提出“生命力学说”（第 4 页）。",
+            "1828 年武勒（Friedrich Wöhler，“有机化学之父”）由无机物 NH4Cl + AgOCN（氰酸铵 NH4OCN）加热直接合成了有机物尿素（NH2-C(=O)-NH2），打破生命力学说（第 5 页）。",
+            "葛梅林（L. Gmelin）和凯库勒（A. Kekule）将有机化合物定义为“碳的化合物”；肖莱马（C. Schorlemmer）将其进一步定义为“烃及其衍生物”（第 6–7 页）。"
+          ],
+          "highlights": [
+            { "phrase": "1828 年武勒", "hint": "“有机化学之父”" },
+            { "phrase": "由无机物 NH4OCN 合成尿素", "hint": "破除生命力学说" },
+            { "phrase": "烃及其衍生物", "hint": "肖莱马定义" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "NC(N)=O", "label": "尿素", "formula": "NH2CONH2", "caption": "武勒首次人工合成的有机物，第 5 页" }
+          ],
+          "examFrequency": "basic",
+          "sourcePages": [3, 4, 5, 6, 7]
+        },
+        {
+          "id": "ch11-kp-02",
+          "title": "有机物的结构特点与性质差异",
+          "summary": "碳原子强大成键能力造就了同分异构现象，使有机物在可燃性、熔沸点、溶解性和反应性上与无机物显著不同。",
+          "keyRules": [
+            "结构特点：碳原子成键能力强、分子组成复杂数目繁多、普遍存在同分异构体（相同分子式而结构和性质不同），分为构造异构和立体异构两大类（第 8 页）。",
+            "性质对比：有机物一般可燃（灼烧试验）、熔沸点低（熔点 < 400℃）、多数难溶于水而易溶于有机溶剂、反应速度慢且产物复杂副反应多（第 9 页）。",
+            "有机化学反应方程式用箭头代替等号，以表示反应方向（第 10 页）。"
+          ],
+          "highlights": [
+            { "phrase": "构造异构和立体异构", "hint": "同分异构两大分类" },
+            { "phrase": "熔点 < 400℃", "hint": "有机物低熔沸点特征" },
+            { "phrase": "用箭头代替等号", "hint": "有机方程式书写规范" }
+          ],
+          "examFrequency": "basic",
+          "sourcePages": [8, 9, 10]
+        }
+      ]
+    },
+    {
+      "id": "ch11-sec-02",
+      "title": "二、杂化轨道与共价键的极性、极化度",
+      "overview": "掌握碳原子三种杂化轨道的能量次序，区分键的极性（永久）与键的极化（暂时），并记忆 C-X 键极性与极化度排序。",
+      "sourcePages": [11, 12, 13, 14, 15, 16, 17, 18, 19],
+      "points": [
+        {
+          "id": "ch11-kp-03",
+          "title": "杂化轨道理论与能量状态顺序",
+          "summary": "鲍林（L. Pauling）提出杂化轨道理论，碳的 sp3、sp2、sp 杂化轨道能量与 s 成分相关。",
+          "keyRules": [
+            "不同杂化轨道的能量状态顺序：2s < sp < sp2 < sp3 < 2p（第 12 页）。",
+            "碳原子的不同杂化状态会影响其所形成共价键的键长，以及 C-H 键中氢原子的分子酸性（第 12 页）。"
+          ],
+          "highlights": [
+            { "phrase": "2s < sp < sp2 < sp3 < 2p", "hint": "杂化轨道能量次序" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [11, 12]
+        },
+        {
+          "id": "ch11-kp-04",
+          "title": "共价键属性、电负性与极性 vs 极化度",
+          "summary": "键的极性由成键原子电负性差决定（永久现象）；极化度反映电子云在外电场下变形的难易程度（暂时现象）。",
+          "keyRules": [
+            "电负性判据：ΔEN ≥ 1.7 为离子键；ΔEN < 1.7 为共价键；电负性差越大，键的极性越强（常见电负性：F 3.98 > O 3.44 > Cl 3.16 > N 3.04 > Br 2.96 > I 2.66 > S 2.58 > C 2.55 > H 2.20 > P 2.19）（第 13–15 页）。",
+            "C-X 键极性大小顺序（受电负性控制）：C-F > C-Cl > C-Br > C-I（第 17 页）。",
+            "C-X 键极化度大小顺序（原子半径越大、电负性越小，电子受核束缚越小，电子云越易变形）：C-I > C-Br > C-Cl > C-F（第 17 页）。",
+            "极性与极化的区别：极性是永久现象，影响物理和化学性质；极化是外电场引起的暂时现象，主要影响化学性质，极化度越大越易反应（第 18 页）。",
+            "分子间作用力包括：范德华力（取向力/偶极-偶极、诱导力、色散力）、氢键及疏水作用（第 19 页）。"
+          ],
+          "highlights": [
+            { "phrase": "ΔEN ≥ 1.7 为离子键；ΔEN < 1.7 为共价键", "hint": "键型电负性判据" },
+            { "phrase": "极性：C-F > C-Cl > C-Br > C-I", "hint": "与卤素电负性一致" },
+            { "phrase": "极化度：C-I > C-Br > C-Cl > C-F", "hint": "半径越大越易极化" },
+            { "phrase": "极化度越大越易反应", "hint": "解释卤代烃碘代烷最活泼" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "CC", "label": "乙烷（非极性 C-C 键）", "formula": "CH3CH3", "caption": "同种原子电负性差为 0，第 14 页" },
+            { "kind": "smiles", "smiles": "CCl", "label": "一氯甲烷（极性 C-Cl 键）", "formula": "CH3Cl", "caption": "C 带 δ+、Cl 带 δ-，第 15 页" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [13, 14, 15, 16, 17, 18, 19]
+        }
+      ]
+    },
+    {
+      "id": "ch11-sec-03",
+      "title": "三、有机化合物的表示方法与分类",
+      "overview": "区分构造（constitution）、构型（configuration）与构象（conformation），并掌握按碳链骨架与官能团的分类。",
+      "sourcePages": [20, 21, 22, 23, 24],
+      "points": [
+        {
+          "id": "ch11-kp-05",
+          "title": "结构式表示法与“结构”三层次辨析",
+          "summary": "化学结构包括构造、构型与构象三个层面；有机物按碳链骨架分为开链、碳环和杂环三大类。",
+          "keyRules": [
+            "表示方式包括蛛网式（路易斯展开式）、缩写式（如 CH3CH2OH）及简化的键线式（第 20–21 页）。",
+            "结构（structure）包含：构造（constitution，分子中原子和基团互相连接的次序和方式）、构型（configuration）与构象（conformation，后二者均指原子和基团在空间的排布方式）（第 22 页）。",
+            "按碳链骨架分类：① 开链化合物（脂肪族，如丁烷、1-丁烯）；② 碳环化合物（脂环族如 1,3-环戊二烯、环己烷；芳香族如苯、甲苯、萘、联苯）；③ 杂环化合物（如呋喃、吡啶）（第 23–24 页）。"
+          ],
+          "highlights": [
+            { "phrase": "构造：分子中原子和基团互相连接的次序和方式", "hint": "平面连接关系" },
+            { "phrase": "构型与构象：原子和基团在空间排布方式", "hint": "立体三维排布" },
+            { "phrase": "开链、碳环（脂环/芳香）、杂环", "hint": "碳骨架三大分类" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "CCO", "label": "乙醇", "formula": "CH3CH2OH", "caption": "第 20 页缩写式示例" },
+            { "kind": "smiles", "smiles": "COC", "label": "甲醚", "formula": "CH3OCH3", "caption": "第 20 页缩写式示例" },
+            { "kind": "smiles", "smiles": "CC(O)C(=O)O", "label": "乳酸", "formula": "CH3CH(OH)COOH", "caption": "第 22 页立体结构示例" },
+            { "kind": "smiles", "smiles": "c1ccoc1", "label": "呋喃（杂环）", "formula": "C4H4O", "caption": "第 24 页" },
+            { "kind": "smiles", "smiles": "c1ccncc1", "label": "吡啶（杂环）", "formula": "C5H5N", "caption": "第 24 页" }
+          ],
+          "examFrequency": "medium",
+          "sourcePages": [20, 21, 22, 23, 24]
+        }
+      ]
+    },
+    {
+      "id": "ch11-sec-04",
+      "title": "四、共价键断裂、反应类型与 Lewis 酸碱",
+      "overview": "掌握均裂、异裂与协同反应的条件与中间体特征，准确归类亲核试剂/Lewis 碱与亲电试剂/Lewis 酸。",
+      "sourcePages": [25, 26, 27, 28, 29, 30, 31, 32, 33],
+      "points": [
+        {
+          "id": "ch11-kp-06",
+          "title": "共价键断裂方式与三大有机反应类型",
+          "summary": "根据断键电子分配及过渡态特征，有机反应分为自由基（游离基）反应、离子型反应和协同反应。",
+          "keyRules": [
+            "均裂（homolysis）→ 自由基反应：成键原子电负性相差小，多在气相或非极性溶剂中进行，受高温、光照或过氧化物催化，中性介质，产生碳自由基（平面型）（第 26、28 页）。",
+            "异裂（heterolysis）→ 离子型反应：成键原子电负性相差大，多在极性溶剂、极性介质及酸碱催化下进行，产生碳正离子（平面型）或碳负离子（三角锥型）（第 27–28 页）。",
+            "协同反应：不受溶剂极性或酸碱催化剂影响，电子（通常 6 个电子）在一个环上同时转移，无反应中间体（无自由基或离子），旧键断裂与新键形成同步进行（第 29 页）。"
+          ],
+          "highlights": [
+            { "phrase": "均裂 → 自由基反应（光、热、过氧化物催化）", "hint": "非极性介质" },
+            { "phrase": "异裂 → 离子型反应（极性溶剂、酸碱催化）", "hint": "碳正离子平面型、碳负离子三角锥型" },
+            { "phrase": "协同反应：无反应中间体、不受溶剂极性或酸碱影响", "hint": "旧键断与新键成同步" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [25, 26, 27, 28, 29]
+        },
+        {
+          "id": "ch11-kp-07",
+          "title": "亲核试剂、亲电试剂与 Lewis 酸碱理论",
+          "summary": "离子型反应中进攻与被进攻的本质即为 Lewis 酸碱电子对的授受过程。",
+          "keyRules": [
+            "亲核试剂（Nucleophile）= 电子对提供体 = Lewis 碱（富有电子、有孤对电子或 π 电子）：如负离子（OH-、RO-、X-、SH-、CN-、R-）、中性分子（H2O、ROH、ROR、NH3、RNH2、RCHO、RCOR、RSH）及 π 电子体系（烯烃、芳香化合物）（第 30、33 页）。",
+            "亲电试剂（Electrophile）= 电子对接受体 = Lewis 酸（缺电子物种）：如正离子（H+、Cl+、Br+、NO2+、RN2+、R3C+、RCO+）、缺电子分子（BF3、AlCl3、SnCl4、FeCl3、ZnCl2）及金属离子（Li+、Ag+、Cu2+）（第 31、33 页）。",
+            "Lewis 酸碱反应实质：酸从碱接受一对电子形成配位键，得到酸碱加合物；亲电与亲核是相对的（第 31–32 页）。"
+          ],
+          "highlights": [
+            { "phrase": "亲核试剂是电子对提供体，即 Lewis 碱", "hint": "含孤对电子、负电荷或 π 电子" },
+            { "phrase": "亲电试剂是电子对接受体，即 Lewis 酸", "hint": "正离子及 BF3/AlCl3/FeCl3 等缺电子分子" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [30, 31, 32, 33]
+        }
+      ]
+    }
+  ],
+  "reactions": [],
+  "matrices": [
+    {
+      "id": "ch11-mat-01",
+      "title": "有机反应三大类型（自由基 vs 离子型 vs 协同）对比",
+      "subtitle": "提炼自第十一章第 26–29 页核心机制分类",
+      "relatedChapterIds": ["ch11"],
+      "columns": [
+        { "key": "radical", "label": "均裂（自由基反应）", "accent": "warning" },
+        { "key": "ionic", "label": "异裂（离子型反应）", "accent": "primary" },
+        { "key": "concerted", "label": "协同反应", "accent": "info" }
+      ],
+      "rows": [
+        {
+          "dimension": "断键与成键特征",
+          "cells": {
+            "radical": "共价键均裂，电子均分，产生自由基",
+            "ionic": "共价键异裂，电子对归一方，产生正/负离子",
+            "concerted": "旧键断裂与新键生成同时进行，电子（常为 6 电子）环状转移"
+          }
+        },
+        {
+          "dimension": "中间体及构型",
+          "cells": {
+            "radical": "碳自由基（平面型）",
+            "ionic": "碳正离子（平面型）或碳负离子（三角锥型）",
+            "concerted": "无反应中间体（无自由基或离子）"
+          }
+        },
+        {
+          "dimension": "溶剂与催化条件",
+          "cells": {
+            "radical": "气相或非极性溶剂；光、热、过氧化物催化；中性介质",
+            "ionic": "极性溶剂、极性介质；酸碱催化",
+            "concerted": "不受溶剂极性或酸碱催化剂影响"
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "看到“光照、高温、过氧化物”优先联想到均裂自由基机理。",
+        "看到“极性溶剂、酸/碱催化”优先联想到异裂离子型机理（亲电或亲核）。"
+      ],
+      "sourcePages": [26, 27, 28, 29]
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "ch11-q01",
+      "chapterId": "ch11",
+      "type": "mechanism-comparison",
+      "stem": "碳原子不同杂化轨道及原子轨道的能量高低顺序，符合第十一章课件结论的是？",
+      "options": [
+        { "id": "A", "text": "2s < sp3 < sp2 < sp < 2p" },
+        { "id": "B", "text": "2s < sp < sp2 < sp3 < 2p" },
+        { "id": "C", "text": "sp < sp2 < sp3 < 2s < 2p" },
+        { "id": "D", "text": "2p < sp3 < sp2 < sp < 2s" }
+      ],
+      "correctOptionId": "B",
+      "explanation": "课件第 12 页明确列出不同杂化轨道的能量状态：2s < sp < sp2 < sp3 < 2p（s 成分越多，能量越低，电子受核束缚越紧）。",
+      "relatedKnowledgeId": "ch11-kp-03",
+      "sourcePages": [12]
+    },
+    {
+      "id": "ch11-q02",
+      "chapterId": "ch11",
+      "type": "mechanism-comparison",
+      "stem": "关于碳卤键（C-X）的极性与极化度，下列说法正确的是？",
+      "options": [
+        { "id": "A", "text": "极性顺序为 C-I > C-Br > C-Cl > C-F，是受外电场影响的暂时现象" },
+        { "id": "B", "text": "极化度顺序为 C-F > C-Cl > C-Br > C-I，键的极化度越大越难反应" },
+        { "id": "C", "text": "极性顺序为 C-F > C-Cl > C-Br > C-I，极化度顺序为 C-I > C-Br > C-Cl > C-F" },
+        { "id": "D", "text": "键的极化是永久现象，取决于两成键原子的电负性" }
+      ],
+      "correctOptionId": "C",
+      "explanation": "课件第 17–18 页：键的极性取决于电负性，是永久现象，顺序为 C-F > C-Cl > C-Br > C-I；极化度随原子半径增大而增大，为 C-I > C-Br > C-Cl > C-F，且极化度越大越易反应。",
+      "relatedKnowledgeId": "ch11-kp-04",
+      "sourcePages": [17, 18]
+    },
+    {
+      "id": "ch11-q03",
+      "chapterId": "ch11",
+      "type": "mechanism-comparison",
+      "stem": "下列关于均裂、异裂和协同反应的叙述中，错误的是？",
+      "options": [
+        { "id": "A", "text": "均裂多发生在气相或非极性溶剂中，受高温、光照或过氧化物催化" },
+        { "id": "B", "text": "异裂生成碳正离子（平面型）或碳负离子（三角锥型），常在极性溶剂和酸碱催化下发生" },
+        { "id": "C", "text": "协同反应无反应中间体，旧键断裂与新键形成同时进行" },
+        { "id": "D", "text": "协同反应速率受溶剂极性和酸碱催化剂的显著影响" }
+      ],
+      "correctOptionId": "D",
+      "explanation": "课件第 26–29 页：协同反应不受溶剂极性或酸碱催化剂的影响，电子（通常是 6 个电子）在一个环上转移，没有中间体。",
+      "relatedKnowledgeId": "ch11-kp-06",
+      "sourcePages": [26, 27, 28, 29]
+    },
+    {
+      "id": "ch11-q04",
+      "chapterId": "ch11",
+      "type": "mechanism-comparison",
+      "stem": "下列各组物质中，全部属于缺电子的亲电试剂（Lewis 酸）的是？",
+      "options": [
+        { "id": "A", "text": "AlCl3、BF3、NO2+、H+" },
+        { "id": "B", "text": "NH3、OH-、BF3、Br+" },
+        { "id": "C", "text": "RO-、CN-、FeCl3、RCHO" },
+        { "id": "D", "text": "烯烃 π 电子、AlCl3、R3C+、H2O" }
+      ],
+      "correctOptionId": "A",
+      "explanation": "课件第 33 页：BF3、AlCl3、FeCl3、NO2+、H+ 等均为缺电子物种，属于亲电试剂（Lewis 酸）；而 NH3、OH-、RO-、CN-、RCHO、H2O 及烯烃 π 电子均能提供电子对，属于亲核试剂（Lewis 碱）。",
+      "relatedKnowledgeId": "ch11-kp-07",
+      "sourcePages": [30, 31, 33]
+    },
+    {
+      "id": "ch11-q05",
+      "chapterId": "ch11",
+      "type": "mechanism-comparison",
+      "stem": "1828 年德国化学家武勒首次打破“生命力学说”，用无机物加热直接合成了哪种有机化合物？",
+      "options": [
+        { "id": "A", "text": "乙酸（CH3COOH）" },
+        { "id": "B", "text": "尿素（NH2CONH2）" },
+        { "id": "C", "text": "甲烷（CH4）" },
+        { "id": "D", "text": "乙醇（CH3CH2OH）" }
+      ],
+      "correctOptionId": "B",
+      "explanation": "课件第 5 页：1828 年武勒用 NH4Cl 与 AgOCN 反应得 NH4OCN（氰酸铵），进而合成了尿素 NH2-C(=O)-NH2，破除了唯心的生命力学说。",
+      "relatedKnowledgeId": "ch11-kp-01",
+      "sourcePages": [5]
+    }
+  ],
+  "figureAuditList": [
+    {
+      "pageNumber": 11,
+      "reason": "包含 sp3、sp2、sp 杂化轨道形状与成键示意图",
+      "recommendedAssetKind": "figureImage",
+      "priority": "medium"
+    },
+    {
+      "pageNumber": 26,
+      "reason": "包含均裂自由基生成能量曲线及碳自由基构型图",
+      "recommendedAssetKind": "figureImage",
+      "priority": "medium"
+    },
+    {
+      "pageNumber": 28,
+      "reason": "低文本页，包含碳自由基（平面型）、碳正离子（平面型）和碳负离子（三角锥型）空间几何图",
+      "recommendedAssetKind": "figureImage",
+      "priority": "high"
+    }
+  ]
+}

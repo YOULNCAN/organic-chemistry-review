@@ -1,0 +1,591 @@
+{
+  "id": "ch14",
+  "chapterNumber": 14,
+  "slug": "ch14-aromatic-hydrocarbons",
+  "title": "第十四章 芳香烃",
+  "sourceFile": "4-第十四章 芳香烃.pdf",
+  "totalPages": 36,
+  "highFreqSummary": [
+    "芳香性与苯结构：难加成、难氧化、易取代、环系稳定；苯为平面正六边形，键角 120°，碳碳键长均等（0.139 nm），C-H 键长 0.108 nm，π 电子完全离域（第 2–5 页）。",
+    "苯环五大亲电取代及亲电试剂：卤代（X+，FeCl3）、硝化（NO2+，HNO3/H2SO4）、磺化（SO3，浓 H2SO4，可逆反应可用于占位保护）、傅-克烷基化（R+，无水 AlCl3，≥3 碳烷基易发生重排）、傅-克酰基化（RCO+，无水 AlCl3，产物较纯不重排）；环上有 -NO2、-SO3H、-COR 等强吸电子基时不发生傅-克反应（第 12–19 页）。",
+    "定位规律（第 I 类 vs 第 II 类）：邻对位定位基（-R 弱致活、-OH 等强致活，但卤素 -X 因 -I > +C 为弱致钝）与间位定位基（-NO2 等均致钝）；活性冲突时除卤素外均为共轭 > 诱导，取代位置总由共轭效应决定，空间位阻大时邻位减少（第 20–28 页）。",
+    "烷基苯侧链反应：含 α-H 的烷基侧链（无论多长）被酸性 KMnO4 或 K2Cr2O7 氧化为 -COOH，无 α-H（如叔丁基苯）不反应；光照下与 Cl2 优先在侧链 α-位发生自由基卤代（第 29–30 页）。",
+    "命名与稠环芳烃：连/偏/均三甲苯；连复杂链或烯炔基时苯作取代基（如 3-苯基戊烷、苯乙烯）；连 -NH2/-OH/-SO3H 时以苯胺/苯酚/苯磺酸作母体；萘（C10H8，α/β 位，芳香性比苯差）、蒽与菲（C14H10 同分异构体）（第 6–9、32–35 页）。"
+  ],
+  "sections": [
+    {
+      "id": "ch14-sec-01",
+      "title": "一、芳香性、苯分子结构与芳烃命名",
+      "overview": "理解芳香性的四大宏观表现与苯分子现代结构参数，掌握单环芳烃（连/偏/均及母体选择）命名规则与物性规律。",
+      "sourcePages": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+      "points": [
+        {
+          "id": "ch14-kp-01",
+          "title": "芳香性特征、苯分子结构与物理性质",
+          "summary": "苯分子具有高度离域的环状大 π 键，导致其呈现“难加成、难氧化、易取代”的芳香性。",
+          "keyRules": [
+            "芳香性核心特征：难加成、难氧化、易取代、环系稳定（第 2 页）。",
+            "结构参数：洛希米特（1861）早于凯库勒（1865）提出苯的环状结构；现代结构为平面正六边形，键角均为 120°，C-C 键长完全平均化为 0.139 nm，C-H 键长 0.108 nm（第 3–5 页）。",
+            "物理性质：无色有芳香气味液体，比水轻，难溶于水易溶于有机溶剂，蒸汽有毒；苯比相对分子质量相近的烃熔点高，对二甲苯（对称性高）熔点比邻二甲苯和间二甲苯高（第 11 页）。"
+          ],
+          "highlights": [
+            { "phrase": "难加成，难氧化，易取代，环系稳定", "hint": "芳香性四句口诀" },
+            { "phrase": "平面六边形，键角 120°，C-C 键长 0.139 nm", "hint": "键长平均化参数" },
+            { "phrase": "对二甲苯比邻二甲苯及间二甲苯的熔点高", "hint": "对称性对熔点影响" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "c1ccccc1", "label": "苯", "formula": "C6H6", "caption": "平面正六边形，C-C 键长 0.139 nm，第 5 页" },
+            { "kind": "smiles", "smiles": "Cc1ccc(C)cc1", "label": "对二甲苯（p-二甲苯）", "formula": "C8H10", "caption": "熔点高于邻、间二甲苯，第 6、11 页" }
+          ],
+          "examFrequency": "medium",
+          "sourcePages": [2, 3, 4, 5, 11]
+        },
+        {
+          "id": "ch14-kp-02",
+          "title": "苯同系物及衍生物命名与常见芳基",
+          "summary": "依据取代基数目、复杂程度及官能团优先顺序决定苯作母体还是作取代基，或选用苯胺/苯酚/苯磺酸作母体。",
+          "keyRules": [
+            "一烷基苯以苯为母体（甲苯、异丙苯、叔丁苯）；二烷基苯用邻(o-)、间(m-)、对(p-)或数字表示；相同三烷基苯还可用“连(1,2,3-)”“偏(1,2,4-)”“均(1,3,5-)”表示（第 6–7 页）。",
+            "苯环连较复杂烷基、含官能团碳链或不饱和烃基（烯基/炔基）时，苯作取代基（如 3-苯基戊烷、苯乙烯、苯甲醇）；不同烷基中含甲基时可用甲苯为母体（如 2-乙基-4-异丙基甲苯）（第 8 页）。",
+            "连 -X 或 -NO2 时作取代基，苯或甲苯为母体（如溴苯、间二硝基苯、邻氯甲苯）；直接连 -NH2、-OH、-SO3H 时，以苯胺、苯酚、苯磺酸作母体（如邻硝基苯酚、邻甲基苯磺酸）（第 9 页）。",
+            "常见芳基（Ar-）：苯基（Ph- / C6H5-）、苯甲基/苄基（C6H5CH2-）、邻/对甲苯基（第 10 页）。"
+          ],
+          "highlights": [
+            { "phrase": "连（1,2,3-）、偏（1,2,4-）、均（1,3,5-）", "hint": "三取代苯习惯前缀" },
+            { "phrase": "连较复杂烷基、不饱和烃基或含官能团碳链时，苯作取代基", "hint": "3-苯基戊烷、苯乙烯" },
+            { "phrase": "直接连 -NH2、-OH、-SO3H，以苯胺、苯酚、苯磺酸作母体", "hint": "母体优先级" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "Cc1cc(C)cc(C)c1", "label": "均三甲苯（1,3,5-三甲苯）", "formula": "C9H12", "caption": "第 7 页" },
+            { "kind": "smiles", "smiles": "CCC(CC)c1ccccc1", "label": "3-苯基戊烷", "formula": "C11H16", "caption": "含较复杂碳链时苯作取代基，第 8 页" },
+            { "kind": "smiles", "smiles": "C=Cc1ccccc1", "label": "苯乙烯", "formula": "C8H8", "caption": "含不饱和基时苯作取代基，第 8 页" },
+            { "kind": "smiles", "smiles": "O=[N+]([O-])c1cccc([N+](=O)[O-])c1", "label": "间二硝基苯", "formula": "C6H4N2O4", "caption": "第 9 页" },
+            { "kind": "smiles", "smiles": "O=[N+]([O-])c1ccccc1O", "label": "邻硝基苯酚", "formula": "C6H5NO3", "caption": "以苯酚为母体，第 9 页" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [6, 7, 8, 9, 10]
+        }
+      ]
+    },
+    {
+      "id": "ch14-sec-02",
+      "title": "二、苯环亲电取代反应与反应机理",
+      "overview": "掌握卤代、硝化、磺化和 Friedel-Crafts 烷基化/酰基化五大亲电取代的试剂、优缺点及 σ-配合物共振机理。",
+      "sourcePages": [12, 13, 14, 15, 16, 17, 18, 19],
+      "points": [
+        {
+          "id": "ch14-kp-03",
+          "title": "卤代、硝化、磺化反应与 σ-配合物机理",
+          "summary": "亲电试剂进攻苯环形成 4 电子 5 碳离域的 σ-配合物，随后脱去 H+ 恢复芳香环。",
+          "keyRules": [
+            "五类亲电取代反应的亲电试剂依次为：卤代（X+，由 Cl2/FeCl3 -> Cl+ + FeCl4-）、硝化（NO2+，由 HNO3 + H2SO4 -> NO2+ + H3O+ + 2HSO4-）、磺化（SO3，由 2 H2SO4 -> SO3 + H3O+ + HSO4-）、傅-克烷基化（R+）、傅-克酰基化（R-C+=O）（第 12–18 页）。",
+            "苯的同系物（如甲苯）卤代、硝化、磺化均比苯容易，主要发生在邻、对位（第 13–15 页）。",
+            "磺化反应是可逆反应（稀酸加热可脱磺酸基），因此常用来保护芳环上的某一个位置（第 15 页）。",
+            "反应机理：E+ 进攻苯环生成 σ-配合物（4 个 π 电子离域分布在 5 个碳原子上的碳正离子中间体），它不稳定，极易失去一个质子 H+ 恢复稳定芳香环（第 19 页）。"
+          ],
+          "highlights": [
+            { "phrase": "亲电试剂：X+、NO2+、SO3、R+、R-C+=O", "hint": "五大亲电取代活性物种" },
+            { "phrase": "磺化反应是可逆反应，可用来保护芳环上某一个位置", "hint": "合成定位保护关键手段" },
+            { "phrase": "σ 配合物：4 个 π 电子离域分布在 5 个碳原子的碳正离子中间体", "hint": "亲电取代共同中间体" }
+          ],
+          "structures": [
+            { "kind": "svgComponent", "componentId": "benzene-electrophilic-resonance", "label": "苯环亲电取代 σ-配合物共振中间体", "caption": "对应课件第 19 页 4π 电子 5 碳离域中间体" },
+            { "kind": "smiles", "smiles": "Clc1ccccc1", "label": "氯苯", "formula": "C6H5Cl", "caption": "第 13 页" },
+            { "kind": "smiles", "smiles": "O=[N+]([O-])c1ccccc1", "label": "硝基苯", "formula": "C6H5NO2", "caption": "第 14 页" },
+            { "kind": "smiles", "smiles": "O=S(=O)(O)c1ccccc1", "label": "苯磺酸", "formula": "C6H5SO3H", "caption": "第 15 页" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [12, 13, 14, 15, 19]
+        },
+        {
+          "id": "ch14-kp-04",
+          "title": "Friedel-Crafts（傅-克）烷基化与酰基化反应",
+          "summary": "无水 AlCl3 催化下苯环引入烷基或酰基；强吸电子基钝化环不反应，烷基化易重排而酰基化产物纯。",
+          "keyRules": [
+            "条件与禁用底物：在无水 AlCl3 催化下进行；当苯环上连有强吸电子基（如 -NO2、-SO3H、-COR）时，不发生傅-克反应（第 16 页）。",
+            "傅-克烷基化（苯 + 卤代烷 -> 烷基苯）：缺点是存在多取代副反应，且当取代烷基大于乙基（3 个碳及以上）时，常发生异构化作用（碳正离子重排反应）（第 17 页）。",
+            "傅-克酰基化（苯 + 酰卤 -> 芳香酮）：亲电试剂为酰基正离子 R-C+=O（+ AlCl4-），优点是产物较纯、无碳链重排；若要制备正丙苯，应选用傅-克酰基化路线（接后续还原）而非正丙卤直接烷基化（第 18 页）。"
+          ],
+          "highlights": [
+            { "phrase": "强吸电子基（-NO2、-SO3H、-COR）时不发生傅-克反应", "hint": "傅-克反应禁用底物" },
+            { "phrase": "烷基大于乙基（≥3 碳）时常发生重排；酰基化产物较纯、可制正丙苯", "hint": "烷基化 vs 酰基化核心对比" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "CCc1ccccc1", "label": "乙苯", "formula": "C8H10", "caption": "傅-克烷基化（2 碳不重排），第 17 页" },
+            { "kind": "smiles", "smiles": "CCC(=O)c1ccccc1", "label": "苯丙酮", "formula": "C9H10O", "caption": "傅-克酰基化无重排，用于制正丙苯，第 18 页" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [16, 17, 18]
+        }
+      ]
+    },
+    {
+      "id": "ch14-sec-03",
+      "title": "三、定位规律（电子效应解释）与侧链/加成反应",
+      "overview": "彻底理清两类定位基对活性与位置的影响（特别是卤素的反常效应），并掌握烷基苯侧链 α-H 氧化和光照 α-卤代。",
+      "sourcePages": [20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31],
+      "points": [
+        {
+          "id": "ch14-kp-05",
+          "title": "第 I/II 类定位基及共轭与诱导效应解析",
+          "summary": "原有定位基决定新取代基进入位置与速率；位置总由共轭效应控制，活性除卤素外也以共轭效应为主。",
+          "keyRules": [
+            "第 I 类（邻、对位定位基）：包括强致活（如 -OH、-NH2、-OR）、弱致活（-CH3 / -R）以及弱致钝（卤素 -X）；活化效应越强，定位效应越强；取代基体积越大，邻位取代物越少（空间位阻）（第 20–21 页）。",
+            "第 II 类（间位定位基）：均为致钝基（如 -NO2、-SO3H、-COR、-COOH 等强吸电子基）（第 20、22 页）。",
+            "电子效应通则：① 活性由共轭效应和诱导效应共同决定，解释冲突时共轭效应 > 诱导效应（除卤素外）；② 位置总由共轭效应决定（第 23 页）。",
+            "三大典型解析：① 甲基（-CH3）：+I 诱导与 +C（σ-π 超共轭）均斥电子 → 弱致活、邻对位（第 24 页）；② 羟基（-OH）：+C（p-π 共轭）远大于 -I → 强致活、邻对位（第 25、28 页）；③ 卤素（-X）：强 -I > 弱 +C（p-π 共轭）→ 综合吸电子故弱致钝，但位置仍由 +C 决定邻对位（第 26、28 页）；④ 硝基（-NO2）：-I 与 -C（π-π 共轭）均吸电子 → 强致钝、间位（第 27–28 页）。"
+          ],
+          "highlights": [
+            { "phrase": "活性冲突时共轭效应 > 诱导效应（除卤素外）；位置由共轭效应决定", "hint": "定位规律总纲" },
+            { "phrase": "卤素：诱导效应（-I）> 共轭效应（+C）致钝，但 +C 决定邻、对位", "hint": "最常考特殊定位基" },
+            { "phrase": "取代基体积越大，邻位取代物越少", "hint": "空间位阻效应" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [20, 21, 22, 23, 24, 25, 26, 27, 28]
+        },
+        {
+          "id": "ch14-kp-06",
+          "title": "烷基苯侧链氧化、侧链卤代与芳环加成",
+          "summary": "侧链反应体现芳环对 α-位的活化及苯环自身的难氧化、难加成特性。",
+          "keyRules": [
+            "侧链氧化：用酸性 KMnO4 或酸性 K2Cr2O7，苯环很难被氧化；侧链只要含 α-H，无论碳链多长一律被氧化为 -COOH（苯甲酸）；不含 α-H（如叔丁基苯）则不反应（第 29 页）。",
+            "侧链卤代：甲苯或乙苯在光照条件下与 Cl2 反应，取代发生在烷基侧链上（优先发生在 α-位），生成苄基氯等（属于烷烃自由基取代性质）（第 30 页）。",
+            "加成反应：苯不能与溴水发生亲电加成使其褪色；但在特殊条件下（Pt 催化、200℃）可与 H2 加成生成环己烷（第 31 页）。"
+          ],
+          "highlights": [
+            { "phrase": "含 α-H 无论多长都被氧化为 -COOH；不含 α-H（叔丁基苯）不反应", "hint": "侧链氧化关键判据" },
+            { "phrase": "光照与 Cl2 反应发生在侧链 α-位", "hint": "对照 FeCl3 催化进苯环邻对位" },
+            { "phrase": "苯不能与溴水发生亲电加成使溴水褪色", "hint": "区分苯与烯炔" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "O=C(O)c1ccccc1", "label": "苯甲酸", "formula": "C6H5COOH", "caption": "含 α-H 烷基苯侧链氧化统一产物，第 29 页" },
+            { "kind": "smiles", "smiles": "CC(C)(C)c1ccccc1", "label": "叔丁基苯（不被 KMnO4 氧化）", "formula": "C6H5C(CH3)3", "caption": "无 α-H，与 KMnO4 不反应，第 29 页" },
+            { "kind": "smiles", "smiles": "ClCc1ccccc1", "label": "苄基氯", "formula": "C6H5CH2Cl", "caption": "甲苯光照氯代产物，第 30 页" },
+            { "kind": "smiles", "smiles": "C1CCCCC1", "label": "环己烷", "formula": "C6H12", "caption": "苯在 Pt/200℃ 催化加氢产物，第 31 页" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [29, 30, 31]
+        }
+      ]
+    },
+    {
+      "id": "ch14-sec-04",
+      "title": "四、稠环芳香烃（萘、蒽、菲与致癌芳烃）",
+      "overview": "认识萘的 α/β 位置命名及芳香性，区分同分异构体蒽和菲，了解多环致癌芳烃代表结构。",
+      "sourcePages": [32, 33, 34, 35],
+      "points": [
+        {
+          "id": "ch14-kp-07",
+          "title": "萘、蒽、菲结构命名与致癌芳香烃",
+          "summary": "稠环芳烃由两个或以上苯环共用两个相邻碳原子稠合而成。",
+          "keyRules": [
+            "萘（C10H8）：平面结构，具有芳香性但比苯差；命名时分为 α 位（1,4,5,8 位，如 1-甲基萘/α-甲基萘）和 β 位（2,3,6,7 位，如 2-甲基萘/β-甲基萘；2-乙基-6-甲基萘）（第 32–33 页）。",
+            "蒽与菲：分子式均为 C14H10，互为同分异构体；甾体化合物母核为环戊烷多氢菲（第 34 页）。",
+            "致癌芳香烃：能引起癌肿的多环稠苯芳烃，代表为 1,2,5,6-二苯并蒽与 1,2,3,4-二苯并菲（第 35 页）。"
+          ],
+          "highlights": [
+            { "phrase": "萘（C10H8）芳香性比苯差；1 位为 α，2 位为 β", "hint": "萘的位次与芳香性" },
+            { "phrase": "蒽和菲分子式均为 C14H10，互为同分异构体", "hint": "三环稠芳烃" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "c1ccc2ccccc2c1", "label": "萘", "formula": "C10H8", "caption": "第 32 页" },
+            { "kind": "smiles", "smiles": "Cc1cccc2ccccc12", "label": "1-甲基萘（α-甲基萘）", "formula": "C11H10", "caption": "第 33 页" },
+            { "kind": "smiles", "smiles": "c1ccc2cc3ccccc3cc2c1", "label": "蒽", "formula": "C14H10", "caption": "第 34 页" },
+            { "kind": "smiles", "smiles": "c1ccc2c(c1)ccc1ccccc21", "label": "菲", "formula": "C14H10", "caption": "与蒽同分异构，第 34 页" }
+          ],
+          "examFrequency": "basic",
+          "sourcePages": [32, 33, 34, 35]
+        }
+      ]
+    }
+  ],
+  "reactions": [
+    {
+      "id": "ch14-rxn-01",
+      "chapterId": "ch14",
+      "name": "苯的亲电卤代反应",
+      "substrates": [
+        { "kind": "smiles", "smiles": "c1ccccc1", "label": "苯", "formula": "C6H6" }
+      ],
+      "reagentsAbove": "\\text{Cl}_2",
+      "conditionsBelow": "\\text{FeCl}_3",
+      "products": [
+        { "kind": "smiles", "smiles": "Clc1ccccc1", "label": "氯苯 (+ HCl)", "formula": "C6H5Cl" }
+      ],
+      "selectivityHint": "苯的同系物（如甲苯）卤代比苯更容易，主要发生邻、对位取代。",
+      "mechanismNote": "Lewis 酸 FeCl3 活化 Cl2 产生亲电试剂 Cl+（和 FeCl4-），进攻苯环形成 σ-配合物后脱去 H+（第 13、19 页）。",
+      "examTrap": "注意条件区分：苯环取代需 FeCl3/Fe 催化；若对甲苯施加光照（无 FeCl3）则取代发生在侧链 α-位（第 13、30 页）。",
+      "tags": ["亲电取代", "卤代", "苯环"],
+      "sourcePages": [13, 19]
+    },
+    {
+      "id": "ch14-rxn-02",
+      "chapterId": "ch14",
+      "name": "苯的硝化反应",
+      "substrates": [
+        { "kind": "smiles", "smiles": "c1ccccc1", "label": "苯", "formula": "C6H6" }
+      ],
+      "reagentsAbove": "\\text{HNO}_3",
+      "conditionsBelow": "\\text{H}_2\\text{SO}_4",
+      "products": [
+        { "kind": "smiles", "smiles": "O=[N+]([O-])c1ccccc1", "label": "硝基苯", "formula": "C6H5NO2" }
+      ],
+      "selectivityHint": "引入强吸电子间位定位基 -NO2（使后续反应致钝）；甲苯硝化比苯更易且得邻/对位产物。",
+      "mechanismNote": "混酸生成亲电试剂硝酰正离子 NO2+：HNO3 + H2SO4 -> NO2+ + H3O+ + 2HSO4-（第 14 页）。",
+      "examTrap": "硝基苯不能进一步发生 Friedel-Crafts 烷基化或酰基化反应（因 -NO2 为强吸电子基）（第 16 页）。",
+      "tags": ["亲电取代", "硝化", "混酸"],
+      "sourcePages": [14, 16]
+    },
+    {
+      "id": "ch14-rxn-03",
+      "chapterId": "ch14",
+      "name": "苯的磺化反应（可逆占位保护）",
+      "substrates": [
+        { "kind": "smiles", "smiles": "c1ccccc1", "label": "苯", "formula": "C6H6" }
+      ],
+      "reagentsAbove": "\\text{H}_2\\text{SO}_4",
+      "conditionsBelow": "\\text{可逆反应}",
+      "products": [
+        { "kind": "smiles", "smiles": "O=S(=O)(O)c1ccccc1", "label": "苯磺酸", "formula": "C6H5SO3H" }
+      ],
+      "selectivityHint": "磺化反应是可逆反应，工业与合成中常用来暂时保护芳环上的某一个位置；苯的同系物磺化比苯更容易（邻/对位）。",
+      "mechanismNote": "亲电试剂为三氧化硫 SO3（2 H2SO4 -> SO3 + H3O+ + HSO4-）（第 15 页）。",
+      "examTrap": "-SO3H 同样属于第 II 类强吸电子基，引入后不发生傅-克反应（第 16 页）。",
+      "tags": ["亲电取代", "磺化", "可逆保护"],
+      "sourcePages": [15, 16]
+    },
+    {
+      "id": "ch14-rxn-04",
+      "chapterId": "ch14",
+      "name": "Friedel-Crafts（傅-克）烷基化反应",
+      "substrates": [
+        { "kind": "smiles", "smiles": "c1ccccc1", "label": "苯", "formula": "C6H6" }
+      ],
+      "reagentsAbove": "\\text{CH}_3\\text{CH}_2\\text{Cl}",
+      "conditionsBelow": "\\text{无水 AlCl}_3",
+      "products": [
+        { "kind": "smiles", "smiles": "CCc1ccccc1", "label": "乙苯 (+ HCl)", "formula": "C6H5CH2CH3" }
+      ],
+      "selectivityHint": "导入致活烷基，容易发生多取代副反应；且卤代烷碳数 ≥ 3 时常发生碳链异构化重排。",
+      "mechanismNote": "无水 AlCl3 使卤代烷生成碳正离子亲电试剂 R+（第 16–17 页）。",
+      "examTrap": "不能用 1-氯丙烷直接傅-克烷基化高产率制备正丙苯（会重排成异丙苯），且环上有 -NO2、-SO3H、-COR 时不反应（第 16–17 页）。",
+      "tags": ["傅-克反应", "烷基化", "重排风险"],
+      "sourcePages": [16, 17]
+    },
+    {
+      "id": "ch14-rxn-05",
+      "chapterId": "ch14",
+      "name": "Friedel-Crafts（傅-克）酰基化反应",
+      "substrates": [
+        { "kind": "smiles", "smiles": "c1ccccc1", "label": "苯", "formula": "C6H6" }
+      ],
+      "reagentsAbove": "\\text{CH}_3\\text{CH}_2\\text{COCl}",
+      "conditionsBelow": "\\text{无水 AlCl}_3",
+      "products": [
+        { "kind": "smiles", "smiles": "CCC(=O)c1ccccc1", "label": "苯丙酮 (+ HCl)", "formula": "C6H5COCH2CH3" }
+      ],
+      "selectivityHint": "产物较纯、无碳链重排，引入 -COR 致钝基不易多取代；课件特别指出若要得到正丙苯可用该方法。",
+      "mechanismNote": "酰卤与 AlCl3 生成酰基正离子亲电试剂 R-C+=O（+ AlCl4-），进攻苯环得芳香酮（第 18 页）。",
+      "examTrap": "苯环上已有 -NO2、-SO3H、-COR 等强吸电子基时不发生傅-克酰基化（第 16 页）。",
+      "tags": ["傅-克反应", "酰基化", "无重排"],
+      "sourcePages": [16, 18]
+    },
+    {
+      "id": "ch14-rxn-06",
+      "chapterId": "ch14",
+      "name": "甲苯的邻对位亲电硝化（第 I 类定位基）",
+      "substrates": [
+        { "kind": "smiles", "smiles": "Cc1ccccc1", "label": "甲苯", "formula": "C7H8" }
+      ],
+      "reagentsAbove": "\\text{HNO}_3",
+      "conditionsBelow": "\\text{H}_2\\text{SO}_4",
+      "products": [
+        { "kind": "smiles", "smiles": "Cc1ccc([N+](=O)[O-])cc1", "label": "对硝基甲苯", "formula": "p-CH3C6H4NO2" },
+        { "kind": "smiles", "smiles": "Cc1ccccc1[N+](=O)[O-]", "label": "邻硝基甲苯", "formula": "o-CH3C6H4NO2" }
+      ],
+      "selectivityHint": "甲基为第 I 类弱致活邻、对位定位基，反应比苯容易且主要得邻、对位取代产物。",
+      "mechanismNote": "甲基表现斥电子诱导效应（+I）和斥电子 σ-π 超共轭效应（+C），使苯环电子云密度增加（尤以邻对位显著）（第 14、21、24 页）。",
+      "examTrap": "若取代基改为体积较大的叔丁基等大基团，受空间位阻影响邻位取代物明显减少（第 21 页）。",
+      "tags": ["定位规律", "邻对位", "甲苯"],
+      "sourcePages": [14, 21, 24]
+    },
+    {
+      "id": "ch14-rxn-07",
+      "chapterId": "ch14",
+      "name": "烷基苯侧链氧化（α-H 判据）",
+      "substrates": [
+        { "kind": "smiles", "smiles": "Cc1ccccc1", "label": "甲苯（含 α-H）", "formula": "C6H5CH3" }
+      ],
+      "reagentsAbove": "\\text{KMnO}_4\\text{ 或 }\\text{K}_2\\text{Cr}_2\\text{O}_7",
+      "conditionsBelow": "\\text{H}^+",
+      "products": [
+        { "kind": "smiles", "smiles": "O=C(O)c1ccccc1", "label": "苯甲酸", "formula": "C6H5COOH" }
+      ],
+      "selectivityHint": "只要侧链含 α-H，无论碳链多长（如甲苯、乙苯、异丙苯）均被氧化为 -COOH；无 α-H（如叔丁基苯）不反应。",
+      "mechanismNote": "苯环本身难被氧化，但芳环对其 α-位 C-H 键的活化使侧链断裂氧化至苯甲酸（第 29 页）。",
+      "examTrap": "叔丁基苯（C6H5-C(CH3)3）因 α-碳上无氢原子，在酸性 KMnO4 中不反应、不褪色！（第 29 页）",
+      "tags": ["侧链氧化", "α-H", "鉴别反应"],
+      "sourcePages": [29]
+    },
+    {
+      "id": "ch14-rxn-08",
+      "chapterId": "ch14",
+      "name": "烷基苯侧链光照自由基卤代",
+      "substrates": [
+        { "kind": "smiles", "smiles": "Cc1ccccc1", "label": "甲苯", "formula": "C6H5CH3" }
+      ],
+      "reagentsAbove": "\\text{Cl}_2",
+      "conditionsBelow": "\\text{光照}",
+      "products": [
+        { "kind": "smiles", "smiles": "ClCc1ccccc1", "label": "苄基氯（α-位取代）", "formula": "C6H5CH2Cl (+ HCl)" }
+      ],
+      "selectivityHint": "乙苯等长链烷基苯光照卤代时，取代也优先发生在 α-位。",
+      "mechanismNote": "光照引发均裂生成 Cl·，优先夺取 α-H 形成共振稳定的苄基自由基，属于烷烃侧链自由基取代性质（第 30 页）。",
+      "examTrap": "同一对底物甲苯 + Cl2：光照条件 → 侧链 α-卤代（苄基氯）；FeCl3 条件 → 苯环邻/对位亲电取代（邻/对氯甲苯）！",
+      "tags": ["侧链卤代", "自由基", "条件选择性"],
+      "sourcePages": [13, 30]
+    },
+    {
+      "id": "ch14-rxn-09",
+      "chapterId": "ch14",
+      "name": "苯的催化加氢",
+      "substrates": [
+        { "kind": "smiles", "smiles": "c1ccccc1", "label": "苯", "formula": "C6H6" }
+      ],
+      "reagentsAbove": "3\\ \\text{H}_2",
+      "conditionsBelow": "\\text{Pt},\\ 200^\\circ\\text{C}",
+      "products": [
+        { "kind": "smiles", "smiles": "C1CCCCC1", "label": "环己烷", "formula": "C6H12" }
+      ],
+      "selectivityHint": "苯环芳香体系稳定、难加成，需高温及金属催化剂等剧烈条件才能加氢饱和。",
+      "mechanismNote": "在特殊高温高压催化条件破坏大 π 键体系，生成环己烷（第 31 页）。",
+      "examTrap": "苯不能与溴水发生亲电加成使其褪色，因此可用溴水区分苯与不饱和链烃（第 31 页）。",
+      "tags": ["催化加氢", "芳香性", "鉴别对比"],
+      "sourcePages": [31]
+    }
+  ],
+  "matrices": [
+    {
+      "id": "ch14-mat-01",
+      "title": "四类典型定位基的诱导效应、共轭效应与定位活性汇总",
+      "subtitle": "提炼自第十四章第 21–28 页课件核心规律对比",
+      "relatedChapterIds": ["ch14"],
+      "columns": [
+        { "key": "methyl", "label": "-CH3 (烷基)", "accent": "info" },
+        { "key": "hydroxyl", "label": "-OH (羟基)", "accent": "primary" },
+        { "key": "halogen", "label": "-X (卤素)", "accent": "warning" },
+        { "key": "nitro", "label": "-NO2 (硝基)", "accent": "danger" }
+      ],
+      "rows": [
+        {
+          "dimension": "诱导效应与共轭类型",
+          "cells": {
+            "methyl": "+I（弱）与 +C（σ-π 超共轭）",
+            "hydroxyl": "-I 与强 +C（p-π 共轭）",
+            "halogen": "强 -I 与弱 +C（p-π 共轭）",
+            "nitro": "强 -I 与 -C（π-π 共轭）"
+          }
+        },
+        {
+          "dimension": "效应强弱对比与环活性",
+          "cells": {
+            "methyl": "二者皆斥电子 → 弱致活",
+            "hydroxyl": "+C > -I → 强致活",
+            "halogen": "-I > +C（特例！）→ 弱致钝",
+            "nitro": "二者皆吸电子 → 强致钝"
+          }
+        },
+        {
+          "dimension": "定位方向（由共轭决定）",
+          "cells": {
+            "methyl": "+C 决定：邻、对位",
+            "hydroxyl": "+C 决定：邻、对位",
+            "halogen": "+C 决定：邻、对位",
+            "nitro": "-C 决定：间位"
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "除卤素外，当共轭与诱导方向冲突时，活性由共轭效应 > 诱导效应决定。",
+        "卤素因 -I > +C 而致钝，但反应进入位置仍然受 +C（p-π 共轭）控制而进入邻、对位。"
+      ],
+      "sourcePages": [21, 23, 24, 25, 26, 27, 28]
+    }
+  ],
+  "identifications": [
+    {
+      "id": "ch14-id-01",
+      "title": "酸性高锰酸钾鉴别含 α-H 烷基苯与苯/叔丁基苯",
+      "reagent": "酸性 KMnO4（或 K2Cr2O7 / H+）",
+      "conditions": "加热",
+      "phenomenon": "紫红色高锰酸钾褪色，反应液酸化后可析出苯甲酸晶体。",
+      "targetGroups": ["含 α-H 的烷基苯（如甲苯、乙苯、异丙苯）"],
+      "positiveExamples": [
+        "甲苯、乙苯、正丙苯：侧链被氧化为苯甲酸，KMnO4 褪色"
+      ],
+      "negativeOrExceptions": [
+        "苯、叔丁基苯（不含 α-H）：不发生反应，KMnO4 不褪色"
+      ],
+      "relatedChapterIds": ["ch14"],
+      "sourcePages": [29]
+    },
+    {
+      "id": "ch14-id-02",
+      "title": "溴水区分苯与不饱和链烃（烯烃/炔烃）",
+      "reagent": "溴水（Br2/H2O）",
+      "conditions": "常温",
+      "phenomenon": "苯不与溴水反应使其褪色（仅萃取分层）；烯烃/炔烃使溴水红棕色褪去。",
+      "targetGroups": ["芳烃与不饱和烃鉴别"],
+      "positiveExamples": [
+        "1-己烯、苯乙烯（含双键侧链）：与溴水发生亲电加成褪色"
+      ],
+      "negativeOrExceptions": [
+        "苯：环系具有芳香性，难加成，不能使溴水发生加成褪色"
+      ],
+      "relatedChapterIds": ["ch14"],
+      "sourcePages": [2, 31]
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "ch14-q01",
+      "chapterId": "ch14",
+      "type": "nomenclature",
+      "stem": "下列芳香烃衍生物的命名中，符合第十四章第 8–9 页母体选择规则的是？",
+      "options": [
+        { "id": "A", "text": "化合物 CH3CH2CH(C6H5)CH2CH3 命名为 3-苯基戊烷" },
+        { "id": "B", "text": "邻位同时连有 -OH 和 -NO2 的苯环命名为 2-羟基硝基苯" },
+        { "id": "C", "text": "1,3,5-三甲苯习惯上称为偏三甲苯" },
+        { "id": "D", "text": "C6H5-CH2- 基团在习惯命名中称为苯基" }
+      ],
+      "correctOptionId": "A",
+      "explanation": "课件第 7–10 页：苯环连较复杂烷基（3-苯基戊烷）作取代基；苯环连 -OH 时以苯酚为母体（应为邻硝基苯酚）；1,3,5-三甲苯称均三甲苯（1,2,4-为偏三甲苯）；C6H5-CH2- 为苯甲基（苄基）。",
+      "relatedKnowledgeId": "ch14-kp-02",
+      "sourcePages": [7, 8, 9, 10]
+    },
+    {
+      "id": "ch14-q02",
+      "chapterId": "ch14",
+      "type": "product-reagent",
+      "stem": "关于 Friedel-Crafts（傅-克）反应在有机合成中的应用限制，下列说法错误的是？",
+      "options": [
+        { "id": "A", "text": "苯环上连有 -NO2、-SO3H 或 -COR 时，不发生傅-克反应" },
+        { "id": "B", "text": "傅-克烷基化导入 3 个碳以上烷基时常发生异构化重排反应" },
+        { "id": "C", "text": "要从苯制备正丙苯，可直接用 1-氯丙烷在无水 AlCl3 催化下高产率制得" },
+        { "id": "D", "text": "傅-克酰基化产物较纯、不发生重排，可用于替代路线制备正丙苯" }
+      ],
+      "correctOptionId": "C",
+      "explanation": "课件第 16–18 页：傅-克烷基化当烷基大于乙基（3 个碳及以上）时易重排（1-氯丙烷会重排得异丙苯），若要得正丙苯应采用傅-克酰基化路线。",
+      "relatedReactionId": "ch14-rxn-05",
+      "sourcePages": [16, 17, 18]
+    },
+    {
+      "id": "ch14-q03",
+      "chapterId": "ch14",
+      "type": "mechanism-comparison",
+      "stem": "氯苯发生亲电取代时反应速度比苯慢，但新进入的取代基主要位于邻、对位。依据第 26–28 页电子效应解释，其原因是？",
+      "stemStructures": [
+        { "kind": "smiles", "smiles": "Clc1ccccc1", "label": "氯苯" }
+      ],
+      "options": [
+        { "id": "A", "text": "氯原子的 +C 共轭效应强于 -I 诱导效应，使苯环整体致活" },
+        { "id": "B", "text": "氯原子的 -I 吸电子诱导效应强于 +C 斥电子共轭效应（致钝），但位置由 +C 决定（邻对位）" },
+        { "id": "C", "text": "氯原子的 -I 诱导效应决定取代进入邻对位，+C 共轭效应使苯环致钝" },
+        { "id": "D", "text": "氯原子既无诱导效应也无共轭效应，仅由空间位阻控制邻对位" }
+      ],
+      "correctOptionId": "B",
+      "explanation": "课件第 26、28 页：对卤素而言，-I（吸电子诱导）> +C（斥电子 p-π 共轭），综合为吸电子使苯环电子云密度降低（弱致钝）；而反应位置仍由 +C 共轭效应控制进入邻、对位。",
+      "relatedKnowledgeId": "ch14-kp-05",
+      "sourcePages": [26, 28]
+    },
+    {
+      "id": "ch14-q04",
+      "chapterId": "ch14",
+      "type": "identification",
+      "stem": "下列各组化合物分别与酸性高锰酸钾（KMnO4/H+）溶液加热反应，哪一个不会发生侧链氧化使溶液褪色？",
+      "options": [
+        { "id": "A", "text": "甲苯", "structure": { "kind": "smiles", "smiles": "Cc1ccccc1", "label": "甲苯" } },
+        { "id": "B", "text": "乙苯", "structure": { "kind": "smiles", "smiles": "CCc1ccccc1", "label": "乙苯" } },
+        { "id": "C", "text": "异丙苯", "structure": { "kind": "smiles", "smiles": "CC(C)c1ccccc1", "label": "异丙苯" } },
+        { "id": "D", "text": "叔丁基苯", "structure": { "kind": "smiles", "smiles": "CC(C)(C)c1ccccc1", "label": "叔丁基苯" } }
+      ],
+      "correctOptionId": "D",
+      "explanation": "课件第 29 页：烷基苯侧链只要含 α-H，无论多长均被酸性 KMnO4 氧化为苯甲酸；叔丁基苯的 α-碳上不含氢原子，因此不反应。",
+      "relatedReactionId": "ch14-rxn-07",
+      "sourcePages": [29]
+    },
+    {
+      "id": "ch14-q05",
+      "chapterId": "ch14",
+      "type": "product-reagent",
+      "stem": "甲苯与 Cl2 在不同条件下反应产物不同：条件 ① 为 FeCl3 催化；条件 ② 为光照。两者各自的主要产物分别是？",
+      "stemStructures": [
+        { "kind": "smiles", "smiles": "Cc1ccccc1", "label": "甲苯" }
+      ],
+      "options": [
+        { "id": "A", "text": "① 得邻/对氯甲苯；② 得苄基氯（C6H5CH2Cl）" },
+        { "id": "B", "text": "① 得苄基氯；② 得邻/对氯甲苯" },
+        { "id": "C", "text": "① 得间氯甲苯；② 得苄基氯" },
+        { "id": "D", "text": "① 与 ② 均主要生成六氯环己烷" }
+      ],
+      "correctOptionId": "A",
+      "explanation": "课件第 13、30 页：FeCl3 催化下发生苯环亲电取代（甲基为邻对位定位基，得邻/对氯甲苯）；光照条件下发生侧链自由基取代，得苄基氯。",
+      "relatedReactionId": "ch14-rxn-08",
+      "sourcePages": [13, 30]
+    },
+    {
+      "id": "ch14-q06",
+      "chapterId": "ch14",
+      "type": "mechanism-comparison",
+      "stem": "关于苯环亲电取代反应机理中的 σ-配合物及苯的性质，下列叙述正确的是？",
+      "options": [
+        { "id": "A", "text": "σ-配合物是 6 个 π 电子离域分布在 6 个碳上的稳定中间体" },
+        { "id": "B", "text": "σ-配合物是 4 个 π 电子离域分布在 5 个碳上的碳正离子中间体，易失 H+ 恢复芳香性" },
+        { "id": "C", "text": "苯分子在常温下极易与溴水发生亲电加成使溴水褪色" },
+        { "id": "D", "text": "苯的磺化反应是不可逆反应，因此不能用于定位保护" }
+      ],
+      "correctOptionId": "B",
+      "explanation": "课件第 15、19、31 页：σ-配合物中 4 个 π 电子离域分布在 5 个碳原子上，不稳定易失质子恢复芳香环；苯不与溴水发生亲电加成；苯的磺化反应可逆，常用于占位保护。",
+      "relatedKnowledgeId": "ch14-kp-03",
+      "sourcePages": [15, 19, 31]
+    }
+  ],
+  "figureAuditList": [
+    {
+      "pageNumber": 5,
+      "reason": "苯分子环状结构及离域 π 电子云分布示意图",
+      "recommendedAssetKind": "figureImage",
+      "priority": "medium"
+    },
+    {
+      "pageNumber": 19,
+      "reason": "苯环亲电取代 σ-配合物共振结构与能量变化图",
+      "recommendedAssetKind": "svgComponent",
+      "priority": "high"
+    },
+    {
+      "pageNumber": 21,
+      "reason": "第 I 类邻对位定位基完整分类列表图片",
+      "recommendedAssetKind": "figureImage",
+      "priority": "high"
+    },
+    {
+      "pageNumber": 22,
+      "reason": "第 II 类间位定位基完整分类列表图片",
+      "recommendedAssetKind": "figureImage",
+      "priority": "high"
+    },
+    {
+      "pageNumber": 25,
+      "reason": "羟基 (-OH) 邻对位定位共振极限式示意图（原页文本仅含标题）",
+      "recommendedAssetKind": "figureImage",
+      "priority": "medium"
+    },
+    {
+      "pageNumber": 27,
+      "reason": "硝基 (-NO2) 间位定位共振极限式示意图（原页文本仅含标题）",
+      "recommendedAssetKind": "figureImage",
+      "priority": "medium"
+    }
+  ]
+}

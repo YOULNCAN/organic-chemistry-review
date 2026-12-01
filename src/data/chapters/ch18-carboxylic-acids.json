@@ -1,0 +1,660 @@
+{
+  "id": "ch18",
+  "chapterNumber": 18,
+  "slug": "ch18-carboxylic-acids",
+  "title": "第十八章 羧酸、取代羧酸及羧酸衍生物",
+  "sourceFile": "8-第十八章 羧酸、取代羧酸及羧酸衍生物.pdf",
+  "totalPages": 49,
+  "highFreqSummary": [
+    "羧基 p-π 共轭使电子云平均化，既降低羰基亲核加成活性又显著增强 O-H 酸性；羧酸强于碳酸和苯酚，能与 NaHCO3 反应放出 CO2，借此区分羧酸与酚类（第 7–9 页）。",
+    "羧酸酯化反应（RCOOH + R'OH, H+）经 18O 同位素示踪证实遵循“酰氧断裂”（酸脱羟基、醇脱氢）；二元羧酸受热规律口诀：0、1 脱羧成羧酸，2、3 脱水成酸酐，4、5 脱水又脱羧（成环酮），6 个以上成链状高聚酐（第 12–18 页）。",
+    "羟基酸受热脱水规律：α-羟基酸分子间交叉脱水成“交酯”；β-羟基酸分子内脱水成“α,β-不饱和酸”；γ-羟基酸常温即可成五元环“γ-内酯”（水杨酸与乙酐在 H3PO4 下制备阿司匹林）；β-酮酸微热脱羧为“酮式分解”，浓碱共热断裂为“酸式分解”（第 25–31 页）。",
+    "羧酸衍生物（RCOL）亲核酰基取代反应活性顺序：酰卤 > 酸酐 > 酯 > 酰胺（酰卤与酸酐为优良酰化剂）；共同反应为水解、醇解（酯的醇解称酯交换）和氨解（氨或胺亲核性强于水，3°胺不能发生氨解）（第 40–45 页）。"
+  ],
+  "sections": [
+    {
+      "id": "ch18-sec-01",
+      "title": "一、羧酸的命名、结构、酸性及典型反应",
+      "overview": "掌握羧酸希腊字母标位及特殊命名规则、p-π 共轭对酸性的影响、羧基羟基取代反应与二元羧酸受热分解规律。",
+      "sourcePages": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19],
+      "points": [
+        {
+          "id": "ch18-kp-01",
+          "title": "羧酸的分类、命名与 p-π 共轭结构效应",
+          "summary": "羧酸可用系统命名法或希腊字母（α、β、γ、δ）标位；多羧基或环状羧酸需注意“甲酸”后缀法；羧基内 p-π 共轭决定其高酸性和低羰基加成活性。",
+          "keyRules": [
+            "系统命名与标位：与羧基直接相连碳为 α；若直链烃直接连两个以上羧基，以母体氢化物加“-三甲酸”后缀命名（如戊-1,3,5-三甲酸）（第 4 页）。",
+            "脂环/芳酸命名：羧基直接连在环上时，在脂环烃或芳烃名称后加“甲酸”（如邻硝基苯甲酸）；连在侧链则以脂肪酸为母体（如环己烷乙酸）（第 5 页）。",
+            "常见俗名：甲酸（蚁酸）、乙酸（醋酸）、苯甲酸（安息香酸）、乙二酸（草酸）（第 6 页）。",
+            "结构效应：羟基氧孤对电子与羰基 π 键形成 p-π 共轭，电子云平均化：① 降低羰基碳正电性，不利于亲核加成；② 增加 O-H 键极性，使羧羟基具有明显酸性（第 7–8 页）。"
+          ],
+          "highlights": [
+            { "phrase": "羟基氧上有一对孤对电子，它与羰基中的π键形成p-π共轭体系", "hint": "羧基电子效应" },
+            { "phrase": "降低了羧基中羰基碳原子的正电性，不利于发生亲核反应", "hint": "共轭效应推论1" },
+            { "phrase": "羧羟基具有明显酸性", "hint": "共轭效应推论2" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "CC=CC(C)C(=O)O", "label": "2-甲基戊-3-烯酸", "caption": "第 4 页" },
+            { "kind": "smiles", "smiles": "O=C(O)CCC(CCC(=O)O)C(=O)O", "label": "戊-1,3,5-三甲酸", "caption": "第 4 页" },
+            { "kind": "smiles", "smiles": "O=C(O)CC1CCCCC1", "label": "环己烷乙酸", "caption": "第 5 页" },
+            { "kind": "smiles", "smiles": "O=C(O)c1ccccc1[N+]([O-])=O", "label": "邻硝基苯甲酸", "caption": "第 5 页" }
+          ],
+          "examFrequency": "medium",
+          "sourcePages": [4, 5, 6, 7, 8]
+        },
+        {
+          "id": "ch18-kp-02",
+          "title": "羧酸的酸性及羧基羟基取代反应（酰卤/酸酐/酯/酰胺）",
+          "summary": "羧酸酸性强于碳酸与苯酚，可分解 NaHCO3 放出 CO2；羧基中 -OH 可被 -X、-OCOR、-OR'、-NH2 取代制备四大羧酸衍生物。",
+          "keyRules": [
+            "酸性鉴别：羧酸比碳酸和苯酚酸性强，能与 NaHCO3 反应放出 CO2 气体，而酚不能，借此可区别羧酸与酚类（第 9 页）。",
+            "酰卤生成：与 PCl3、PCl5、SOCl2 反应生成酰氯 RCOCl（分别副产 H3PO3、POCl3+HCl、HCl+SO2）（第 10 页）。",
+            "酸酐生成：一元羧酸与脱水剂 P2O5 共热分子间脱水成酸酐；二元羧酸（两羧基相隔 2 或 3 个碳）受热直接分子内失水成五元或六元环酐，可不加脱水剂（第 11–12 页）。",
+            "酯化反应：RCOOH + R'OH ⇌ RCOOR' + H2O (H+)，18O 同位素示踪证明为“酰氧断裂”（酸脱羟基、醇脱氢）（第 12–13 页）。",
+            "酰胺生成：RCOOH + NH3 → RCOONH4，再加热脱去一分子水得酰胺 RCONH2（第 13 页）。"
+          ],
+          "highlights": [
+            { "phrase": "羧酸能分解碳酸氢钠，放出二氧化碳，而酚不能。利用此性质可以区别羧酸与酚类", "hint": "羧酸与酚鉴别" },
+            { "phrase": "酰氧断裂；酸脱羟基，醇脱氢", "hint": "酯化反应断键方式" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "CC(=O)Cl", "label": "乙酰氯", "caption": "第 10、46 页" },
+            { "kind": "smiles", "smiles": "O=C1CCC(=O)O1", "label": "丁二酸酐 (五元环酐)", "caption": "第 12、38 页" },
+            { "kind": "smiles", "smiles": "CCOC(=O)C", "label": "乙酸乙酯", "caption": "第 13 页" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [9, 10, 11, 12, 13]
+        },
+        {
+          "id": "ch18-kp-03",
+          "title": "脱羧反应、二元羧酸受热口诀及重要羧酸",
+          "summary": "掌握 α-吸电子基团对脱羧的促进作用，熟记二元羧酸受热“0,1 / 2,3 / 4,5”转化口诀，了解花生四烯酸等生理活性羧酸。",
+          "keyRules": [
+            "一元酸脱羧：一般一元羧酸难直接脱羧；当 α-C 连有强吸电子基（-NO2、-X、-CN）时极易脱羧，例如 Cl3CCOOH 在 50℃ 下即脱羧生成 CHCl3 + CO2↑（第 14 页）。",
+            "二元羧酸受热规律口诀（第 15–18 页）：① 0、1 脱羧成羧酸（草酸、丙二酸受热脱羧成一元羧酸）；② 2、3 脱水成酸酐（丁二酸、戊二酸受热成环酐）；③ 4、5 脱水又脱羧（己二酸、庚二酸受热生成环酮）；④ 6 个以上暂不谈（高温脱水成高分子链状酸酐）。",
+            "重要羧酸：甲酸、乙酸及过氧乙酸（CH3COOOH）、苯甲酸、草酸、花生四烯酸（全顺式，体内转化为前列腺素 PGE 与 PGF）（第 18–19 页）。"
+          ],
+          "highlights": [
+            { "phrase": "0、1 脱羧成羧酸；2、3 脱水成酸酐；4、5 脱水又脱羧；6个以上暂不谈", "hint": "二元羧酸受热规律口诀" },
+            { "phrase": "Cl3CCOOH 在 50℃ 脱羧生成 CHCl3 + CO2", "hint": "吸电子基促进脱羧" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "O=C(O)C(Cl)(Cl)Cl", "label": "三氯乙酸", "formula": "Cl3CCOOH", "caption": "50℃ 易脱羧，第 14 页" },
+            { "kind": "smiles", "smiles": "O=C(O)CC(=O)O", "label": "丙二酸 (间隔1个碳，受热脱羧)", "caption": "第 15、18 页" },
+            { "kind": "smiles", "smiles": "O=C(O)CCCCC(=O)O", "label": "己二酸 (间隔4个碳，脱水脱羧成环戊酮)", "caption": "第 17–18 页" },
+            { "kind": "smiles", "smiles": "O=C1CCCC1", "label": "环戊酮", "caption": "第 17 页" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [14, 15, 16, 17, 18, 19]
+        }
+      ]
+    },
+    {
+      "id": "ch18-sec-02",
+      "title": "二、取代羧酸：羟基酸的性质与脱水规律",
+      "overview": "区分醇酸与酚酸，掌握羟基对酸性、氧化性的影响以及 α/β/γ-羟基酸受热的不同脱水方式与阿司匹林合成。",
+      "sourcePages": [20, 21, 22, 23, 24, 25, 26, 27, 28],
+      "points": [
+        {
+          "id": "ch18-kp-04",
+          "title": "羟基酸的分类命名、酸性比较与易氧化性",
+          "summary": "羟基酸包括醇酸和酚酸；两官能团相互诱导与共轭，使醇酸酸性增强、邻羟基苯甲酸酸性强于苯甲酸，且醇酸 α-OH 极易氧化。",
+          "keyRules": [
+            "常见羟基酸：乳酸（2-羟基丙酸/α-羟基丙酸）、苹果酸（羟基丁二酸）、酒石酸（2,3-二羟基丁二酸）、柠檬酸（枸橼酸，2-羟基丙-1,2,3-三甲酸，防凝血与利尿）、水杨酸（邻羟基苯甲酸/柳酸）、没食子酸（3,4,5-三羟基苯甲酸）（第 21–22、27 页）。",
+            "酸性规律：因羟基吸电子诱导效应，醇酸酸性比相应羧酸强；酚酸中邻位（水杨酸）酸性比苯甲酸强，间位增强甚微，对位比苯甲酸还弱（第 23 页）。",
+            "氧化反应：醇酸中的羟基比普通醇中的羟基更易氧化（如乳酸与丙酮酸之间的可逆氧化还原）（第 24、27 页）。"
+          ],
+          "highlights": [
+            { "phrase": "醇酸的酸性比相应的羧酸强", "hint": "羟基吸电子诱导" },
+            { "phrase": "邻位的酸性比苯甲酸强；间位的增强甚微；对位的酸性比苯甲酸还弱", "hint": "羟基苯甲酸酸性位次效应" },
+            { "phrase": "醇酸中的羟基比醇中的羟基易氧化", "hint": "乳酸→丙酮酸" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "CC(O)C(=O)O", "label": "乳酸 (2-羟基丙酸)", "caption": "第 21、27 页" },
+            { "kind": "smiles", "smiles": "O=C(O)CC(O)(C(=O)O)CC(=O)O", "label": "柠檬酸 (枸橼酸)", "caption": "第 22、27 页" },
+            { "kind": "smiles", "smiles": "O=C(O)c1ccccc1O", "label": "水杨酸 (邻羟基苯甲酸)", "caption": "第 22、28 页" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [21, 22, 23, 24, 27]
+        },
+        {
+          "id": "ch18-kp-05",
+          "title": "α/β/γ-羟基酸的脱水规律与阿司匹林合成",
+          "summary": "羟基酸受热脱水产物高度依赖羟基与羧基的相对位置；水杨酸与乙酸酐乙酰化制备阿司匹林是重要医药合成应用。",
+          "keyRules": [
+            "α-羟基酸受热：两分子间交叉脱水生成六元环状“交酯”（如乳酸受热生成丙交酯）（第 25 页）。",
+            "β-羟基酸受热：分子内脱去 α-H 与 β-OH，生成共轭的 α,β-不饱和酸（第 25 页）。",
+            "γ-羟基酸脱水：常温下即可自发分子内脱水，生成稳定的五元环“γ-内酯”（如丁-γ-内酯）；δ-羟基酸也能脱水成六元环 δ-内酯但较难；内酯呈中性，遇热碱溶液可水解成羟基酸盐（第 26 页）。",
+            "阿司匹林（乙酰水杨酸）：水杨酸与乙酐在磷酸（H3PO4）存在下共热生成乙酰水杨酸和乙酸，具有解热、镇痛、抗血栓及抗风湿作用，胃肠道刺激性小于水杨酸（第 28 页）。"
+          ],
+          "highlights": [
+            { "phrase": "-羟基酸受热时，分子间交叉脱水，形成交酯", "hint": "α-羟基酸脱水" },
+            { "phrase": "-羟基酸受热时，分子内脱水生成,-不饱和酸", "hint": "β-羟基酸脱水" },
+            { "phrase": "-羟基酸分子中的羟基和羧基在常温下即可脱水生成五元环的-内酯", "hint": "γ-羟基酸脱水" },
+            { "phrase": "水杨酸与乙酐在磷酸存在下共热而生成乙酰水杨酸", "hint": "阿司匹林合成条件" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "CC1OC(=O)C(C)OC1=O", "label": "丙交酯 (α-羟基酸脱水)", "caption": "第 25 页" },
+            { "kind": "smiles", "smiles": "C=CC(=O)O", "label": "丙烯酸 (β-羟基酸脱水示例)", "caption": "第 25 页" },
+            { "kind": "smiles", "smiles": "O=C1CCCO1", "label": "丁-γ-内酯 (γ-羟基酸常温成环)", "caption": "第 26 页" },
+            { "kind": "smiles", "smiles": "CC(=O)Oc1ccccc1C(=O)O", "label": "乙酰水杨酸 (阿司匹林)", "caption": "第 28 页" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [25, 26, 28]
+        }
+      ]
+    },
+    {
+      "id": "ch18-sec-03",
+      "title": "三、取代羧酸：羰基酸及酮式-烯醇式互变异构",
+      "overview": "区分 α-酮酸与 β-酮酸的脱羧条件，对比 β-酮酸（及 β-酮酸酯）的酮式分解与酸式分解，理解乙酰乙酸乙酯互变异构与医学酮体。",
+      "sourcePages": [29, 30, 31, 32, 33, 34],
+      "points": [
+        {
+          "id": "ch18-kp-06",
+          "title": "羰基酸的脱羧、酮式分解与酸式分解",
+          "summary": "α-酮酸与稀硫酸共热脱羧成醛；β-酮酸极不稳定，微热脱羧发生酮式分解，与浓碱共热则发生碳链断裂的酸式分解。",
+          "keyRules": [
+            "命名：羧基为主体基团，羰基作“氧亚基”取代基（如 2-氧亚基丁酸 / α-氧亚基丁酸）（第 29 页）。",
+            "α-酮酸脱羧：与稀硫酸共热，脱去 CO2 生成少一个碳原子的醛（第 30 页）。",
+            "β-酮酸酮式分解：β-酮酸比 α-酮酸更易脱羧，微热即可脱去 CO2 生成甲基酮（第 30 页）。",
+            "β-酮酸酸式分解：β-酮酸与浓碱（浓 NaOH）共热时，在 α-碳与 β-碳之间断裂，生成两分子羧酸盐（第 31 页）。"
+          ],
+          "highlights": [
+            { "phrase": "-酮酸与稀硫酸共热，生成少一个碳原子的醛和二氧化碳", "hint": "α-酮酸反应" },
+            { "phrase": "-酮酸的受热脱羧反应称为酮式分解", "hint": "微热脱羧得酮" },
+            { "phrase": "-酮酸与浓碱共热时，在-碳原子和-碳原子之间发生断裂，生成两分子羧酸盐，称为酸式分解", "hint": "浓碱断裂得两分子酸" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "CC(=O)C(=O)O", "label": "丙酮酸 (α-酮酸)", "caption": "第 30、34 页" },
+            { "kind": "smiles", "smiles": "CC(=O)CC(=O)O", "label": "β-氧亚基丁酸 (乙酰乙酸)", "caption": "第 30、34 页" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [29, 30, 31, 34]
+        },
+        {
+          "id": "ch18-kp-07",
+          "title": "酮式-烯醇式互变异构与医学酮体",
+          "summary": "含 β-二羰基（-CO-CH2-CO-）结构单元化合物易发生质子转移形成酮式与烯醇式动态平衡；掌握生物医学上的“酮体”组成。",
+          "keyRules": [
+            "互变异构现象：乙酰乙酸乙酯在通常情况下为酮式和烯醇式两种异构体的动态平衡混合物（第 32 页）。",
+            "结构规律：一般含 -C(=O)-CH2-C(=O)- 结构单元的化合物均可发生显著的酮式-烯醇互变（亚甲基两侧强吸电子羰基活化 α-H，且烯醇式能形成共轭及分子内氢键稳定）；普通单酮如丙酮烯醇式含量仅占 0.00025%（第 33 页）。",
+            "重要酮酸与酮体：丙酮酸、草酰乙酸、α-酮戊二酸；医学上把 β-氧亚基丁酸、β-羟基丁酸和丙酮三者统称为“酮体”（第 34 页）。"
+          ],
+          "highlights": [
+            { "phrase": "乙酰乙酸乙酯不是单一的物质，而是酮式和烯醇式两种异构体的混合物所形成的动态平衡体系", "hint": "互变异构定义" },
+            { "phrase": "-氧亚基丁酸、-羟基丁酸和丙酮三者在医学上统称为酮体", "hint": "酮体三组分" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "CCOC(=O)CC(=O)C", "label": "乙酰乙酸乙酯 (酮式)", "caption": "第 32 页" },
+            { "kind": "smiles", "smiles": "CCOC(=O)C=C(O)C", "label": "乙酰乙酸乙酯 (烯醇式)", "caption": "第 32 页" }
+          ],
+          "examFrequency": "medium",
+          "sourcePages": [32, 33, 34]
+        }
+      ]
+    },
+    {
+      "id": "ch18-sec-04",
+      "title": "四、羧酸衍生物的命名、酰化活性与三类取代反应",
+      "overview": "掌握酰卤、酸酐、酯、酰胺的命名与亲核酰基取代反应活性排序，对比水解、醇解与氨解的反应条件与产物差异。",
+      "sourcePages": [35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49],
+      "points": [
+        {
+          "id": "ch18-kp-08",
+          "title": "酰基及四类羧酸衍生物的命名与重要代表物",
+          "summary": "羧酸衍生物通式 RCOL，包括酰卤、酸酐、酯、酰胺；了解重要药物布洛芬（S(+)-布洛芬为主活性异构体）及乙酰氯、乙酐、光气。",
+          "keyRules": [
+            "酰卤与酸酐命名：酰基由羧酸改“酸”为“酰基”，如乙酰溴、苯甲酰氯、环己基甲酰氯；单酐称“某酸酐”（乙酐、苯甲酸酐），混酐将简单羧酸放前（乙酸丙酸酐/乙丙酐），环酐如丁二酸酐、邻苯二甲酸酐（第 36–38 页）。",
+            "酯的命名：一元醇的酯称“某酸某(醇)酯”（乙酸甲酯、乙酸苄酯）；多元醇或二元酸可称乙二酸单乙酯（乙二酸氢乙酯）、乙二酸乙甲酯、乙二酸二乙酯（第 39 页）。",
+            "重要化合物：乙酰氯（CH3COCl）、乙酐（(CH3CO)2O）、光气（COCl2）、蜡；布洛芬通过抑制前列腺素（PG）合成发挥抗炎镇痛作用，主要活性异构体为 S(+)-布洛芬（第 46–49 页）。"
+          ],
+          "highlights": [
+            { "phrase": "混酐：“简单羧酸名”＋“复杂羧酸名”＋“酐”", "hint": "混酐命名顺序" },
+            { "phrase": "主要发挥活性的是S(+)-布洛芬", "hint": "手性药物构型考点" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "O=C(Cl)c1ccccc1", "label": "苯甲酰氯", "caption": "第 37 页" },
+            { "kind": "smiles", "smiles": "CC(=O)OC(=O)C", "label": "乙酐 (乙酸酐)", "caption": "第 38、46 页" },
+            { "kind": "smiles", "smiles": "O=C1OC(=O)c2ccccc12", "label": "邻苯二甲酸酐", "caption": "第 38 页" },
+            { "kind": "smiles", "smiles": "CC(=O)OCc1ccccc1", "label": "乙酸苯甲酯 (乙酸苄酯)", "caption": "第 39 页" },
+            { "kind": "smiles", "smiles": "O=C(Cl)Cl", "label": "光气", "formula": "COCl2", "caption": "第 46 页" },
+            { "kind": "smiles", "smiles": "CC(C)Cc1ccc(C(C)C(=O)O)cc1", "label": "布洛芬", "caption": "第 47 页" }
+          ],
+          "examFrequency": "medium",
+          "sourcePages": [35, 36, 37, 38, 39, 46, 47]
+        },
+        {
+          "id": "ch18-kp-09",
+          "title": "羧酸衍生物酰化活性排序及水解、醇解、氨解规律",
+          "summary": "亲核试剂进攻酰基碳取代离去基团 -L 称为亲核酰基取代（酰基化）；必须熟记四大衍生物的活性排序及各自与水、醇、氨/胺反应条件。",
+          "keyRules": [
+            "反应活性排序（必考）：酰卤 (RCOX) > 酸酐 (RCOOCOR) > 酯 (RCOOR') > 酰胺 (RCONH2)；酰卤和酸酐是优良酰化剂（第 42 页）。",
+            "水解反应：酰卤与水立即反应；酸酐在热水中反应较快；酯需碱（不可逆完全水解）或无机酸（可逆）催化加热才水解；酰胺水解较酯更困难（第 43 页）。",
+            "醇解反应：酰卤与醇、酚很快反应（制常法难合成的酯）；酸酐可与绝大多数醇或酚反应得酯和羧酸；酯的醇解又称酯交换反应（可用于由低级醇制备高级醇/酯）（第 44 页）。",
+            "氨解反应：氨或胺亲核性比水强，故氨解比水解容易；酰卤、酸酐较低温度即可反应成酰胺；酯的氨解只需加热不需催化剂；酰胺氨解可逆需更强且过量胺；3°胺因氮上无氢不能发生氨解反应（第 45 页）。"
+          ],
+          "highlights": [
+            { "phrase": "酰卤 > 酸酐 > 酯 > 酰胺", "hint": "羧酸衍生物亲核酰基取代活性序" },
+            { "phrase": "酯的醇解也叫酯交换反应", "hint": "酯醇解别名" },
+            { "phrase": "氨或胺亲核性比水强，故氨解比水解容易；3o胺不能发生氨解反应", "hint": "氨解核心特点" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [40, 41, 42, 43, 44, 45]
+        }
+      ]
+    }
+  ],
+  "reactions": [
+    {
+      "id": "ch18-rxn-01",
+      "chapterId": "ch18",
+      "name": "羧酸与碳酸氢钠反应（区别羧酸与酚）",
+      "substrates": [
+        { "kind": "smiles", "smiles": "CC(=O)O", "label": "乙酸", "formula": "CH3COOH" }
+      ],
+      "reagentsAbove": "\\text{NaHCO}_3",
+      "conditionsBelow": "\\text{H}_2\\text{O}",
+      "products": [
+        { "kind": "smiles", "smiles": "CC(=O)[O-].[Na+]", "label": "乙酸钠 (+ CO2↑ + H2O)", "formula": "CH3COONa" }
+      ],
+      "selectivityHint": "羧酸酸性强于碳酸（pKa ~4–5 vs 碳酸 ~6.4）及苯酚，能使 NaHCO3 分解产生 CO2 气泡；普通酚不能。",
+      "mechanismNote": "羧基中 O-H 与羰基形成 p-π 共轭，氧上负电荷分散使羧酸根高度稳定（第 7–9 页）。",
+      "examTrap": "注意特殊强吸电子酚（如 2,4,6-三硝基苯酚/苦味酸）酸性远强于一般酚，但常规考题中以苯酚不与 NaHCO3 反应为准。",
+      "tags": ["酸性", "鉴别反应", "羧酸"],
+      "sourcePages": [7, 8, 9]
+    },
+    {
+      "id": "ch18-rxn-02",
+      "chapterId": "ch18",
+      "name": "羧酸转化为酰卤（PCl3 / PCl5 / SOCl2）",
+      "substrates": [
+        { "kind": "smiles", "smiles": "CC(=O)O", "label": "乙酸", "formula": "CH3COOH" }
+      ],
+      "reagentsAbove": "\\text{SOCl}_2\\text{ (或 }\\text{PCl}_3/\\text{PCl}_5\\text{)}",
+      "conditionsBelow": "\\text{羟基被卤原子取代}",
+      "products": [
+        { "kind": "smiles", "smiles": "CC(=O)Cl", "label": "乙酰氯 (+ HCl↑ + SO2↑)", "formula": "CH3COCl" }
+      ],
+      "selectivityHint": "SOCl2（氯化亚砜）反应副产物为气体 HCl 与 SO2，易于分离提纯。",
+      "mechanismNote": "羧基中的 -OH 被卤素原子取代，是制备高活性酰化剂酰卤的主要途径（第 10 页）。",
+      "examTrap": "区分三种卤化试剂副产物：PCl3 → H3PO3；PCl5 → POCl3 + HCl；SOCl2 → HCl↑ + SO2↑。",
+      "tags": ["酰卤制备", "羟基取代", "羧酸"],
+      "sourcePages": [10]
+    },
+    {
+      "id": "ch18-rxn-03",
+      "chapterId": "ch18",
+      "name": "羧酸酯化反应（酰氧断裂机理）",
+      "substrates": [
+        { "kind": "smiles", "smiles": "CC(=O)O", "label": "乙酸", "formula": "CH3COOH" },
+        { "kind": "smiles", "smiles": "CCO", "label": "乙醇", "formula": "CH3CH2OH" }
+      ],
+      "reagentsAbove": "\\text{H}^+",
+      "conditionsBelow": "\\text{可逆反应（酸脱羟基、醇脱氢）}",
+      "products": [
+        { "kind": "smiles", "smiles": "CCOC(=O)C", "label": "乙酸乙酯 (+ H2O)", "formula": "CH3COOCH2CH3" }
+      ],
+      "selectivityHint": "使用 18O 标记乙醇（CH3CH2-18OH）实验证明 18O 保留在酯的烷氧基中，生成普通水 H2O，证明断键方式为酰氧断裂。",
+      "mechanismNote": "质子酸催化下醇亲核进攻质子化羧基碳，经过四面体中间体后脱去一分子水（第 12–13 页）。",
+      "examTrap": "切勿写成“醇脱羟基、酸脱氢”！18O 同位素示踪证明酯化确为“酸脱羟基、醇脱氢”（酰氧断裂）。",
+      "tags": ["酯化反应", "酰氧断裂", "同位素示踪"],
+      "sourcePages": [12, 13]
+    },
+    {
+      "id": "ch18-rxn-04",
+      "chapterId": "ch18",
+      "name": "二元羧酸受热反应（脱水成环酐 / 脱水脱羧成环酮）",
+      "substrates": [
+        { "kind": "smiles", "smiles": "O=C(O)CCCCC(=O)O", "label": "己二酸 (间隔 4 个碳)", "formula": "HOOC(CH2)4COOH" }
+      ],
+      "reagentsAbove": "\\Delta",
+      "conditionsBelow": "\\text{4、5 间隔：脱水又脱羧}",
+      "products": [
+        { "kind": "smiles", "smiles": "O=C1CCCC1", "label": "环戊酮 (+ CO2↑ + H2O)", "formula": "C5H8O" }
+      ],
+      "selectivityHint": "间隔 0/1 碳（草酸、丙二酸）→脱羧得一元酸；间隔 2/3 碳（丁二酸、戊二酸）→脱水得五/六元环酐；间隔 4/5 碳（己二酸、庚二酸）→脱水脱羧得五/六元环酮。",
+      "mechanismNote": "反应方向由生成五元或六元环的热力学稳定性驱动（第 15–18 页）。",
+      "examTrap": "看清两个羧基之间的亚甲基数 n（HOOC-(CH2)n-COOH）：n=4 的己二酸脱去 1 个碳成五元环酮（环戊酮），不要数成环己酮！",
+      "tags": ["二元羧酸", "环酮", "环酐", "热解规律"],
+      "sourcePages": [11, 12, 15, 16, 17, 18]
+    },
+    {
+      "id": "ch18-rxn-05",
+      "chapterId": "ch18",
+      "name": "α-吸电子取代羧酸脱羧反应",
+      "substrates": [
+        { "kind": "smiles", "smiles": "O=C(O)C(Cl)(Cl)Cl", "label": "三氯乙酸", "formula": "Cl3CCOOH" }
+      ],
+      "reagentsAbove": "\\Delta",
+      "conditionsBelow": "50\\ ^\\circ\\text{C}",
+      "products": [
+        { "kind": "smiles", "smiles": "ClC(Cl)Cl", "label": "氯仿 (+ CO2↑)", "formula": "CHCl3" }
+      ],
+      "selectivityHint": "普通一元羧酸极难直接脱羧；α-碳连有 -NO2、-X、-CN 等强吸电子基团时脱羧极易进行。",
+      "mechanismNote": "强吸电子基团稳定了脱羧过渡态及生成的碳负离子，显著降低活化能（第 14 页）。",
+      "examTrap": "记清温度条件：三氯乙酸只需 50℃ 温和加热即可顺利脱羧得氯仿。",
+      "tags": ["脱羧反应", "取代羧酸"],
+      "sourcePages": [14]
+    },
+    {
+      "id": "ch18-rxn-06",
+      "chapterId": "ch18",
+      "name": "α-羟基酸受热交叉脱水成交酯",
+      "substrates": [
+        { "kind": "smiles", "smiles": "CC(O)C(=O)O", "label": "乳酸 (2 分子 α-羟基酸)", "formula": "2 CH3CH(OH)COOH" }
+      ],
+      "reagentsAbove": "\\Delta",
+      "conditionsBelow": "\\text{分子间交叉脱水}",
+      "products": [
+        { "kind": "smiles", "smiles": "CC1OC(=O)C(C)OC1=O", "label": "丙交酯 (+ 2 H2O)", "formula": "C6H8O4" }
+      ],
+      "selectivityHint": "区别三类羟基酸：α-羟基酸→两分子交叉脱水成六元环交酯；β-羟基酸→分子内脱水成 α,β-不饱和酸；γ-羟基酸→常温分子内脱水成五元环 γ-内酯。",
+      "mechanismNote": "一分子的羟基与另一分子的羧基交叉发生两步酯化形成稳定六元二内酯环（第 25–26 页）。",
+      "examTrap": "注意 γ-羟基酸成五元环内酯无需强热（常温即可发生），且内酯为中性化合物，遇热碱才水解回羟基酸盐。",
+      "tags": ["羟基酸", "脱水规律", "交酯与内酯"],
+      "sourcePages": [25, 26]
+    },
+    {
+      "id": "ch18-rxn-07",
+      "chapterId": "ch18",
+      "name": "水杨酸乙酰化合成阿司匹林",
+      "substrates": [
+        { "kind": "smiles", "smiles": "O=C(O)c1ccccc1O", "label": "水杨酸 (邻羟基苯甲酸)", "formula": "o-HOC6H4COOH" }
+      ],
+      "reagentsAbove": "(\\text{CH}_3\\text{CO})_2\\text{O}",
+      "conditionsBelow": "\\text{H}_3\\text{PO}_4,\\ \\Delta",
+      "products": [
+        { "kind": "smiles", "smiles": "CC(=O)Oc1ccccc1C(=O)O", "label": "乙酰水杨酸 (+ CH3COOH)", "formula": "o-CH3COOC6H4COOH" }
+      ],
+      "selectivityHint": "使用乙酐（酸酐）在磷酸催化下对水杨酸的酚羟基进行酰化（酚羟基难以直接与羧酸高效酯化）。",
+      "mechanismNote": "水杨酸酚羟基进攻乙酐羰基完成 O-乙酰化，副产一分子乙酸（第 28、44 页）。",
+      "examTrap": "阿司匹林分子保留了游离羧基（-COOH），仍具有酸性并可溶于 NaHCO3；因其酚羟基已被酯化保护，不再与 FeCl3 显色（可检验阿司匹林中是否混有未反应的水杨酸）。",
+      "tags": ["阿司匹林", "乙酰化", "酸酐醇解"],
+      "sourcePages": [28, 44]
+    },
+    {
+      "id": "ch18-rxn-08",
+      "chapterId": "ch18",
+      "name": "β-酮酸的酮式分解与酸式分解",
+      "substrates": [
+        { "kind": "smiles", "smiles": "CC(=O)CC(=O)O", "label": "β-氧亚基丁酸 (乙酰乙酸)", "formula": "CH3COCH2COOH" }
+      ],
+      "reagentsAbove": "\\text{微热 (酮式分解)}\\ /\\ \\text{浓 NaOH, }\\Delta\\text{ (酸式分解)}",
+      "conditionsBelow": "\\text{视反应条件二选一}",
+      "products": [
+        { "kind": "smiles", "smiles": "CC(=O)C", "label": "酮式分解产物：丙酮 (+ CO2↑)", "formula": "CH3COCH3" },
+        { "kind": "smiles", "smiles": "CC(=O)[O-].[Na+]", "label": "酸式分解产物：2 分子乙酸钠", "formula": "2 CH3COONa" }
+      ],
+      "selectivityHint": "微热（或稀碱/酸）发生脱羧称为“酮式分解”得酮；浓 NaOH 共热在 α-C 与 β-C 间断裂称为“酸式分解”得两分子羧酸盐。",
+      "mechanismNote": "另注意 α-酮酸与稀硫酸共热脱羧生成少一碳的醛和 CO2（第 30–31 页）。",
+      "examTrap": "务必看清试剂浓度与反应名称：浓碱共热对应“酸式分解”（断 Cα-Cβ 键得羧酸盐），微热对应“酮式分解”（脱羧得酮）。",
+      "tags": ["β-酮酸", "酮式分解", "酸式分解"],
+      "sourcePages": [30, 31]
+    },
+    {
+      "id": "ch18-rxn-09",
+      "chapterId": "ch18",
+      "name": "羧酸衍生物亲核酰基取代（水解/醇解/氨解）",
+      "substrates": [
+        { "kind": "smiles", "smiles": "CC(=O)Cl", "label": "乙酰氯 (最高活性)", "formula": "CH3COCl" }
+      ],
+      "reagentsAbove": "\\text{H}_2\\text{O}\\ /\\ \\text{R'OH}\\ /\\ \\text{NH}_3",
+      "conditionsBelow": "\\text{活性：酰卤 > 酸酐 > 酯 > 酰胺}",
+      "products": [
+        { "kind": "smiles", "smiles": "CC(=O)O", "label": "水解：乙酸", "formula": "CH3COOH" },
+        { "kind": "smiles", "smiles": "CCOC(=O)C", "label": "醇解：乙酸乙酯", "formula": "CH3COOCH2CH3" },
+        { "kind": "smiles", "smiles": "CC(=O)N", "label": "氨解：乙酰胺", "formula": "CH3CONH2" }
+      ],
+      "selectivityHint": "亲核酰基取代总活性：酰卤 > 酸酐 > 酯 > 酰胺；氨/胺亲核性强于水，故氨解比水解容易。",
+      "mechanismNote": "亲核试剂进攻酰基 δ+ 碳原子取代离去基团 -L（-Cl、-OCOR、-OR'、-NH2）（第 41–45 页）。",
+      "examTrap": "3°胺（叔胺，如 R3N）因氮上无活泼氢原子，不能发生氨解反应；酯水解时碱催化可完全水解而酸催化可逆。",
+      "tags": ["羧酸衍生物", "亲核酰基取代", "活性排序"],
+      "sourcePages": [41, 42, 43, 44, 45]
+    }
+  ],
+  "matrices": [
+    {
+      "id": "ch18-mat-01",
+      "title": "羧酸衍生物（酰卤/酸酐/酯/酰胺）结构、活性与反应条件对比",
+      "subtitle": "提炼自第十八章第 42–45 页核心对比表",
+      "relatedChapterIds": ["ch18"],
+      "columns": [
+        { "key": "halide", "label": "酰卤 (RCOX)", "accent": "danger" },
+        { "key": "anhydride", "label": "酸酐 (RCOOCOR')", "accent": "warning" },
+        { "key": "ester", "label": "酯 (RCOOR')", "accent": "info" },
+        { "key": "amide", "label": "酰胺 (RCONH2)", "accent": "primary" }
+      ],
+      "rows": [
+        {
+          "dimension": "亲核酰基取代活性",
+          "cells": {
+            "halide": "第 1（最高活性，优良酰化剂）",
+            "anhydride": "第 2（较高活性，优良酰化剂）",
+            "ester": "第 3（中等活性）",
+            "amide": "第 4（活性最低）"
+          }
+        },
+        {
+          "dimension": "水解条件 (H2O)",
+          "cells": {
+            "halide": "与水立即剧烈反应生成羧酸 + HX",
+            "anhydride": "在热水中反应较快生成两分子羧酸",
+            "ester": "需酸（可逆）或碱（完全水解）催化并加热",
+            "amide": "水解较酯更困难（需酸或碱长时间加热）"
+          }
+        },
+        {
+          "dimension": "醇解条件 (ROH / ArOH)",
+          "cells": {
+            "halide": "与醇、酚很快反应（制常法难合成的酯）",
+            "anhydride": "可与绝大多数醇或酚反应得酯 + 羧酸",
+            "ester": "酯交换反应（由低级醇制备高级醇/酯）",
+            "amide": "极难发生"
+          }
+        },
+        {
+          "dimension": "氨解条件 (NH3 / 1°或2°胺)",
+          "cells": {
+            "halide": "较低温度下反应生成酰胺 + NH4X",
+            "anhydride": "较低温度下反应生成酰胺 + 羧酸铵",
+            "ester": "一般只需加热而不必用催化剂",
+            "amide": "可逆，需亲核性更强且过量的胺（3°胺不反应）"
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "活性高低排序：酰卤 > 酸酐 > 酯 > 酰胺（活性高者可转化为活性低者）。",
+        "记住两个特例结论：酯的醇解又称酯交换；3°胺不能发生氨解反应。"
+      ],
+      "sourcePages": [42, 43, 44, 45]
+    },
+    {
+      "id": "ch18-mat-02",
+      "title": "二元羧酸与羟基酸受热反应规律速记矩阵",
+      "subtitle": "提炼自第十八章第 15–18、25–26 页",
+      "relatedChapterIds": ["ch18"],
+      "columns": [
+        { "key": "spacing", "label": "间隔碳数 / 羟基位次", "accent": "primary" },
+        { "key": "dicarboxylic", "label": "二元羧酸受热结果", "accent": "info" },
+        { "key": "hydroxyacid", "label": "羟基酸受热/常温结果", "accent": "warning" }
+      ],
+      "rows": [
+        {
+          "dimension": "0, 1 碳 / α-位",
+          "cells": {
+            "spacing": "间隔 0/1 碳（草酸、丙二酸）| α-羟基酸",
+            "dicarboxylic": "脱羧生成一元羧酸（+ CO2）",
+            "hydroxyacid": "两分子间交叉脱水生成六元环交酯"
+          }
+        },
+        {
+          "dimension": "2, 3 碳 / β-位",
+          "cells": {
+            "spacing": "间隔 2/3 碳（丁二酸、戊二酸）| β-羟基酸",
+            "dicarboxylic": "分子内脱水生成五/六元环状酸酐",
+            "hydroxyacid": "分子内脱水生成 α,β-不饱和酸"
+          }
+        },
+        {
+          "dimension": "4, 5 碳 / γ, δ-位",
+          "cells": {
+            "spacing": "间隔 4/5 碳（己二酸、庚二酸）| γ, δ-羟基酸",
+            "dicarboxylic": "脱水又脱羧生成五/六元环酮",
+            "hydroxyacid": "γ-羟基酸常温成五元 γ-内酯（δ-成六元 δ-内酯较难）"
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "二元酸口诀：“0、1 脱羧成羧酸，2、3 脱水成酸酐，4、5 脱水又脱羧，6 个以上暂不谈”。",
+        "羟基酸口诀：“α-成交酯，β-成烯酸，γ/δ-成内酯”。"
+      ],
+      "sourcePages": [15, 16, 17, 18, 25, 26]
+    }
+  ],
+  "identifications": [
+    {
+      "id": "ch18-id-01",
+      "title": "碳酸氢钠溶液区分羧酸与酚类",
+      "reagent": "NaHCO3 水溶液",
+      "conditions": "室温",
+      "phenomenon": "产生无色二氧化碳气体气泡，羧酸溶解。",
+      "targetGroups": ["羧酸 (RCOOH / ArCOOH)"],
+      "positiveExamples": [
+        "乙酸、苯甲酸、水杨酸等羧酸加入 NaHCO3 立即产生 CO2 气泡"
+      ],
+      "negativeOrExceptions": [
+        "苯酚等一般酚类不与 NaHCO3 反应放出 CO2（但可溶于 NaOH）"
+      ],
+      "relatedChapterIds": ["ch16", "ch18"],
+      "sourcePages": [9]
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "ch18-q01",
+      "chapterId": "ch18",
+      "type": "identification",
+      "stem": "向下列四种化合物的样品中分别加入 NaHCO3 水溶液，能观察到明显 CO2 气泡放出的是？",
+      "options": [
+        { "id": "A", "text": "苯酚 (C6H5OH)", "structure": { "kind": "smiles", "smiles": "Oc1ccccc1", "label": "苯酚" } },
+        { "id": "B", "text": "乙醇 (CH3CH2OH)", "structure": { "kind": "smiles", "smiles": "CCO", "label": "乙醇" } },
+        { "id": "C", "text": "苯甲酸 (C6H5COOH)", "structure": { "kind": "smiles", "smiles": "O=C(O)c1ccccc1", "label": "苯甲酸" } },
+        { "id": "D", "text": "乙酸乙酯 (CH3COOCH2CH3)", "structure": { "kind": "smiles", "smiles": "CCOC(=O)C", "label": "乙酸乙酯" } }
+      ],
+      "correctOptionId": "C",
+      "explanation": "课件第 9 页：羧酸酸性比碳酸强，能分解碳酸氢钠放出 CO2；而酚（酸性弱于碳酸）、醇和酯均不能与 NaHCO3 反应放出 CO2。",
+      "relatedReactionId": "ch18-rxn-01",
+      "sourcePages": [9]
+    },
+    {
+      "id": "ch18-q02",
+      "chapterId": "ch18",
+      "type": "product-reagent",
+      "stem": "将丁二酸（HOOCCH2CH2COOH）和己二酸（HOOC(CH2)4COOH）分别单独加热，得到的环状主要产物依次是？",
+      "options": [
+        { "id": "A", "text": "丁二酸 → 丁二酸酐；己二酸 → 环己酮" },
+        { "id": "B", "text": "丁二酸 → 丁二酸酐；己二酸 → 环戊酮" },
+        { "id": "C", "text": "丁二酸 → 丙酸；己二酸 → 己二酸酐" },
+        { "id": "D", "text": "丁二酸 → 环丙酮；己二酸 → 环戊酮" }
+      ],
+      "correctOptionId": "B",
+      "explanation": "课件第 15–18 页“0、1 脱羧成羧酸，2、3 脱水成酸酐，4、5 脱水又脱羧”：丁二酸两羧基间隔 2 个碳，受热脱水成五元环状丁二酸酐；己二酸两羧基间隔 4 个碳，受热脱水又脱羧（少一个碳）生成五元环酮——环戊酮。",
+      "relatedReactionId": "ch18-rxn-04",
+      "sourcePages": [15, 16, 17, 18]
+    },
+    {
+      "id": "ch18-q03",
+      "chapterId": "ch18",
+      "type": "product-reagent",
+      "stem": "α-羟基酸（如乳酸）、β-羟基酸和 γ-羟基酸脱水反应得到的主要产物类型依次是？",
+      "options": [
+        { "id": "A", "text": "交酯、α,β-不饱和酸、γ-内酯" },
+        { "id": "B", "text": "α,β-不饱和酸、交酯、γ-内酯" },
+        { "id": "C", "text": "内酯、交酯、α,β-不饱和酸" },
+        { "id": "D", "text": "环酮、α,β-不饱和酸、交酯" }
+      ],
+      "correctOptionId": "A",
+      "explanation": "课件第 25–26 页：α-羟基酸受热分子间交叉脱水生成交酯（如丙交酯）；β-羟基酸受热分子内脱水生成 α,β-不饱和酸；γ-羟基酸常温下即脱水生成五元环 γ-内酯。",
+      "relatedReactionId": "ch18-rxn-06",
+      "sourcePages": [25, 26]
+    },
+    {
+      "id": "ch18-q04",
+      "chapterId": "ch18",
+      "type": "product-reagent",
+      "stem": "乙酰乙酸（CH3COCH2COOH）在“微热”条件和“浓 NaOH 共热”条件下，发生的主要反应名称及产物分别是？",
+      "stemStructures": [
+        { "kind": "smiles", "smiles": "CC(=O)CC(=O)O", "label": "乙酰乙酸" }
+      ],
+      "options": [
+        { "id": "A", "text": "微热：酸式分解生成乙酸钠；浓碱：酮式分解生成丙酮" },
+        { "id": "B", "text": "微热：酮式分解生成丙酮和 CO2；浓碱：酸式分解生成两分子乙酸钠" },
+        { "id": "C", "text": "两条件下均只脱羧生成丙酮" },
+        { "id": "D", "text": "微热生成乙醛；浓碱生成丙酮" }
+      ],
+      "correctOptionId": "B",
+      "explanation": "课件第 30–31 页：β-酮酸受热脱羧称为酮式分解（生成丙酮 + CO2）；与浓碱共热在 α-C 与 β-C 间断裂生成两分子羧酸盐称为酸式分解。",
+      "relatedReactionId": "ch18-rxn-08",
+      "sourcePages": [30, 31]
+    },
+    {
+      "id": "ch18-q05",
+      "chapterId": "ch18",
+      "type": "mechanism-comparison",
+      "stem": "关于羧酸衍生物的亲核酰基取代反应活性与性质，下列说法错误的是？",
+      "options": [
+        { "id": "A", "text": "酰化反应活性顺序为：酰卤 > 酸酐 > 酯 > 酰胺" },
+        { "id": "B", "text": "酯的醇解也称酯交换反应，可用于由低级醇制备高级醇" },
+        { "id": "C", "text": "氨或胺亲核性强于水，故氨解比水解容易，3°胺同样容易发生氨解反应" },
+        { "id": "D", "text": "羧酸酯化反应在 18O 示踪下证实为“酸脱羟基、醇脱氢”（酰氧断裂）" }
+      ],
+      "correctOptionId": "C",
+      "explanation": "课件第 45 页明确指出：3°胺（叔胺）氮原子上无氢，不能发生氨解反应！其余选项 A（第 42 页）、B（第 44 页）、D（第 13 页）均完全正确。",
+      "relatedReactionId": "ch18-rxn-09",
+      "sourcePages": [13, 42, 44, 45]
+    },
+    {
+      "id": "ch18-q06",
+      "chapterId": "ch18",
+      "type": "nomenclature",
+      "stem": "关于临床与医学重点化合物，下列哪项说法符合第十八章课件内容？",
+      "options": [
+        { "id": "A", "text": "水杨酸与乙酸在常温下直接混合即可高效生成阿司匹林" },
+        { "id": "B", "text": "医学上“酮体”是指丙酮酸、草酰乙酸和 α-酮戊二酸" },
+        { "id": "C", "text": "布洛芬主要发挥抑制 PG 合成药理活性的异构体是 S(+)-布洛芬" },
+        { "id": "D", "text": "对羟基苯甲酸由于邻近基团效应，酸性强于苯甲酸" }
+      ],
+      "correctOptionId": "C",
+      "explanation": "课件第 47 页：布洛芬主要发挥活性的是 S(+)-布洛芬；A 错（第 28 页：水杨酸与乙酐在 H3PO4 存在下共热制阿司匹林）；B 错（第 34 页：酮体指 β-氧亚基丁酸、β-羟基丁酸和丙酮）；D 错（第 23 页：邻位水杨酸比苯甲酸强，对位比苯甲酸还弱）。",
+      "relatedKnowledgeId": "ch18-kp-08",
+      "sourcePages": [23, 28, 34, 47]
+    }
+  ],
+  "figureAuditList": [
+    {
+      "pageNumber": 15,
+      "reason": "含二元羧酸（草酸、丙二酸）受热脱羧反应具体化学方程式图片",
+      "recommendedAssetKind": "figureImage",
+      "priority": "medium"
+    },
+    {
+      "pageNumber": 16,
+      "reason": "含丁二酸、戊二酸受热脱水成五元/六元环酐结构反应图",
+      "recommendedAssetKind": "figureImage",
+      "priority": "medium"
+    },
+    {
+      "pageNumber": 17,
+      "reason": "含己二酸、庚二酸脱水脱羧成环戊酮、环己酮具体反应式图片",
+      "recommendedAssetKind": "figureImage",
+      "priority": "medium"
+    },
+    {
+      "pageNumber": 34,
+      "reason": "含丙酮酸、草酰乙酸及酮体三组分结构式图片",
+      "recommendedAssetKind": "figureImage",
+      "priority": "medium"
+    }
+  ]
+}

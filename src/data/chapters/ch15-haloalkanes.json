@@ -1,0 +1,410 @@
+{
+  "id": "ch15",
+  "chapterNumber": 15,
+  "slug": "ch15-haloalkanes",
+  "title": "第十五章 卤代烃",
+  "sourceFile": "5-第十五章 卤代烃.pdf",
+  "totalPages": 17,
+  "highFreqSummary": [
+    "卤代烃按卤原子连接碳类型分为伯(1°)、仲(2°)、叔(3°)卤代烷；不饱和卤代烃分为乙烯型、烯丙型(及苄基型)与孤立型（第 3 页）。",
+    "化学核心围绕极性 C-X 键展开两类主反应：亲核取代（水解、氰解、醇解/Williamson 合成、AgNO3 乙醇鉴别）与 β-消除（KOH/乙醇，遵循查依采夫 Saytzeff 规则）（第 8–13 页）。",
+    "脱卤化氢消除活性：叔卤代烷 > 仲卤代烷 > 伯卤代烷；碘代烷 > 溴代烷 > 氯代烷（第 14 页）。",
+    "三类卤代烯烃活泼性排序（AgNO3/乙醇鉴别考点）：烯丙基型/苄基型（常温生成 AgX↓）> 孤立型（加热生成 AgX↓）> 乙烯型/苯基型（加热无反应）（第 15–16 页）。"
+  ],
+  "sections": [
+    {
+      "id": "ch15-sec-01",
+      "title": "一、卤代烃的分类、命名与物理性质",
+      "overview": "掌握卤代烃的多维度分类、普通命名法与系统命名法，以及极性 C-X 键带来的物性特点。",
+      "sourcePages": [2, 3, 4, 5, 6, 7],
+      "points": [
+        {
+          "id": "ch15-kp-01",
+          "title": "卤代烃分类与系统/普通命名规则",
+          "summary": "烃分子中氢原子被卤素取代后的产物。注意伯/仲/叔卤代烷以及乙烯型、烯丙型、苄基型、孤立型的结构差异。",
+          "keyRules": [
+            "普通命名法（简单卤代烃）：(a) 卤（代）某烃（如碘代甲烷、氯乙烯、溴苯）；(b) 某烃基卤（如叔丁基溴、苄基氯/氯化苄、烯丙基溴）（第 4 页）。",
+            "系统命名法：以烃为母体，卤原子作取代基；不饱和卤代烃应使不饱和键取得最小编号（如 5,6-二氯己-2-烯）（第 5 页）。",
+            "芳香族卤代烃：卤素直接连在芳环上以芳烃为母体（如 1-溴-4-氯苯、2-氯甲苯）；连在芳环侧链时以链烃为母体，芳基和卤原子均作取代基（如 2-碘-4-苯基戊烷）（第 6 页）。"
+          ],
+          "highlights": [
+            { "phrase": "不饱和键取得最小编号", "hint": "不饱和卤代烃编号优先顺序" },
+            { "phrase": "连在芳环侧链时以链烃为母体，芳基和卤原子均作取代基", "hint": "2-碘-4-苯基戊烷" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "CCC(C)C(C)Cl", "label": "2-氯-3-甲基戊烷", "caption": "第 5 页" },
+            { "kind": "smiles", "smiles": "CC(C)CC(C)Cl", "label": "2-氯-4-甲基戊烷", "caption": "第 5 页" },
+            { "kind": "smiles", "smiles": "CC=CCC(Cl)CCl", "label": "5,6-二氯己-2-烯", "caption": "不饱和键最小编号，第 5 页" },
+            { "kind": "smiles", "smiles": "Brc1ccc(Cl)cc1", "label": "1-溴-4-氯苯", "caption": "卤素连芳环上以芳烃为母体，第 6 页" },
+            { "kind": "smiles", "smiles": "CC(I)CC(C)c1ccccc1", "label": "2-碘-4-苯基戊烷", "caption": "卤素在侧链时以戊烷为母体，第 6 页" }
+          ],
+          "sourcePages": [2, 3, 4, 5, 6]
+        },
+        {
+          "id": "ch15-kp-02",
+          "title": "物理性质规律",
+          "summary": "C-X 键具极性，影响分子间作用力与溶解度。",
+          "keyRules": [
+            "沸点比同碳原子数的烃高（因为 C-X 键有极性）（第 7 页）。",
+            "难溶于水（不能与水分子形成氢键）（第 7 页）。"
+          ],
+          "highlights": [
+            { "phrase": "沸点比同碳原子数的烃高", "hint": "C-X 极性" },
+            { "phrase": "难溶于水（不能与水分子形成氢键）", "hint": "溶解度规律" }
+          ],
+          "sourcePages": [7]
+        }
+      ]
+    },
+    {
+      "id": "ch15-sec-02",
+      "title": "二、卤代烃的核心化学性质：亲核取代与 β-消除",
+      "overview": "围绕 C-X 极性共价键的亲核取代(SN)反应通式与各类亲核试剂产物，以及 KOH/乙醇条件下的 β-消除(查依采夫规则)与活性排序。",
+      "sourcePages": [8, 9, 10, 11, 12, 13, 14],
+      "points": [
+        {
+          "id": "ch15-kp-03",
+          "title": "亲核取代反应（SN）与主要反应类型",
+          "summary": "由亲核试剂 Nu- 进攻带部分正电荷的碳原子引起卤素离去的取代反应，通式：RCH2X + Nu- -> RCH2Nu + X-。",
+          "keyRules": [
+            "被羟基取代（碱性水解）：RX + NaOH(H2O) -> ROH + NaX（第 8–9 页）。",
+            "被氰基取代（增长碳链）：RX + CN-(乙醇) -> RCN + X-；产物腈在 H2O/H+ 条件下进一步水解生成羧酸 RCOOH（第 9 页）。",
+            "被烷氧基取代（合成醚）：R-X + NaOR' -> ROR' + NaX（第 10 页）。",
+            "与硝酸银乙醇溶液反应：RX + AgNO3(乙醇) -> RONO2 + AgX↓（用于卤代烃结构鉴别）（第 10 页）。"
+          ],
+          "highlights": [
+            { "phrase": "RCN 在 H2O/H+ 条件下进一步水解生成羧酸 RCOOH", "hint": "增长一个碳合成羧酸" },
+            { "phrase": "R-X + NaOR' -> ROR'", "hint": "成醚反应" },
+            { "phrase": "RX + AgNO3(乙醇) -> RONO2 + AgX↓", "hint": "AgX 沉淀颜色与速率鉴别" }
+          ],
+          "structures": [
+            { "kind": "svgComponent", "componentId": "sn-polar-cx-attack", "label": "极性 C-X 键亲核进攻示意图", "caption": "对应课件第 8–9 页 δ+ C 被 Nu- 进攻" }
+          ],
+          "sourcePages": [8, 9, 10]
+        },
+        {
+          "id": "ch15-kp-04",
+          "title": "β-消除反应、查依采夫规则与消除活性顺序",
+          "summary": "卤代烃在 KOH/乙醇共热下脱去 HX 生成烯烃，遵循查依采夫(Saytzeff)规则，且体系趋向生成更稳定烯烃。",
+          "keyRules": [
+            "查依采夫(Saytzeff)规则：消去含氢较少的 β-C 上的氢原子，使生成的双键上连有更多烃基取代（σ-π 超共轭效应越强，体系越稳定）（第 12 页）。",
+            "典型实例：2-卤代-2-甲基丁烷经 KOH/乙醇消除，主要生成 2-甲基-2-丁烯(71%)，次要产物为 2-甲基-1-丁烯(29%)（第 11–12 页）。",
+            "共轭优先：若消除能产生 π-π 共轭体系的烯烃，则该共轭烯烃为主要产物（第 13 页）。",
+            "脱卤化氢活性顺序：叔卤代烷 > 仲卤代烷 > 伯卤代烷；碘代烷 > 溴代烷 > 氯代烷（第 14 页）。"
+          ],
+          "highlights": [
+            { "phrase": "消去含氢较少的 β-C 上的氢原子", "hint": "查依采夫规则" },
+            { "phrase": "双键碳上连接的烃基越多，σ-π 超共轭效应越强，体系越稳定", "hint": "热力学控制本质" },
+            { "phrase": "能产生具有 π-π 共轭体系的烯烃则为主要产物", "hint": "共轭优先" },
+            { "phrase": "叔卤代烷 > 仲卤代烷 > 伯卤代烷；碘代烷 > 溴代烷 > 氯代烷", "hint": "消除活性双排序" }
+          ],
+          "sourcePages": [11, 12, 13, 14]
+        }
+      ]
+    },
+    {
+      "id": "ch15-sec-03",
+      "title": "三、三类卤代烯烃（及芳卤）卤原子活泼性比较",
+      "overview": "对比烯丙基型/苄基型、孤立型、乙烯型/苯基型的结构共轭效应、碳正离子/过渡态稳定性及 AgNO3 反应现象。",
+      "sourcePages": [15, 16, 17],
+      "points": [
+        {
+          "id": "ch15-kp-05",
+          "title": "活泼性排序与电子效应解释",
+          "summary": "三类卤代烯烃与 AgNO3/乙醇反应活性显著不同，是期末鉴别与比较题高频考点。",
+          "keyRules": [
+            "活泼性顺序：烯丙基型（CH2=CH-CH2-X 或苄基型 C6H5-CH2-X）> 孤立型（n > 1，CH2=CH-(CH2)n-X）> 乙烯型（CH2=CH-X 或苯基型 C6H5-X）（第 15 页）。",
+            "与 AgNO3/乙醇反应条件及现象：烯丙基型/苄基型常温下立即生成 AgX↓；孤立型需加热才生成 AgX↓；乙烯型/苯基型即使加热也无反应（第 15 页）。",
+            "稳定机理依据（第 16 页）：烯丙基型离去卤离子后形成共轭稳定的烯丙基碳正离子及较稳定过渡态（p-π 共轭分散正电荷）；而乙烯型 C-X 存在 p-π 共轭且碳为 sp2 杂化，键更短更牢固。"
+          ],
+          "highlights": [
+            { "phrase": "烯丙基型/苄基型（常温 AgX↓）> 孤立型（加热 AgX↓）> 乙烯型/苯基型（加热无反应）", "hint": "三类卤代烯烃鉴别口诀" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "C=CCCl", "label": "氯丙烯（烯丙型，常温反应）", "caption": "第 15 页" },
+            { "kind": "smiles", "smiles": "C=CCCCCl", "label": "4-氯丁-1-烯（孤立型，加热反应）", "caption": "第 15 页" },
+            { "kind": "smiles", "smiles": "C=CCl", "label": "氯乙烯（乙烯型，加热不反应）", "caption": "第 15 页" }
+          ],
+          "sourcePages": [15, 16]
+        }
+      ]
+    }
+  ],
+  "reactions": [
+    {
+      "id": "ch15-rxn-01",
+      "chapterId": "ch15",
+      "name": "卤代烃碱性水解（羟基取代）",
+      "substrates": [
+        { "kind": "smiles", "smiles": "CCBr", "label": "溴乙烷", "formula": "CH3CH2Br" }
+      ],
+      "reagentsAbove": "\\text{NaOH}",
+      "conditionsBelow": "\\text{H}_2\\text{O}",
+      "products": [
+        { "kind": "smiles", "smiles": "CCO", "label": "乙醇 (+ NaBr)", "formula": "CH3CH2OH" }
+      ],
+      "selectivityHint": "亲核试剂 OH- 取代卤原子生成醇（伯卤代烷最易发生取代；注意与醇碱消除条件区分：水相偏向水解取代）。",
+      "mechanismNote": "碳卤键为极性共价键，带 δ+ 的 α-C 受 OH- 亲核进攻离去 X-（SN 反应，第 8–9 页）。",
+      "examTrap": "注意溶剂差异：NaOH/H2O 主发生亲核取代生成醇；KOH/乙醇共热主发生 β-消除生成烯烃！",
+      "tags": ["亲核取代", "水解", "醇合成"],
+      "sourcePages": [8, 9]
+    },
+    {
+      "id": "ch15-rxn-02",
+      "chapterId": "ch15",
+      "name": "卤代烃氰解与水解（增长碳链制羧酸）",
+      "substrates": [
+        { "kind": "smiles", "smiles": "CCBr", "label": "溴乙烷", "formula": "CH3CH2Br" }
+      ],
+      "reagentsAbove": "1)\\ \\text{CN}^- \\quad 2)\\ \\text{H}_2\\text{O}/\\text{H}^+",
+      "conditionsBelow": "\\text{乙醇}",
+      "products": [
+        { "kind": "smiles", "smiles": "CCC#N", "label": "丙腈 (中间体)", "formula": "CH3CH2CN" },
+        { "kind": "smiles", "smiles": "CCC(=O)O", "label": "丙酸 (终产物)", "formula": "CH3CH2COOH" }
+      ],
+      "selectivityHint": "产物碳链比原卤代烃多 1 个碳原子（有机合成增碳经典路线）。",
+      "mechanismNote": "CN- 作为亲核试剂取代 X- 生成腈 RCN，随后在酸性水溶液中水解得羧酸 RCOOH（第 9 页）。",
+      "examTrap": "芳香卤代烃/乙烯型卤代烃由于 C-X 键稳定，难以通过常规 SN 反应被氰基取代。",
+      "tags": ["亲核取代", "增碳反应", "羧酸合成"],
+      "sourcePages": [9]
+    },
+    {
+      "id": "ch15-rxn-03",
+      "chapterId": "ch15",
+      "name": "卤代烃醇解（烷氧基取代制醚）",
+      "substrates": [
+        { "kind": "smiles", "smiles": "CCBr", "label": "溴乙烷", "formula": "CH3CH2Br" }
+      ],
+      "reagentsAbove": "\\text{CH}_3\\text{ONa}",
+      "conditionsBelow": "\\text{醇溶液}",
+      "products": [
+        { "kind": "smiles", "smiles": "CCOC", "label": "甲乙醚 (+ NaBr)", "formula": "CH3CH2OCH3" }
+      ],
+      "selectivityHint": "卤原子被烷氧基 (-OR') 取代，通式：R-X + NaOR' -> R-O-R' + NaX。",
+      "mechanismNote": "烷氧负离子作为强亲核试剂进攻极性 C-X 键的 α-碳（第 10 页）。",
+      "examTrap": "合成混醚时宜选用空间位阻较小的伯卤代烷与位阻较大的醇钠反应，避免叔卤代烷发生大量消除副反应。",
+      "tags": ["亲核取代", "成醚反应"],
+      "sourcePages": [10]
+    },
+    {
+      "id": "ch15-rxn-04",
+      "chapterId": "ch15",
+      "name": "卤代烃与硝酸银乙醇溶液反应（结构鉴别）",
+      "substrates": [
+        { "kind": "smiles", "smiles": "C=CCCl", "label": "烯丙型氯代烃示例：3-氯丙烯", "formula": "CH2=CHCH2Cl" }
+      ],
+      "reagentsAbove": "\\text{AgNO}_3",
+      "conditionsBelow": "\\text{乙醇（常温 / 加热）}",
+      "products": [
+        { "kind": "smiles", "smiles": "C=CCO[N+](=O)[O-]", "label": "硝酸酯 (+ AgCl↓)", "formula": "RONO2 + AgX↓" }
+      ],
+      "selectivityHint": "按生成 AgX 沉淀的难易与条件区分卤原子类型：烯丙基型/苄基型（常温立即沉淀）> 孤立型（需加热沉淀）> 乙烯型/苯基型（加热仍无沉淀）。",
+      "mechanismNote": "反应生成硝酸酯 RONO2 与卤化银沉淀 AgX↓（AgCl 白色、AgBr 淡黄色、AgI 黄色）（第 10、15 页）。",
+      "examTrap": "苯基卤(如溴苯)与乙烯型卤代烃(如氯乙烯)因 p-π 共轭及 sp2 杂化，加热下也不与 AgNO3/乙醇反应。",
+      "tags": ["鉴别反应", "AgNO3", "卤代烯烃活性"],
+      "sourcePages": [10, 15, 16]
+    },
+    {
+      "id": "ch15-rxn-05",
+      "chapterId": "ch15",
+      "name": "卤代烷 β-消除反应（查依采夫规则）",
+      "substrates": [
+        { "kind": "smiles", "smiles": "CCC(C)(C)Br", "label": "2-溴-2-甲基丁烷", "formula": "CH3CH2C(Br)(CH3)2" }
+      ],
+      "reagentsAbove": "\\text{KOH}",
+      "conditionsBelow": "\\text{乙醇}, \\Delta",
+      "products": [
+        { "kind": "smiles", "smiles": "CC=C(C)C", "label": "主产物：2-甲基-2-丁烯 (71%)", "formula": "CH3CH=C(CH3)2" },
+        { "kind": "smiles", "smiles": "CCC(=C)C", "label": "次产物：2-甲基-1-丁烯 (29%)", "formula": "CH3CH2C(=CH2)CH3" }
+      ],
+      "selectivityHint": "查依采夫规则：消去含氢较少的 β-C 上的氢，生成双键碳连有更多烃基的稳定烯烃（若可形成 π-π 共轭烯烃则共轭烯烃为主）。",
+      "mechanismNote": "双键碳上连接的烃基越多，σ-π 超共轭效应越强，体系越稳定；活性：叔 > 仲 > 伯，I > Br > Cl（第 11–14 页）。",
+      "examTrap": "多卤代物或苯环邻位卤代物注意区分哪侧 β-C 有氢以及是否能构建苯环共轭体系（第 13、17 页）。",
+      "tags": ["消除反应", "查依采夫规则", "烯烃制备"],
+      "sourcePages": [11, 12, 13, 14]
+    }
+  ],
+  "matrices": [
+    {
+      "id": "ch15-mat-01",
+      "title": "三类卤代烯烃（含芳环对照）结构与活泼性对比",
+      "subtitle": "提炼自第十五章第 15–16 页课件核心对比",
+      "relatedChapterIds": ["ch15"],
+      "columns": [
+        { "key": "allylic", "label": "烯丙基型 / 苄基型", "accent": "primary" },
+        { "key": "isolated", "label": "孤立型 (n > 1)", "accent": "info" },
+        { "key": "vinylic", "label": "乙烯型 / 苯基型", "accent": "danger" }
+      ],
+      "rows": [
+        {
+          "dimension": "典型结构通式",
+          "cells": {
+            "allylic": "CH2=CH-CH2-X 或 C6H5-CH2-X",
+            "isolated": "CH2=CH-(CH2)n-X 或 C6H5-(CH2)n-X (n>1)",
+            "vinylic": "CH2=CH-X 或 C6H5-X"
+          }
+        },
+        {
+          "dimension": "电子效应与碳杂化",
+          "cells": {
+            "allylic": "C-X 碳为 sp3；离去后形成共轭稳定的烯丙基/苄基碳正离子及过渡态",
+            "isolated": "双键/芳环与卤素间隔 ≥2 个饱和碳，无显著直接共轭",
+            "vinylic": "C-X 碳为 sp2 且卤素孤对电子与 π 键 p-π 共轭，C-X 键增强"
+          }
+        },
+        {
+          "dimension": "AgNO3 / 乙醇反应现象",
+          "cells": {
+            "allylic": "常温下迅速反应，立即生成 AgX↓",
+            "isolated": "需加热后反应，生成 AgX↓",
+            "vinylic": "即使加热也无反应，无 AgX↓"
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "活泼性总排序：烯丙基型(苄基型) > 孤立型 > 乙烯型(苯基型)。",
+        "鉴别题看到“常温与 AgNO3/醇立即沉淀”优先锁定烯丙基型、苄基型或叔卤代烷；“加热仍不沉淀”考虑乙烯型或芳卤。"
+      ],
+      "sourcePages": [15, 16]
+    }
+  ],
+  "identifications": [
+    {
+      "id": "ch15-id-01",
+      "title": "硝酸银乙醇溶液鉴别卤代烃活泼性",
+      "reagent": "AgNO3 / 乙醇溶液",
+      "conditions": "分别对比常温与加热条件",
+      "phenomenon": "生成卤化银 AgX 沉淀（白色 AgCl、淡黄色 AgBr、黄色 AgI），反应速率与是否需加热区分卤原子连接位置。",
+      "targetGroups": ["烯丙型卤代烃", "苄基型卤代烃", "孤立型/饱和卤代烷", "乙烯型/芳基卤代烃"],
+      "positiveExamples": [
+        "CH2=CH-CH2Cl、C6H5CH2Cl：常温下即产生白色 AgCl 沉淀",
+        "CH2=CH-CH2CH2Cl：需加热才生成 AgCl 沉淀"
+      ],
+      "negativeOrExceptions": [
+        "氯乙烯 (CH2=CHCl)、氯苯 (C6H5Cl)：加热条件下亦无沉淀产生"
+      ],
+      "relatedChapterIds": ["ch15"],
+      "sourcePages": [10, 15]
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "ch15-q01",
+      "chapterId": "ch15",
+      "type": "nomenclature",
+      "stem": "化合物 CH3-CH=CH-CH2-CH(Cl)-CH2Cl 的正确系统名称是？",
+      "stemStructures": [
+        { "kind": "smiles", "smiles": "CC=CCC(Cl)CCl", "label": "不饱和卤代烃" }
+      ],
+      "options": [
+        { "id": "A", "text": "1,2-二氯己-4-烯" },
+        { "id": "B", "text": "5,6-二氯己-2-烯" },
+        { "id": "C", "text": "1,2-二氯-4-己烯" },
+        { "id": "D", "text": "2,3-二氯己-4-烯" }
+      ],
+      "correctOptionId": "B",
+      "explanation": "课件第 5 页：不饱和卤代烃命名时应给予碳碳不饱和键最小编号，双键从左端编号为 2 位，两氯原子位于 5、6 位，故为 5,6-二氯己-2-烯。",
+      "relatedKnowledgeId": "ch15-kp-01",
+      "sourcePages": [5]
+    },
+    {
+      "id": "ch15-q02",
+      "chapterId": "ch15",
+      "type": "identification",
+      "stem": "室温下向下列三种氯代烃中分别加入 AgNO3 乙醇溶液，能立即观察到白色 AgCl 沉淀的是？",
+      "options": [
+        { "id": "A", "text": "氯乙烯 (CH2=CHCl)", "structure": { "kind": "smiles", "smiles": "C=CCl", "label": "氯乙烯" } },
+        { "id": "B", "text": "氯苯 (C6H5Cl)", "structure": { "kind": "smiles", "smiles": "Clc1ccccc1", "label": "氯苯" } },
+        { "id": "C", "text": "苄基氯 (C6H5CH2Cl)", "structure": { "kind": "smiles", "smiles": "ClCc1ccccc1", "label": "苄基氯" } },
+        { "id": "D", "text": "4-氯丁-1-烯 (CH2=CHCH2CH2Cl)", "structure": { "kind": "smiles", "smiles": "C=CCCCCl", "label": "4-氯丁-1-烯" } }
+      ],
+      "correctOptionId": "C",
+      "explanation": "课件第 15 页：苄基型/烯丙基型卤代烃常温下即与 AgNO3/乙醇反应生成 AgX 沉淀；孤立型需加热；乙烯型与苯基型加热也不反应。",
+      "relatedReactionId": "ch15-rxn-04",
+      "sourcePages": [15]
+    },
+    {
+      "id": "ch15-q03",
+      "chapterId": "ch15",
+      "type": "product-reagent",
+      "stem": "2-溴-2-甲基丁烷在 KOH 乙醇溶液中共热发生 β-消除反应，生成的主要产物及其规则依据是？",
+      "stemStructures": [
+        { "kind": "smiles", "smiles": "CCC(C)(C)Br", "label": "2-溴-2-甲基丁烷" }
+      ],
+      "options": [
+        { "id": "A", "text": "2-甲基-1-丁烯为主，遵循霍夫曼规则" },
+        { "id": "B", "text": "2-甲基-2-丁烯为主 (71%)，遵循查依采夫规则" },
+        { "id": "C", "text": "2-甲基-2-丁醇为主，发生碱性水解" },
+        { "id": "D", "text": "1-甲基环丁烷为主，发生分子内成环" }
+      ],
+      "correctOptionId": "B",
+      "explanation": "课件第 11–12 页：KOH/乙醇条件下发生 β-消除，按查依采夫(Saytzeff)规则消去含氢较少的 β-C 上氢原子，生成双键取代基更多、σ-π 超共轭更强的 2-甲基-2-丁烯(71%)。",
+      "relatedReactionId": "ch15-rxn-05",
+      "sourcePages": [11, 12]
+    },
+    {
+      "id": "ch15-q04",
+      "chapterId": "ch15",
+      "type": "mechanism-comparison",
+      "stem": "下列关于卤代烃脱卤化氢反应活性的排序，符合第十五章课件结论的是？",
+      "options": [
+        { "id": "A", "text": "伯卤代烷 > 仲卤代烷 > 叔卤代烷；氯代烷 > 溴代烷 > 碘代烷" },
+        { "id": "B", "text": "叔卤代烷 > 仲卤代烷 > 伯卤代烷；碘代烷 > 溴代烷 > 氯代烷" },
+        { "id": "C", "text": "叔卤代烷 > 仲卤代烷 > 伯卤代烷；氯代烷 > 溴代烷 > 碘代烷" },
+        { "id": "D", "text": "仲卤代烷 > 叔卤代烷 > 伯卤代烷；碘代烷 > 溴代烷 > 氯代烷" }
+      ],
+      "correctOptionId": "B",
+      "explanation": "课件第 14 页明确给出：脱卤化氢活性顺序为 叔卤代烷 > 仲卤代烷 > 伯卤代烷；碘代烷 > 溴代烷 > 氯代烷。",
+      "relatedKnowledgeId": "ch15-kp-04",
+      "sourcePages": [14]
+    },
+    {
+      "id": "ch15-q05",
+      "chapterId": "ch15",
+      "type": "product-reagent",
+      "stem": "利用对溴氯苯型底物（如课件第 17 页含苯环卤素衍生物）或常规卤代烷增碳制备多一个碳的羧酸 RCOOH，应依次采用哪组条件？",
+      "options": [
+        { "id": "A", "text": "1) NaOH/H2O；2) KOH/乙醇" },
+        { "id": "B", "text": "1) CN-/乙醇；2) H2O/H+" },
+        { "id": "C", "text": "1) NaOR'；2) AgNO3/乙醇" },
+        { "id": "D", "text": "1) KOH/乙醇；2) NaOH/H2O" }
+      ],
+      "correctOptionId": "B",
+      "explanation": "课件第 9 页：卤代烃 RX 先在乙醇中与 CN- 发生亲核取代生成 RCN，随后在 H2O/H+ 条件下水解即可得增碳羧酸 RCOOH。",
+      "relatedReactionId": "ch15-rxn-02",
+      "sourcePages": [9]
+    }
+  ],
+  "figureAuditList": [
+    {
+      "pageNumber": 4,
+      "reason": "含普通命名法结构式插图（叔丁基溴、苄基氯、烯丙基溴等）",
+      "recommendedAssetKind": "figureImage",
+      "priority": "medium"
+    },
+    {
+      "pageNumber": 7,
+      "reason": "包含 9 张医药相关卤代烃物性/应用示例图片（纯文字未列出全部药物结构名）",
+      "recommendedAssetKind": "figureImage",
+      "priority": "medium"
+    },
+    {
+      "pageNumber": 10,
+      "reason": "包含 15 张反应条件及药物/实例附图，建议阶段 2 核对是否有未在文本体现的结构细节",
+      "recommendedAssetKind": "figureImage",
+      "priority": "high"
+    },
+    {
+      "pageNumber": 16,
+      "reason": "含烯丙基碳正离子共轭过渡态与乙烯型 p-π 共轭轨道示意图，建议绘制规范化手写内联 SVG 或高清裁图",
+      "recommendedAssetKind": "svgComponent",
+      "priority": "high"
+    },
+    {
+      "pageNumber": 17,
+      "reason": "包含 3 个卤代烃反应对比习题（芳环侧链卤素选择性水解及芳香卤素活性对比），建议裁图或转为 SMILES 对比图验证",
+      "recommendedAssetKind": "figureImage",
+      "priority": "high"
+    }
+  ]
+}

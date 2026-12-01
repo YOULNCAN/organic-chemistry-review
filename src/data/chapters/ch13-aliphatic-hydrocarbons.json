@@ -1,0 +1,675 @@
+{
+  "id": "ch13",
+  "chapterNumber": 13,
+  "slug": "ch13-aliphatic-hydrocarbons",
+  "title": "第十三章 脂肪烃",
+  "sourceFile": "3-第十三章 脂肪烃 在烷烃卤代和烯烃聚合增加了案例和前沿.pdf",
+  "totalPages": 63,
+  "highFreqSummary": [
+    "杂化与成键特征：烷烃碳为 sp3 杂化（109°28′）；环丙烷三碳共面形成“弯曲键”，角张力大；烯烃含“肩并肩”的 π 键（极化度大、不能自由旋转、不能单独存在）；炔烃为 sp 杂化（180° 直线型）（第 3–11 页）。",
+    "烷烃卤代为自由基链锁取代反应（链引发/链增长/链终止），需光、热或过氧化物引发 Cl2 均裂产生 Cl·，光照下甲烷连续氯代生成一至四氯代甲烷混合物（第 17–22 页）。",
+    "环烷烃与不饱和烃反应及鉴别：环丙烷及衍生物可与 Br2/HBr 开环加成（但不能使 KMnO4 褪色），烷基环丙烷断键在含氢最多与含氢最少碳之间；不对称烯烃与 HX 亲电加成遵循马氏规则（生成更稳定碳正离子：3° > 2° > 1° > CH3+）（第 25–37 页）。",
+    "电子效应与共轭二烯：诱导效应（±I）沿 σ 链传递，3 个碳后基本消失、电性不变；共轭效应（±C）沿共轭链传递，呈现交替极化、远程作用；1,3-丁二烯与 HBr 经烯丙基碳正离子发生 1,2-加成与 1,4-加成（第 33–34、41–59 页）。",
+    "炔烃特性与端基炔鉴别：烯炔加 1 mol Br2 优先加在双键上；烯/炔均可使酸性 KMnO4 褪色（氧化断键）；端基炔与 AgNO3 氨溶液生成白色沉淀、与 Cu2Cl2 氨溶液生成红棕色沉淀（第 60–63 页）。"
+  ],
+  "sections": [
+    {
+      "id": "ch13-sec-01",
+      "title": "一、脂肪烃的结构、σ/π 键特征与命名",
+      "overview": "对比烷烃、环烷烃、烯烃、炔烃的杂化方式与空间构型，掌握 σ 键与 π 键差异及脂肪烃系统命名实例。",
+      "sourcePages": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
+      "points": [
+        {
+          "id": "ch13-kp-01",
+          "title": "烷烃、环烷烃、烯烃、炔烃结构及 σ/π 键对比",
+          "summary": "成键方式（sp3/sp2/sp 杂化及 σ/π 键）直接决定分子的几何构型、角张力和旋转自由度。",
+          "keyRules": [
+            "甲烷（sp3 杂化）：键角 109°28′，正四面体构型；其他开链烷烃 C-C σ 键由 sp3 杂化轨道重叠而成（第 3–4 页）。",
+            "环烷烃角张力：环丙烷三碳共平面，形成部分重叠的“弯曲键”，角张力大、环不稳定；环丁烷四碳不共面，比环丙烷稳定；环戊烷一碳在平面外，较稳定；环己烷六碳不共面，键角保持 109°28′，椅式/船式最稳定（第 4–6 页）。",
+            "σ 键 vs π 键：σ 键可单独存在、“头碰头”重叠键能大、电子云柱状对称受核约束大极化度小、可沿键轴自由旋转；π 键不能单独存在、“肩并肩”平行重叠键能小、电子云分布在平面上下方极化度大、不能自由旋转（第 7–8 页）。",
+            "炔烃（通式 CnH2n-2，与二烯烃同分异构）：乙炔碳为 sp 杂化，180° 直线型分子，含 1 个 C-C σ 键与 2 个互相垂直的 π 键（第 10–11 页）。"
+          ],
+          "highlights": [
+            { "phrase": "环丙烷：弯曲键、角张力、环不稳定", "hint": "小环高活性根源" },
+            { "phrase": "π 键不能单独存在、极化度大、不能沿键轴自由旋转", "hint": "烯烃顺反异构与高活性基础" },
+            { "phrase": "乙炔：sp 杂化，180° 直线型", "hint": "炔烃空间构型" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "C1CC1", "label": "环丙烷", "formula": "C3H6", "caption": "存在角张力与弯曲键，第 4 页" },
+            { "kind": "smiles", "smiles": "CCC=C", "label": "1-丁烯", "formula": "C4H8", "caption": "含 σ 键与 π 键，第 9 页" },
+            { "kind": "smiles", "smiles": "C#C", "label": "乙炔", "formula": "C2H2", "caption": "sp 杂化直线型，第 11 页" }
+          ],
+          "examFrequency": "medium",
+          "sourcePages": [3, 4, 5, 6, 7, 8, 9, 10, 11]
+        },
+        {
+          "id": "ch13-kp-02",
+          "title": "脂肪烃的普通命名与系统命名",
+          "summary": "掌握正/异/新烷烃习惯命名以及带支链烷烃、环烷烃、烯烃和二烯烃的系统命名实例。",
+          "keyRules": [
+            "普通命名法：直链称正某烷（甲乙丙丁戊己庚辛壬癸），含支链用“异”“新”区别（如正戊烷、异戊烷、新戊烷），仅适用于碳数较少烷烃（第 12–13 页）。",
+            "课件系统命名典型实例：4-乙基-2,4-二甲基己烷、4-异丙基-2,5-二甲基庚烷、1-乙基-4-甲基环己烷、1-环丁基-3-甲基戊烷、2-甲基-4-甲亚基己烷、1,6-二甲基环己-1,3-二烯、3-甲基戊-2-烯（第 14–15 页）。"
+          ],
+          "highlights": [
+            { "phrase": "正戊烷、异戊烷、新戊烷", "hint": "普通命名法典型例子" },
+            { "phrase": "2-甲基-4-甲亚基己烷；1,6-二甲基环己-1,3-二烯", "hint": "课件第 15 页典型命名" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "CC(C)(C)C", "label": "新戊烷", "formula": "C5H12", "caption": "第 13 页" },
+            { "kind": "smiles", "smiles": "CCC(=C)CC(C)C", "label": "2-甲基-4-甲亚基己烷", "formula": "C8H16", "caption": "第 15 页" },
+            { "kind": "smiles", "smiles": "CC1=CC=CCC1C", "label": "1,6-二甲基环己-1,3-二烯", "formula": "C8H12", "caption": "第 15 页" },
+            { "kind": "smiles", "smiles": "CC=C(C)CC", "label": "3-甲基戊-2-烯", "formula": "C6H12", "caption": "第 15 页" }
+          ],
+          "examFrequency": "medium",
+          "sourcePages": [12, 13, 14, 15]
+        }
+      ]
+    },
+    {
+      "id": "ch13-sec-02",
+      "title": "二、烷烃与环烷烃的化学性质",
+      "overview": "掌握甲烷自由基氯代反应三步机理与条件辨析，以及环丙烷、环丁烷小环的开环加成规律与环烷烃鉴别。",
+      "sourcePages": [16, 17, 18, 19, 20, 21, 22, 25, 26, 27, 28, 29],
+      "points": [
+        {
+          "id": "ch13-kp-03",
+          "title": "烷烃的稳定性与自由基卤代反应机理",
+          "summary": "烷烃只有牢固 σ 键，室温对强酸强碱强氧化剂稳定；在光照/加热/过氧化物引发下发生自由基链锁取代。",
+          "keyRules": [
+            "烷烃室温下与强酸、强碱、强氧化剂或强还原剂一般不反应（第 17 页）。",
+            "自由基卤代三步机理：① 链引发：Cl2 在光、热或过氧化物引发剂（如过氧化苯甲酰）下均裂为 2 Cl·（ΔH = +242.7 kJ/mol，而甲烷 C-H 键 ΔH = +435.1 kJ/mol，不能由光照直接均裂）；② 链增长：Cl· + CH4 -> CH3· + HCl，CH3· + Cl2 -> CH3Cl + Cl·（反复进行，继续生成 CH2Cl2、CHCl3、CCl4）；③ 链终止：自由基两两结合消除（第 18–21 页）。"
+          ],
+          "highlights": [
+            { "phrase": "链引发由 Cl2 在光/热/引发剂下均裂产生 Cl·", "hint": "非甲烷 C-H 先断裂" },
+            { "phrase": "生成一氯、二氯、三氯甲烷及四氯化碳混合物", "hint": "自由基链增长连续取代" }
+          ],
+          "courseExamples": [
+            {
+              "title": "第 22 页条件判断例题：甲烷氯代的五种操作对比",
+              "prompt": "下列操作哪些能得到氯代物、哪些不能？(1) CH4 与 Cl2 混合置于室温黑暗；(2) Cl2 先光照再迅速在黑暗中与 CH4 混合；(3) Cl2 先光照在黑暗中放置一段时间后再与 CH4 混合；(4) CH4 先光照在黑暗中迅速与 Cl2 混合；(5) CH4 与 Cl2 混合置于日光下。",
+              "answer": "(2) √（Cl2 已引发生成存活寿命内的 Cl·，混合后可引发链增长）与 (5) √（日光下持续产生 Cl· 发生反应）可得到氯代物；(1) ×（无引发条件）、(3) ×（Cl· 已复合终止）、(4) ×（CH4 键能太高光照不产生自由基）均不能反应。",
+              "sourcePage": 22
+            }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "C", "label": "甲烷", "formula": "CH4", "caption": "第 19 页" },
+            { "kind": "smiles", "smiles": "CCl", "label": "一氯甲烷", "formula": "CH3Cl", "caption": "第 20 页" },
+            { "kind": "smiles", "smiles": "ClC(Cl)Cl", "label": "三氯甲烷", "formula": "CHCl3", "caption": "第 18、20 页" },
+            { "kind": "smiles", "smiles": "ClC(Cl)(Cl)Cl", "label": "四氯化碳", "formula": "CCl4", "caption": "第 18、20 页" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [17, 18, 19, 20, 21, 22]
+        },
+        {
+          "id": "ch13-kp-04",
+          "title": "环烷烃化学性质与小环开环规则",
+          "summary": "大环（≥5）主要发生自由基取代；三元、四元小环因角张力大易发生催化加氢及与 Br2、HX 的开环加成。",
+          "keyRules": [
+            "环烷烃一般不与 KMnO4 反应，可用高锰酸钾鉴别环烷烃与不饱和烃；高温光照下与 Cl2 发生自由基取代（第 25、29 页）。",
+            "催化加氢难易：环丙烷（Ni, 80℃）> 环丁烷（Ni, 200℃）> 环戊烷（第 26 页）。",
+            "小环开环加成：环丙烷常温即可与 Br2 开环生成 1,3-二溴丙烷（环丁烷需更高温度）（第 27 页）。",
+            "取代环丙烷与 HX 开环定位规律：环的断裂发生在含氢最多与含氢最少的两个碳原子之间，氢原子加在含氢较多的碳上，卤原子加在含氢较少的碳上（符合碳正离子稳定性本质）（第 28 页）。",
+            "鉴别组合：溴溶液可鉴别环丙烷及其衍生物（褪色）与普通烷烃（不反应）；KMnO4 可鉴别环丙烷（不褪色）与烯烃（褪色）（第 29 页）。"
+          ],
+          "highlights": [
+            { "phrase": "催化加氢易到难：环丙烷 > 环丁烷 > 环戊烷", "hint": "80℃ vs 200℃" },
+            { "phrase": "环的断裂发生在含氢最多与含氢最少的两个碳之间；H 加在含氢多碳、X 加在含氢少碳", "hint": "取代小环开环马氏规律" },
+            { "phrase": "环丙烷使溴溶液褪色但不与 KMnO4 反应", "hint": "鉴别烷烃/环丙烷/烯烃" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "C1CC1", "label": "环丙烷", "formula": "C3H6", "caption": "常温与 Br2 开环，第 27 页" },
+            { "kind": "smiles", "smiles": "BrCCCBr", "label": "1,3-二溴丙烷", "formula": "BrCH2CH2CH2Br", "caption": "环丙烷与 Br2 开环产物，第 27 页" },
+            { "kind": "smiles", "smiles": "CC1CC1", "label": "甲基环丙烷", "formula": "C4H8", "caption": "取代小环与 HBr 开环示例，第 28 页" },
+            { "kind": "smiles", "smiles": "CCC(C)Br", "label": "2-溴丁烷", "formula": "CH3CH2CH(Br)CH3", "caption": "甲基环丙烷与 HBr 开环产物，第 28 页" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [25, 26, 27, 28, 29]
+        }
+      ]
+    },
+    {
+      "id": "ch13-sec-03",
+      "title": "三、烯烃化学性质与马尔可夫尼可夫规则",
+      "overview": "掌握烯烃催化加氢、亲电加成（卤素、HX）、酸性 KMnO4 氧化断键反推结构以及加聚反应。",
+      "sourcePages": [30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40],
+      "points": [
+        {
+          "id": "ch13-kp-05",
+          "title": "烯烃加成反应、亲电机理与马氏规则三种表述",
+          "summary": "烯烃 π 键易受亲电试剂进攻发生两步亲电加成；不对称加成定向由马氏规则（碳正离子稳定性）决定。",
+          "keyRules": [
+            "催化加氢得烷烃；与 Br2 加成生成邻二溴代烷并使溴水褪色，可用于鉴别不饱和键（第 30 页）。",
+            "亲电加成两步机理：第一步（慢，决速步）H+ 进攻双键生成碳正离子中间体；第二步（快）X- 结合碳正离子（第 32、35 页）。",
+            "马氏规则三种表述：① 极性试剂与不对称烯烃加成，氢原子主要加在含氢较多的双键碳上；② 试剂带正电性部分加到双键带部分负电荷（δ-）的碳上；③ 总是倾向于生成较稳定的碳正离子中间体（第 31、35、36 页）。",
+            "碳正离子稳定性顺序：叔碳正离子 (R3C+) > 仲碳正离子 (R2CH+) > 伯碳正离子 (RCH2+) > 甲基碳正离子 (CH3+)（第 36 页）。"
+          ],
+          "highlights": [
+            { "phrase": "氢原子主要加在含氢较多的双键碳原子上", "hint": "马氏规则经典表述" },
+            { "phrase": "总是倾向于生成较稳定的碳正离子中间体", "hint": "马氏规则机理本质" },
+            { "phrase": "叔 > 仲 > 伯 > 甲基碳正离子", "hint": "稳定性决定速率与主产物" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "CC=C", "label": "丙烯", "formula": "CH3CH=CH2", "caption": "第 31 页不对称烯烃代表" },
+            { "kind": "smiles", "smiles": "CC(C)Cl", "label": "2-氯丙烷（主产物）", "formula": "CH3CH(Cl)CH3", "caption": "丙烯加 HCl 马氏产物，第 31 页" },
+            { "kind": "smiles", "smiles": "CC(Br)CBr", "label": "1,2-二溴丙烷", "formula": "CH3CH(Br)CH2Br", "caption": "烯烃加 Br2 邻二溴产物，第 30 页" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [30, 31, 32, 35, 36]
+        },
+        {
+          "id": "ch13-kp-06",
+          "title": "烯烃的酸性 KMnO4 氧化与聚合反应",
+          "summary": "强氧化剂使双键完全断裂并生成对应酮、羧酸或 CO2，是推结构与鉴别烷/烯的利器。",
+          "keyRules": [
+            "酸性高锰酸钾（KMnO4/H+）氧化规律：=CH2 氧化为 CO2；=CHR 氧化为羧酸 RCOOH；=CR2 氧化为酮 R2C=O。例如丙烯生成 CH3COOH + CO2；2-甲基戊-2-烯生成 CH3CH2COOH + CH3COCH3（第 37 页）。",
+            "通过分析氧化产物可反推烯烃结构；高锰酸钾紫色褪去可鉴别烯烃与烷烃/环烷烃（第 37 页）。",
+            "聚合反应：乙烯在催化剂、高温、高压下加聚生成聚乙烯（-[CH2-CH2]-n，乙烯为单体，n 为聚合度）；微塑料指直径小于 5 毫米的塑料碎片（第 38–40 页）。"
+          ],
+          "highlights": [
+            { "phrase": "=CH2 → CO2，=CHR → RCOOH，=CR2 → 酮", "hint": "酸性 KMnO4 断键反推口诀" },
+            { "phrase": "高锰酸钾溶液紫色褪去，可鉴别烯烃与烷烃", "hint": "经典化学鉴别" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "CCC=C(C)C", "label": "2-甲基戊-2-烯", "formula": "CH3CH2CH=C(CH3)2", "caption": "第 37 页氧化断键实例底物" },
+            { "kind": "smiles", "smiles": "CCC(=O)O", "label": "丙酸", "formula": "CH3CH2COOH", "caption": "第 37 页氧化产物" },
+            { "kind": "smiles", "smiles": "CC(=O)C", "label": "丙酮", "formula": "CH3COCH3", "caption": "第 37 页氧化产物" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [37, 38, 39, 40]
+        }
+      ]
+    },
+    {
+      "id": "ch13-sec-04",
+      "title": "四、电子效应与共轭二烯烃的 1,2-/1,4-加成",
+      "overview": "对比诱导效应与共轭效应的传递规律，掌握 4 类共轭/超共轭效应，理解 1,3-丁二烯的离域结构与 1,2-/1,4-加成。",
+      "sourcePages": [33, 34, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59],
+      "points": [
+        {
+          "id": "ch13-kp-07",
+          "title": "诱导效应、共轭效应与超共轭效应",
+          "summary": "诱导效应沿 σ 链短程单向传递；共轭效应沿共轭 π 链远程交替极化传递。",
+          "keyRules": [
+            "诱导效应（I）：以 C-H 中 H 为标准，电负性大为吸电子（-I，如 -F > -Cl > -Br > -I > -OCH3 > -NHCOCH3 > -C6H5 > -CH=CH2），小为斥电子（+I，如 -C(CH3)3 > -CH(CH3)2 > -C2H5 > -CH3）。沿 σ 链传递，3 个碳原子后基本消失，电性不变（第 33–34、58 页）。",
+            "共轭体系形成条件：共平面（sp2 杂化）、至少 3 个平行重叠的 p 轨道、有一定数量的 p 电子（第 45 页）。",
+            "共轭效应（+C / -C）特点：沿共轭链传递，正负电性交替出现（交替极化），远程作用几乎不衰减（第 44–45、58 页）。",
+            "四大共轭/超共轭类型：π-π 共轭（如丁二烯、丙烯醛）、p-π 共轭（等电子、缺电子、富电子如氯乙烯）、σ-π 超共轭（C-H σ 键与 π 键重叠）、σ-p 超共轭（总是斥电子，C-H 越多越稳定碳正离子，解释 R3C+ > R2CH+ > RCH2+ > CH3+）（第 46–56 页）。"
+          ],
+          "highlights": [
+            { "phrase": "诱导效应：沿 σ 链传递，3 个碳后基本消失，电性不变", "hint": "±I 特点" },
+            { "phrase": "共轭效应：沿共轭链传递，交替极化，远程几乎不变", "hint": "±C 特点" },
+            { "phrase": "超共轭效应总是斥电子的", "hint": "第 46 页重要标注" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [33, 34, 44, 45, 46, 47, 48, 49, 50, 51, 52, 58]
+        },
+        {
+          "id": "ch13-kp-08",
+          "title": "共轭二烯结构特征与 1,3-丁二烯的 1,2-/1,4-加成",
+          "summary": "共轭二烯 π 电子离域导致键长平均化、能量降低（共轭能 28 kJ/mol）；与 HX 加成产生 1,2- 和 1,4-两种产物。",
+          "keyRules": [
+            "二烯分类：聚集二烯（CH2=C=CH2，所有原子不共面）、隔离二烯（CH2=CH-(CH2)n-CH=CH2，n≥1，π 电子定域）、共轭二烯（CH2=CH-CH=CH2，π 电子离域）（第 41 页）。",
+            "共轭二烯特性：① 键长平均化（C2-C3 具部分双键性质）；② 能量降低（共轭能约 28 kJ/mol），稳定性增加（第 42–43 页）。",
+            "丁-1,3-二烯与 HBr 加成：H+ 先加在端位 C1 生成共振稳定的烯丙基型碳正离子（正电荷离域在 C2 和 C4），随后 Br- 进攻分别得到 1,2-加成产物（3-溴丁-1-烯）和 1,4-加成产物（1-溴丁-2-烯）（第 59 页）。"
+          ],
+          "highlights": [
+            { "phrase": "键长平均化，体系能量降低（共轭能 28 kJ/mol）", "hint": "共轭二烯两大特征" },
+            { "phrase": "经烯丙基型碳正离子生成 1,2-加成与 1,4-加成产物", "hint": "1,3-丁二烯 + HBr 机理" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "C=CC=C", "label": "1,3-丁二烯", "formula": "CH2=CH-CH=CH2", "caption": "π 电子离域形成大 π 键，第 41–42 页" },
+            { "kind": "smiles", "smiles": "C=CC(C)Br", "label": "3-溴丁-1-烯（1,2-加成产物）", "formula": "CH2=CHCH(Br)CH3", "caption": "第 59 页" },
+            { "kind": "smiles", "smiles": "CC=CCBr", "label": "1-溴丁-2-烯（1,4-加成产物）", "formula": "CH3CH=CHCH2Br", "caption": "第 59 页" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [41, 42, 43, 59]
+        }
+      ]
+    },
+    {
+      "id": "ch13-sec-05",
+      "title": "五、炔烃的化学性质与端基炔鉴别",
+      "overview": "掌握炔烃的催化加氢、分步亲电加成、烯炔竞争加成、酸性高锰酸钾氧化、三聚成苯及端基炔生成金属炔化物沉淀。",
+      "sourcePages": [60, 61, 62, 63],
+      "points": [
+        {
+          "id": "ch13-kp-09",
+          "title": "炔烃加成、氧化、聚合及端基炔活泼氢反应",
+          "summary": "炔烃可发生两步亲电加成；同分子内双键对 1 mol 卤素亲电活性高于叁键；端基炔 ≡C-H 具弱酸性可用于特征鉴别。",
+          "keyRules": [
+            "催化加氢：在 Ni、Pd、Pt 等催化剂下与 H2 加成生成烯烃继而生成烷烃（第 60 页）。",
+            "与卤素加成：丙炔加足量 Cl2 得四氯丙烷（CH3CCl2CHCl2）；若分子中同时存在双键与叁键，加入 1 mol Br2 时，亲电加成优先发生在双键上（如 HC≡C-CH2-CH=CH2 + 1 mol Br2 -> HC≡C-CH2-CHBr-CH2Br）（第 60–61 页）。",
+            "与卤化氢分步加成：HC≡CH + 1 mol HBr -> CH2=CHBr；继续加 1 mol HBr（遵循马氏规则）-> CH3CHBr2（第 61 页）。",
+            "氧化与聚合：炔烃被酸性 KMnO4 氧化断键生成羧酸或 CO2（如 HC≡C-CH2CH3 -> CH3CH2COOH + CO2）；3 分子乙炔在高温高压催化剂下聚合成苯（第 62 页）。",
+            "端基炔鉴别：与叁键碳相连的氢具有活泼性，与硝酸银的氨溶液反应生成白色乙炔银沉淀（AgC≡CAg↓），与氯化亚铜的氨溶液反应生成红棕色乙炔亚铜沉淀（CuC≡CCu↓）（第 63 页）。"
+          ],
+          "highlights": [
+            { "phrase": "同时存在双、叁键，加 1 mol 卤素优先发生在双键上", "hint": "烯炔选择性加成高频考点" },
+            { "phrase": "AgNO3 氨溶液 → 白色沉淀；Cu2Cl2 氨溶液 → 红棕色沉淀", "hint": "端基炔专属鉴别现象" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "CC#C", "label": "丙炔", "formula": "CH3C≡CH", "caption": "第 60 页" },
+            { "kind": "smiles", "smiles": "C=CCC#C", "label": "戊-1-烯-4-炔", "formula": "HC≡CCH2CH=CH2", "caption": "第 61 页" },
+            { "kind": "smiles", "smiles": "C#CCC(Br)CBr", "label": "4,5-二溴戊-1-炔", "formula": "HC≡CCH2CH(Br)CH2Br", "caption": "1 mol Br2 优先加成在双键，第 61 页" },
+            { "kind": "smiles", "smiles": "[Ag]C#C[Ag]", "label": "乙炔银（白色沉淀）", "formula": "AgC≡CAg", "caption": "第 63 页" },
+            { "kind": "smiles", "smiles": "[Cu]C#C[Cu]", "label": "乙炔亚铜（红棕色沉淀）", "formula": "CuC≡CCu", "caption": "第 63 页" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [60, 61, 62, 63]
+        }
+      ]
+    }
+  ],
+  "reactions": [
+    {
+      "id": "ch13-rxn-01",
+      "chapterId": "ch13",
+      "name": "烷烃自由基氯代反应",
+      "substrates": [
+        { "kind": "smiles", "smiles": "C", "label": "甲烷", "formula": "CH4" }
+      ],
+      "reagentsAbove": "\\text{Cl}_2",
+      "conditionsBelow": "\\text{光照 / 加热 / 过氧化物}",
+      "products": [
+        { "kind": "smiles", "smiles": "CCl", "label": "一氯甲烷（可继续多氯代）", "formula": "CH3Cl (+ HCl)" }
+      ],
+      "selectivityHint": "一氯甲烷会继续发生链增长取代，依次生成 CH2Cl2、CHCl3 和 CCl4 混合物。",
+      "mechanismNote": "自由基链锁取代分三步：① 链引发（Cl2 均裂为 Cl·）；② 链增长（Cl· + CH4 -> CH3· + HCl；CH3· + Cl2 -> CH3Cl + Cl·）；③ 链终止（第 17–21 页）。",
+      "examTrap": "仅光照甲烷而氯气在黑暗中放置后再混合无法引发反应；必须光照氯气产生 Cl· 才能链引发（第 22 页）。",
+      "tags": ["自由基取代", "烷烃", "链锁机理"],
+      "sourcePages": [17, 18, 19, 20, 21, 22]
+    },
+    {
+      "id": "ch13-rxn-02",
+      "chapterId": "ch13",
+      "name": "小环环烷烃（甲基环丙烷）与 HBr 开环加成",
+      "substrates": [
+        { "kind": "smiles", "smiles": "CC1CC1", "label": "甲基环丙烷", "formula": "C4H8" }
+      ],
+      "reagentsAbove": "\\text{HBr}",
+      "conditionsBelow": "\\text{常温}",
+      "products": [
+        { "kind": "smiles", "smiles": "CCC(C)Br", "label": "2-溴丁烷", "formula": "CH3CH2CH(Br)CH3" }
+      ],
+      "selectivityHint": "环的断裂发生在含氢最多（CH2）与含氢最少（CH-CH3）的两个碳原子之间，H 加在含氢多碳上，Br 加在含氢少碳上。",
+      "mechanismNote": "三元环角张力大、成弯曲键，易发生类似烯烃的亲电开环加成；环丙烷常温可与 Br2 开环得 1,3-二溴丙烷（第 27–28 页）。",
+      "examTrap": "环丙烷及其烷基衍生物虽可使溴水褪色，但不能与高锰酸钾反应（第 29 页）。",
+      "tags": ["环烷烃", "开环加成", "角张力"],
+      "sourcePages": [27, 28, 29]
+    },
+    {
+      "id": "ch13-rxn-03",
+      "chapterId": "ch13",
+      "name": "烯烃与溴的亲电加成（不饱和键鉴别）",
+      "substrates": [
+        { "kind": "smiles", "smiles": "CC=C", "label": "丙烯", "formula": "CH3CH=CH2" }
+      ],
+      "reagentsAbove": "\\text{Br}_2",
+      "conditionsBelow": "\\text{常温}",
+      "products": [
+        { "kind": "smiles", "smiles": "CC(Br)CBr", "label": "1,2-二溴丙烷", "formula": "CH3CH(Br)CH2Br" }
+      ],
+      "selectivityHint": "双键两侧碳原子各加上一个溴原子，生成邻二溴代烷，伴随溴水红棕色褪去。",
+      "mechanismNote": "烯烃 π 键重叠程度小、极化度大，易受亲电试剂进攻发生亲电加成反应（第 8、30 页）。",
+      "examTrap": "注意区别于环丙烷同样能使溴溶液褪色，需结合 KMnO4 进一步区分烯烃与小环烷烃（第 29–30 页）。",
+      "tags": ["亲电加成", "烯烃", "鉴别反应"],
+      "sourcePages": [30]
+    },
+    {
+      "id": "ch13-rxn-04",
+      "chapterId": "ch13",
+      "name": "不对称烯烃与卤化氢加成（马氏规则）",
+      "substrates": [
+        { "kind": "smiles", "smiles": "CC=C", "label": "丙烯", "formula": "CH3CH=CH2" }
+      ],
+      "reagentsAbove": "\\text{HCl}",
+      "conditionsBelow": "\\text{亲电加成}",
+      "products": [
+        { "kind": "smiles", "smiles": "CC(C)Cl", "label": "主产物：2-氯丙烷", "formula": "CH3CH(Cl)CH3" },
+        { "kind": "smiles", "smiles": "CCCCl", "label": "次产物：1-氯丙烷", "formula": "CH3CH2CH2Cl" }
+      ],
+      "selectivityHint": "马氏规则：H 原子主要加在含氢较多的双键碳（末端 CH2）上，Cl 加在含氢较少的双键碳（CH）上。",
+      "mechanismNote": "两步反应：第一步（慢）质子化倾向于生成更稳定的仲碳正离子（σ-p 超共轭效应 + 甲基 +I 效应稳定化），稳定性 3° > 2° > 1° > CH3+（第 31–36 页）。",
+      "examTrap": "马氏规则的本质是“生成更稳定的碳正离子中间体”，切勿死记“氢多加氢”而忽略多取代/共轭碳正离子的稳定性判断。",
+      "tags": ["马氏规则", "亲电加成", "碳正离子"],
+      "sourcePages": [31, 32, 35, 36]
+    },
+    {
+      "id": "ch13-rxn-05",
+      "chapterId": "ch13",
+      "name": "烯烃酸性高锰酸钾氧化断键",
+      "substrates": [
+        { "kind": "smiles", "smiles": "CCC=C(C)C", "label": "2-甲基戊-2-烯", "formula": "CH3CH2CH=C(CH3)2" }
+      ],
+      "reagentsAbove": "\\text{KMnO}_4",
+      "conditionsBelow": "\\text{H}^+",
+      "products": [
+        { "kind": "smiles", "smiles": "CCC(=O)O", "label": "丙酸", "formula": "CH3CH2COOH" },
+        { "kind": "smiles", "smiles": "CC(=O)C", "label": "丙酮", "formula": "CH3COCH3" }
+      ],
+      "selectivityHint": "C=C 双键完全断裂：=CH2 -> CO2，=CHR -> RCOOH，=CR2 -> R2C=O；KMnO4 紫色褪去。",
+      "mechanismNote": "强氧化剂将不饱和双键碳原子氧化至最高价态对应含氧产物，常用于反推未知烯烃的双键位置与碳架（第 37 页）。",
+      "examTrap": "端烯 =CH2 并非生成甲酸，而是进一步被酸性 KMnO4 氧化为 CO2（如丙烯生成 CH3COOH + CO2）（第 37 页）。",
+      "tags": ["氧化反应", "结构推导", "KMnO4鉴别"],
+      "sourcePages": [37]
+    },
+    {
+      "id": "ch13-rxn-06",
+      "chapterId": "ch13",
+      "name": "共轭二烯烃的 1,2- 与 1,4-加成",
+      "substrates": [
+        { "kind": "smiles", "smiles": "C=CC=C", "label": "1,3-丁二烯", "formula": "CH2=CH-CH=CH2" }
+      ],
+      "reagentsAbove": "\\text{HBr}",
+      "conditionsBelow": "\\text{亲电加成}",
+      "products": [
+        { "kind": "smiles", "smiles": "C=CC(C)Br", "label": "1,2-加成：3-溴丁-1-烯", "formula": "CH2=CHCH(Br)CH3" },
+        { "kind": "smiles", "smiles": "CC=CCBr", "label": "1,4-加成：1-溴丁-2-烯", "formula": "CH3CH=CHCH2Br" }
+      ],
+      "selectivityHint": "H+ 优先加在端位 C1 生成共轭稳定的烯丙基碳正离子，Br- 分别进攻 C2（1,2-加成）和 C4（1,4-加成）。",
+      "mechanismNote": "共轭 π 键电子离域使中间体正电荷分散在 C2 与 C4 上，形成共振稳定的烯丙基型碳正离子（第 42、59 页）。",
+      "examTrap": "不能将 H+ 加在中间碳 C2 上，否则无法形成共轭烯丙基碳正离子。",
+      "tags": ["共轭二烯", "1,2-加成", "1,4-加成"],
+      "sourcePages": [42, 59]
+    },
+    {
+      "id": "ch13-rxn-07",
+      "chapterId": "ch13",
+      "name": "烯炔与 1 mol 溴的选择性亲电加成",
+      "substrates": [
+        { "kind": "smiles", "smiles": "C=CCC#C", "label": "戊-1-烯-4-炔", "formula": "HC≡CCH2CH=CH2" }
+      ],
+      "reagentsAbove": "\\text{Br}_2\\ (1\\text{ mol})",
+      "conditionsBelow": "\\text{选择性加成}",
+      "products": [
+        { "kind": "smiles", "smiles": "C#CCC(Br)CBr", "label": "4,5-二溴戊-1-炔", "formula": "HC≡CCH2CH(Br)CH2Br" }
+      ],
+      "selectivityHint": "同一分子中同时存在碳碳双键和叁键时，加 1 mol 卤素亲电加成优先发生在双键上。",
+      "mechanismNote": "烯烃的亲电加成活性高于炔烃（炔碳 sp 杂化电负性较大，对 π 电子束缚更紧）（第 61 页）。",
+      "examTrap": "仅加入 1 mol Br2 时叁键保留完整，只有双键发生加成；不可误写成叁键先加成（第 61 页）。",
+      "tags": ["烯炔", "选择性加成", "炔烃"],
+      "sourcePages": [61]
+    },
+    {
+      "id": "ch13-rxn-08",
+      "chapterId": "ch13",
+      "name": "炔烃与卤化氢分步亲电加成",
+      "substrates": [
+        { "kind": "smiles", "smiles": "C#C", "label": "乙炔", "formula": "HC≡CH" }
+      ],
+      "reagentsAbove": "1)\\ 1\\text{ mol HBr} \\quad 2)\\ 1\\text{ mol HBr}",
+      "conditionsBelow": "\\text{分步加成}",
+      "products": [
+        { "kind": "smiles", "smiles": "C=CBr", "label": "中间体：溴乙烯", "formula": "CH2=CHBr" },
+        { "kind": "smiles", "smiles": "CC(Br)Br", "label": "终产物：1,1-二溴乙烷", "formula": "CH3CHBr2" }
+      ],
+      "selectivityHint": "第二步加成遵循马氏规则，两个溴原子最终连在同一个碳原子上（生成偕二溴代烷）。",
+      "mechanismNote": "第一步生成溴乙烯后，Br 的 +C 效应（或碳正离子稳定性比较）使第二步 H+ 加在含氢较多的 CH2 上（第 61 页）。",
+      "examTrap": "终产物为 1,1-二溴乙烷（偕二卤代烷），而不是 1,2-二溴乙烷（邻二卤代烷）。",
+      "tags": ["炔烃", "马氏规则", "分步加成"],
+      "sourcePages": [61]
+    },
+    {
+      "id": "ch13-rxn-09",
+      "chapterId": "ch13",
+      "name": "炔烃酸性高锰酸钾氧化断键",
+      "substrates": [
+        { "kind": "smiles", "smiles": "CCC#C", "label": "1-丁炔", "formula": "HC≡CCH2CH3" }
+      ],
+      "reagentsAbove": "\\text{KMnO}_4",
+      "conditionsBelow": "\\text{H}^+",
+      "products": [
+        { "kind": "smiles", "smiles": "CCC(=O)O", "label": "丙酸", "formula": "CH3CH2COOH" },
+        { "kind": "smiles", "smiles": "O=C=O", "label": "二氧化碳", "formula": "CO2" }
+      ],
+      "selectivityHint": "端基 ≡CH 碳氧化生成 CO2，非端基 ≡C-R 碳氧化生成羧酸 RCOOH。",
+      "mechanismNote": "碳碳叁键在酸性 KMnO4 等强氧化剂作用下完全断裂并使紫色褪去（第 62 页）。",
+      "examTrap": "同烯烃一样，端基炔碳 ≡CH 氧化成 CO2 而不是甲酸。",
+      "tags": ["炔烃", "氧化断键", "KMnO4"],
+      "sourcePages": [62]
+    },
+    {
+      "id": "ch13-rxn-10",
+      "chapterId": "ch13",
+      "name": "端基炔生成金属炔化物沉淀（端基炔鉴别）",
+      "substrates": [
+        { "kind": "smiles", "smiles": "C#C", "label": "乙炔", "formula": "HC≡CH" }
+      ],
+      "reagentsAbove": "\\text{AgNO}_3\\text{ 或 }\\text{Cu}_2\\text{Cl}_2",
+      "conditionsBelow": "\\text{氨溶液}",
+      "products": [
+        { "kind": "smiles", "smiles": "[Ag]C#C[Ag]", "label": "乙炔银（白色沉淀↓）", "formula": "AgC≡CAg" },
+        { "kind": "smiles", "smiles": "[Cu]C#C[Cu]", "label": "乙炔亚铜（红棕色沉淀↓）", "formula": "CuC≡CCu" }
+      ],
+      "selectivityHint": "仅含有 ≡C-H 结构的端基炔（如乙炔、1-丁炔）可产生沉淀；内炔（如 2-丁炔）及烯烃、烷烃均不反应。",
+      "mechanismNote": "sp 杂化炔碳电负性较高，与之相连的氢具有弱酸性与活泼性，可被 Ag+ 或 Cu+ 金属离子取代（第 12、63 页）。",
+      "examTrap": "2-丁炔（CH3C≡CCH3）无 ≡C-H 氢，不能与银氨或亚铜氨溶液反应沉淀！",
+      "tags": ["端基炔", "鉴别反应", "炔化物"],
+      "sourcePages": [63]
+    }
+  ],
+  "matrices": [
+    {
+      "id": "ch13-mat-01",
+      "title": "诱导效应（I）与共轭效应（C）核心特点对比",
+      "subtitle": "提炼自第十三章第 58 页课件原表",
+      "relatedChapterIds": ["ch13"],
+      "columns": [
+        { "key": "inductive", "label": "诱导效应 (I)", "accent": "info" },
+        { "key": "conjugative", "label": "共轭效应 (C)", "accent": "primary" }
+      ],
+      "rows": [
+        {
+          "dimension": "产生原因",
+          "cells": {
+            "inductive": "成键原子/基团电负性不同",
+            "conjugative": "分子中存在共轭体系（平行 p 轨道重叠离域）"
+          }
+        },
+        {
+          "dimension": "传导途径",
+          "cells": {
+            "inductive": "沿 σ 键碳链传递",
+            "conjugative": "沿共轭 π 链传递"
+          }
+        },
+        {
+          "dimension": "电性影响",
+          "cells": {
+            "inductive": "始终为正电性或负电性单向传递，传导过程中电性不变",
+            "conjugative": "传导过程中正负电性交替出现（交替极化）"
+          }
+        },
+        {
+          "dimension": "电量衰减",
+          "cells": {
+            "inductive": "传递距离短，3 个碳原子后基本消失",
+            "conjugative": "远程作用，沿共轭链传导几乎不变"
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "诱导短程单向不变号，共轭远程交替正负变。",
+        "超共轭效应（σ-π、σ-p）总是斥电子的，解释了碳正离子稳定性 3° > 2° > 1° > CH3+。"
+      ],
+      "sourcePages": [34, 45, 46, 58]
+    }
+  ],
+  "identifications": [
+    {
+      "id": "ch13-id-01",
+      "title": "端基炔与内炔/烯烃/烷烃的鉴别（金属炔化物沉淀）",
+      "reagent": "AgNO3 氨溶液 或 Cu2Cl2 氨溶液",
+      "conditions": "室温",
+      "phenomenon": "产生白色沉淀（AgNO3 氨溶液）或红棕色沉淀（Cu2Cl2 氨溶液）。",
+      "targetGroups": ["端基炔（R-C≡C-H）"],
+      "positiveExamples": [
+        "乙炔（HC≡CH）、1-丁炔（HC≡CCH2CH3）：迅速生成白色乙炔银或红棕色乙炔亚铜沉淀"
+      ],
+      "negativeOrExceptions": [
+        "内炔（如 2-丁炔 CH3C≡CCH3）、烯烃、环烷烃、烷烃：无沉淀生成"
+      ],
+      "relatedChapterIds": ["ch13"],
+      "sourcePages": [63]
+    },
+    {
+      "id": "ch13-id-02",
+      "title": "不饱和烃与烷烃/环烷烃的鉴别（KMnO4 氧化）",
+      "reagent": "酸性高锰酸钾（KMnO4/H+）溶液",
+      "conditions": "常温或微热",
+      "phenomenon": "高锰酸钾溶液紫色褪去。",
+      "targetGroups": ["烯烃", "炔烃"],
+      "positiveExamples": [
+        "丙烯、2-甲基戊-2-烯、1-丁炔：高锰酸钾紫色褪去"
+      ],
+      "negativeOrExceptions": [
+        "烷烃、环烷烃（包括环丙烷及其烷基衍生物）：不与高锰酸钾反应，紫色不褪"
+      ],
+      "relatedChapterIds": ["ch13"],
+      "sourcePages": [25, 29, 37, 62]
+    },
+    {
+      "id": "ch13-id-03",
+      "title": "小环烷烃（环丙烷）/不饱和烃与普通烷烃鉴别（溴溶液）",
+      "reagent": "溴水 / 溴溶液（Br2）",
+      "conditions": "常温、避光（区分烷烃光照自由基取代）",
+      "phenomenon": "溴的红棕色褪去。",
+      "targetGroups": ["烯烃", "炔烃", "环丙烷及其烷基衍生物"],
+      "positiveExamples": [
+        "烯烃（如丙烯）、环丙烷：常温下迅速使溴溶液褪色"
+      ],
+      "negativeOrExceptions": [
+        "普通烷烃（如己烷）、大环环烷烃（如环戊烷、环己烷）：室温无光照下不褪色"
+      ],
+      "relatedChapterIds": ["ch13"],
+      "sourcePages": [27, 29, 30]
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "ch13-q01",
+      "chapterId": "ch13",
+      "type": "mechanism-comparison",
+      "stem": "【第 22 页课件原题】将甲烷或氯气分别进行如下操作，哪一组条件可以得到氯代甲烷产物？",
+      "options": [
+        { "id": "A", "text": "甲烷与氯气混合后置于室温和黑暗中" },
+        { "id": "B", "text": "将氯气先用光照射，然后在黑暗中放置一段时间，再与甲烷混合" },
+        { "id": "C", "text": "将甲烷先用光照射，在黑暗中迅速与氯气混合" },
+        { "id": "D", "text": "将氯气先用光照射，然后迅速在黑暗中与甲烷混合" }
+      ],
+      "correctOptionId": "D",
+      "explanation": "课件第 19、22 页：Cl-Cl 键能（+242.7 kJ/mol）远低于甲烷 C-H 键（+435.1 kJ/mol），光照氯气可产生 Cl·；迅速在黑暗中与甲烷混合即可在未完全复合前启动链增长反应。放置过久则自由基链终止，光照甲烷不能均裂产生自由基。",
+      "relatedReactionId": "ch13-rxn-01",
+      "sourcePages": [19, 22]
+    },
+    {
+      "id": "ch13-q02",
+      "chapterId": "ch13",
+      "type": "identification",
+      "stem": "欲在实验室用化学试剂一次性准确区分丙烷、环丙烷和丙烯三种无色气体，最合理的试剂组合顺序是？",
+      "options": [
+        { "id": "A", "text": "先通入溴水，再通入 AgNO3 氨溶液" },
+        { "id": "B", "text": "先通入酸性 KMnO4 溶液（鉴出丙烯），剩余气体再避光通入溴溶液（鉴出环丙烷）" },
+        { "id": "C", "text": "先通入 Cu2Cl2 氨溶液，再通入酸性 KMnO4 溶液" },
+        { "id": "D", "text": "仅用酸性 KMnO4 溶液即可将三者完全区分" }
+      ],
+      "correctOptionId": "B",
+      "explanation": "课件第 29–30、37 页：酸性 KMnO4 仅被丙烯褪色（丙烷与环丙烷均不反应）；剩余丙烷与环丙烷中，仅环丙烷在常温避光下与溴发生开环加成使溴水褪色。",
+      "relatedKnowledgeId": "ch13-kp-04",
+      "sourcePages": [29, 30, 37]
+    },
+    {
+      "id": "ch13-q03",
+      "chapterId": "ch13",
+      "type": "product-reagent",
+      "stem": "丙烯与氯化氢发生亲电加成主要生成 2-氯丙烷而非 1-氯丙烷，依据课件第 32–36 页，其本质原因是？",
+      "stemStructures": [
+        { "kind": "smiles", "smiles": "CC=C", "label": "丙烯" }
+      ],
+      "options": [
+        { "id": "A", "text": "第一步生成的仲碳正离子比伯碳正离子更稳定（σ-p 超共轭与甲基 +I 效应）" },
+        { "id": "B", "text": "第一步 Cl- 先亲核进攻双键末端碳形成碳负离子" },
+        { "id": "C", "text": "甲基的吸电子诱导效应使末端碳带部分正电荷" },
+        { "id": "D", "text": "反应为自由基链锁加成机理" }
+      ],
+      "correctOptionId": "A",
+      "explanation": "课件第 32、35–36、52 页：不对称烯烃亲电加成遵循马氏规则，第一步 H+ 加在端碳 CH2 上生成更稳定的仲碳正离子（6 个 C-H σ-p 超共轭 + 两个甲基 +I 效应），而非伯碳正离子。",
+      "relatedReactionId": "ch13-rxn-04",
+      "sourcePages": [32, 35, 36, 52]
+    },
+    {
+      "id": "ch13-q04",
+      "chapterId": "ch13",
+      "type": "product-reagent",
+      "stem": "【第 37 页实例】2-甲基戊-2-烯（CH3CH2CH=C(CH3)2）经酸性高锰酸钾（KMnO4/H+）充分氧化断键后，生成的产物是？",
+      "stemStructures": [
+        { "kind": "smiles", "smiles": "CCC=C(C)C", "label": "2-甲基戊-2-烯" }
+      ],
+      "options": [
+        { "id": "A", "text": "乙酸与丁酮" },
+        { "id": "B", "text": "丙酸与丙酮" },
+        { "id": "C", "text": "丙酸与二氧化碳" },
+        { "id": "D", "text": "2-甲基戊-2,3-二醇" }
+      ],
+      "correctOptionId": "B",
+      "explanation": "课件第 37 页明确给出反应式：CH3CH2CH=C(CH3)2 经 KMnO4/H+ 氧化断键，=CHCH2CH3 部分氧化成丙酸（CH3CH2COOH），=C(CH3)2 部分氧化成丙酮（CH3COCH3）。",
+      "relatedReactionId": "ch13-rxn-05",
+      "sourcePages": [37]
+    },
+    {
+      "id": "ch13-q05",
+      "chapterId": "ch13",
+      "type": "product-reagent",
+      "stem": "【第 61 页例题】戊-1-烯-4-炔（HC≡C-CH2-CH=CH2）与等物质的量（1 mol）Br2 发生亲电加成时，生成的主要产物是？",
+      "stemStructures": [
+        { "kind": "smiles", "smiles": "C=CCC#C", "label": "戊-1-烯-4-炔" }
+      ],
+      "options": [
+        { "id": "A", "text": "CHBr=CH-CH2-CH=CH2" },
+        { "id": "B", "text": "HC≡C-CH2-CHBr-CH2Br" },
+        { "id": "C", "text": "CBr2=CH-CH2-CH=CH2" },
+        { "id": "D", "text": "HC≡C-CHBr-CH2-CH2Br" }
+      ],
+      "correctOptionId": "B",
+      "explanation": "课件第 61 页明确指出：分子中如果同时存在双键与叁键，加入 1 mol 卤素时，亲电加成反应优先发生在双键上，得到 4,5-二溴戊-1-炔（HC≡C-CH2-CHBr-CH2Br）。",
+      "relatedReactionId": "ch13-rxn-07",
+      "sourcePages": [61]
+    },
+    {
+      "id": "ch13-q06",
+      "chapterId": "ch13",
+      "type": "identification",
+      "stem": "下列化合物中，能与氯化亚铜的氨溶液反应生成红棕色沉淀的是？",
+      "options": [
+        { "id": "A", "text": "2-丁炔（CH3C≡CCH3）", "structure": { "kind": "smiles", "smiles": "CC#CC", "label": "2-丁炔" } },
+        { "id": "B", "text": "1-丁烯（CH2=CHCH2CH3）", "structure": { "kind": "smiles", "smiles": "CCC=C", "label": "1-丁烯" } },
+        { "id": "C", "text": "1-丁炔（HC≡CCH2CH3）", "structure": { "kind": "smiles", "smiles": "CCC#C", "label": "1-丁炔" } },
+        { "id": "D", "text": "1,3-丁二烯（CH2=CH-CH=CH2）", "structure": { "kind": "smiles", "smiles": "C=CC=C", "label": "1,3-丁二烯" } }
+      ],
+      "correctOptionId": "C",
+      "explanation": "课件第 63 页：只有与叁键碳相连的活泼氢（端基炔 ≡C-H）才能与 AgNO3 氨溶液或 Cu2Cl2 氨溶液分别生成白色或红棕色炔化物沉淀，1-丁炔为端基炔而 2-丁炔为内炔。",
+      "relatedReactionId": "ch13-rxn-10",
+      "sourcePages": [63]
+    }
+  ],
+  "figureAuditList": [
+    {
+      "pageNumber": 28,
+      "reason": "甲基（烷基）环丙烷与 HBr 开环加成结构式图示",
+      "recommendedAssetKind": "figureImage",
+      "priority": "medium"
+    },
+    {
+      "pageNumber": 48,
+      "reason": "π-π 与 p-π 等电子共轭轨道示意图",
+      "recommendedAssetKind": "figureImage",
+      "priority": "medium"
+    },
+    {
+      "pageNumber": 59,
+      "reason": "1,3-丁二烯与 HBr 的 1,2-加成与 1,4-加成烯丙基碳正离子机理图",
+      "recommendedAssetKind": "figureImage",
+      "priority": "high"
+    }
+  ]
+}

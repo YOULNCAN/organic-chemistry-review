@@ -1,0 +1,641 @@
+{
+  "id": "ch17",
+  "chapterNumber": 17,
+  "slug": "ch17-aldehydes-ketones",
+  "title": "第十七章 醛酮",
+  "sourceFile": "7-第十七章  醛酮.pdf",
+  "totalPages": 27,
+  "highFreqSummary": [
+    "羰基碳为 sp2 杂化且带 δ+、氧带 δ-，决定醛酮以亲核加成为核心反应；亲核加成活性排序：HCHO > CH3CHO > RCHO > C6H5-CHO > RCOCH3 > RCOR' > RCOAr > ArCOAr'，C<8 脂环酮活性大于同碳数脂肪酮（第 5、9、12 页）。",
+    "四大类经典羰基亲核加成/加成-消去：与 HCN 生成 α-羟基腈（碱/NaCN 加速）；与醇/乙二醇在干燥 HCl（或对甲苯磺酸）下生成缩醛/环状缩酮（缩醛对碱稳定、稀酸水解，用于保护醛基）；与羟胺、肼、苯肼、2,4-二硝基苯肼反应分别生成肟、腙、苯腙、2,4-二硝基苯腙（第 10–16 页）。",
+    "α-H 因羰基吸电子诱导、σ-π 超共轭及烯醇负离子 p-π 共轭而具活泼性：含 CH3-C(=O)- 结构及 CH3-CH(OH)- 结构的醇在 X2/NaOH 下发生卤仿（碘仿）反应；含 α-H 的醛在稀碱（10% NaOH, 5℃）下发生羟醛缩合生成 β-羟基醛，加热（80~100℃）脱水成 α,β-不饱和醛（第 17–23 页）。",
+    "氧化与鉴别考点：托伦试剂（银氨溶液，生成 Ag↓ 银镜）、斐林试剂（CuSO4/NaOH/酒石酸钾钠，生成砖红色 Cu2O↓）及班氏试剂只氧化醛而不氧化普通酮；催化加氢（H2/Ni）使醛变伯醇、酮变仲醇，并能同时还原 α,β-不饱和醛的 C=C 与 C=O（第 24–25 页）。"
+  ],
+  "sections": [
+    {
+      "id": "ch17-sec-01",
+      "title": "一、醛酮的分类、命名、结构与物理性质",
+      "overview": "掌握“含、长、多、低”命名口诀、醛基/酮基编号差异、芳香及脂环醛酮命名母体选择，以及 sp2 极性羰基与氢键缺失对沸点的影响。",
+      "sourcePages": [1, 2, 3, 4, 5, 6, 7],
+      "points": [
+        {
+          "id": "ch17-kp-01",
+          "title": "醛酮的分类与系统命名原则",
+          "summary": "醛通式 RCHO（甲醛例外），醛基必在碳链一端故不必标位次；酮通式 RCOR'，酮基位次必须标明。遵循“含、长、多、低”系统命名法。",
+          "keyRules": [
+            "醛基一定位于分子碳链一端，命名时不必标明位次（如 3-甲基丁醛、2-乙基-3-甲基丁醛）；酮基位次必须标明（如戊-2,4-二酮、戊-3-烯-2-酮）（第 1–3 页）。",
+            "芳香族醛酮与脂环族醛酮一般以脂肪族醛酮为母体，芳烃作取代基（如苯乙醛、1-苯基丙-1-酮）（第 4 页）。",
+            "若酮羰基包含在环内，命名原则同脂肪酮，在名称前加“环”字（如 5-甲基环己-2-烯酮）（第 4 页）。"
+          ],
+          "highlights": [
+            { "phrase": "醛基一定在链端，故不必标明位次；酮基位次必须标明", "hint": "醛酮命名编号区别" },
+            { "phrase": "以脂肪族醛、酮为母体,将芳烃作为取代基", "hint": "芳香醛酮命名母体" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "O=CC=O", "label": "乙二醛", "caption": "第 2 页" },
+            { "kind": "smiles", "smiles": "C=CC=O", "label": "丙烯醛", "caption": "第 2 页" },
+            { "kind": "smiles", "smiles": "CCC(C=O)C(C)C", "label": "2-乙基-3-甲基丁醛", "caption": "第 3 页" },
+            { "kind": "smiles", "smiles": "CC(=O)CC(=O)C", "label": "戊-2,4-二酮", "caption": "第 3 页" },
+            { "kind": "smiles", "smiles": "CC=CC(=O)C", "label": "戊-3-烯-2-酮", "caption": "第 3 页" },
+            { "kind": "smiles", "smiles": "O=CCc1ccccc1", "label": "苯乙醛", "caption": "第 4 页" },
+            { "kind": "smiles", "smiles": "CCC(=O)c1ccccc1", "label": "1-苯基丙-1-酮", "caption": "第 4 页" },
+            { "kind": "smiles", "smiles": "CC1CC=CC(=O)C1", "label": "5-甲基环己-2-烯酮", "caption": "第 4 页" }
+          ],
+          "examFrequency": "medium",
+          "sourcePages": [1, 2, 3, 4]
+        },
+        {
+          "id": "ch17-kp-02",
+          "title": "羰基结构与物理性质规律",
+          "summary": "羰基碳呈 sp2 杂化、极性显著（Cδ+-Oδ-），决定了沸点高于烷烃但低于醇、低级醛酮易溶于水的物理特性。",
+          "keyRules": [
+            "羰基中的碳原子为 sp2 杂化（氧一般认为未杂化），羰基是极性基团：碳带部分正电荷(δ+)，氧带部分负电荷(δ-)（第 5 页）。",
+            "物态：除甲醛为气体外，C12 以下醛酮为液体，高级醛酮多为固体（第 6 页）。",
+            "沸点规律：极性羰基增加分子间吸引力，故醛酮沸点比相对分子量接近的烷烃高；但醛酮分子间不能形成氢键，故沸点低于相应的醇（第 6 页）。",
+            "溶解度：水溶度比相应烃或醚大；低级醛酮（甲醛、乙醛、丙酮）能与水混溶，水溶度随分子量增加而下降（第 7 页）。"
+          ],
+          "highlights": [
+            { "phrase": "羰基中的碳原子为sp2杂化", "hint": "羰基碳杂化" },
+            { "phrase": "沸点比相对分子量接近的烷烃高。但醛、酮分子间不能形成氢键，故沸点低于相应的醇", "hint": "醇 > 醛酮 > 烷烃" }
+          ],
+          "examFrequency": "basic",
+          "sourcePages": [5, 6, 7]
+        }
+      ]
+    },
+    {
+      "id": "ch17-sec-02",
+      "title": "二、羰基的亲核加成反应",
+      "overview": "掌握亲核加成反应机理与电子/空间效应活性序，以及与 HCN、醇/乙二醇、氨的衍生物（羰基试剂）反应。",
+      "sourcePages": [8, 9, 10, 11, 12, 13, 14, 15, 16],
+      "points": [
+        {
+          "id": "ch17-kp-03",
+          "title": "亲核加成活性规律及与 HCN 加成（α-羟基腈）",
+          "summary": "不同于烯烃的亲电加成，极性羰基发生亲核加成；反应活性同时受空间位阻和羰基碳正电性控制。",
+          "keyRules": [
+            "与 HCN 加成：醛及脂肪族甲基酮、C<8 的脂环酮与 HCN 加成生成 α-羟基腈（α-氰醇）；碱或 NaCN 加速反应（增加 CN- 浓度），酸使反应变慢（第 10–11 页）。",
+            "历程两步：第一步 CN- 进攻带 δ+ 的羰基碳生成烷氧负离子（慢，决速步）；第二步质子化得 α-氰醇（快）（第 11 页）。",
+            "亲核加成活性顺序：HCHO > CH3CHO > RCHO > C6H5-CHO > RCOCH3 > RCOR' > RCOAr > ArCOAr'（第 12 页）。",
+            "C<8 的脂环酮空间位阻较小，其活性大于同碳数脂肪酮；芳醛苯环上连有吸电子基（如 -NO2）使活性增大，供电子基（如 -OCH3）使活性降低（第 12 页）。"
+          ],
+          "highlights": [
+            { "phrase": "烯烃的加成属于亲电加成；羰基的加成属于亲核加成", "hint": "机理本质区分" },
+            { "phrase": "碱或氰化钠的存在，可以加速醛或酮和氢氰酸的反应；酸的存在则使反应变慢", "hint": "HCN 加成酸碱效应" },
+            { "phrase": "HCHO＞CH3CHO＞RCHO＞C6H5－CHO＞RCOCH3＞RCOR'＞RCOAr ＞ArCOAr '", "hint": "亲核加成活性总排序" },
+            { "phrase": "碳原子数小于8的脂环酮，由于空间位阻较小，其活性大于同数碳原子的脂肪酮", "hint": "环酮特例" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "C=O", "label": "甲醛 (活性最高)", "formula": "HCHO", "caption": "第 12 页" },
+            { "kind": "smiles", "smiles": "CC(O)C#N", "label": "2-羟基丙腈 (乙醛氰醇)", "formula": "CH3CH(OH)CN", "caption": "第 10 页" }
+          ],
+          "courseExamples": [
+            {
+              "title": "取代苯甲醛亲核加成活性比较",
+              "prompt": "比较对硝基苯甲醛、苯甲醛、对甲氧基苯甲醛发生亲核加成反应的活性大小。",
+              "answer": "对硝基苯甲醛 > 苯甲醛 > 对甲氧基苯甲醛。因为 -NO2 为强吸电子基，增大羰基碳正电性而提高亲核加成活性；-OCH3 为供电子基，降低羰基碳正电性而减弱活性。",
+              "sourcePage": 12
+            }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [9, 10, 11, 12]
+        },
+        {
+          "id": "ch17-kp-04",
+          "title": "与醇/乙二醇加成生成缩醛与缩酮（保护羰基）",
+          "summary": "醛在干燥 HCl 催化下与醇生成半缩醛进而脱水成缩醛；酮与乙二醇易成五元环状缩酮；缩醛对碱稳定而遇稀酸水解，广泛用于有机合成中保护醛基。",
+          "keyRules": [
+            "缩醛生成：干燥 HCl 存在下，醇与醛加成先得半缩醛，再与另一分子醇失水生成缩醛（如乙醛 + 2 乙醇 → 乙醛缩二乙醇）（第 13–14 页）。",
+            "缩酮生成：酮与普通一元醇成缩酮较困难，但容易与乙二醇在干燥 HCl 或对甲苯磺酸催化下生成五元环状缩酮（第 14–15 页）。",
+            "保护基性质（高频考点）：缩醛在碱性溶液中稳定，在稀酸中容易水解分解为原来的醛，有机合成中常用以保护醛基（第 15 页）。"
+          ],
+          "highlights": [
+            { "phrase": "缩醛在碱性溶液中稳定，在稀酸中容易分解为原来的醛。在有机合成中，常用以保护醛基", "hint": "缩醛稳定性与用途" },
+            { "phrase": "酮容易与乙二醇作用，生成具有五员环状结构的缩酮", "hint": "环状缩酮" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "CCOC(C)OCC", "label": "乙醛缩二乙醇 (缩醛)", "formula": "CH3CH(OCH2CH3)2", "caption": "第 14 页" },
+            { "kind": "smiles", "smiles": "C1CCC2(CC1)OCCO2", "label": "环己酮缩乙二醇 (五元环状缩酮)", "caption": "第 14 页" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [13, 14, 15]
+        },
+        {
+          "id": "ch17-kp-05",
+          "title": "与氨的衍生物（羰基试剂）加成-消去反应",
+          "summary": "通式为 H2N-Y 的氨衍生物对羰基先亲核加成再消去一分子水，生成 C=N-Y 衍生物，用于醛酮的分离与鉴定。",
+          "keyRules": [
+            "机理：醛酮与 H2N-Y 先亲核加成生成不稳定中间体，随即消去 H2O 生成含 C=N 键的产物（第 15 页）。",
+            "四类常用羰基试剂与产物：羟胺 (H2N-OH) → 肟；肼 (H2N-NH2) → 腙；苯肼 (H2N-NHC6H5) → 苯腙；2,4-二硝基苯肼 → 2,4-二硝基苯腙（第 16 页）。"
+          ],
+          "highlights": [
+            { "phrase": "羟胺 → 肟；肼 → 腙；苯肼 → 苯腙；2,4-二硝基苯肼 → 2,4-二硝基苯腙", "hint": "四种羰基试剂对应产物" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "CC(=NO)C", "label": "丙酮肟", "caption": "第 16 页" },
+            { "kind": "smiles", "smiles": "CC(=NN)C", "label": "丙酮腙", "caption": "第 16 页" },
+            { "kind": "smiles", "smiles": "CC(=NNc1ccc([N+]([O-])=O)cc1[N+]([O-])=O)C", "label": "丙酮 2,4-二硝基苯腙", "caption": "第 16 页" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [15, 16]
+        }
+      ]
+    },
+    {
+      "id": "ch17-sec-03",
+      "title": "三、α-氢原子的反应（卤仿反应与羟醛缩合）",
+      "overview": "理解 α-H 活泼性的三种电子效应依据，重点攻克碘仿反应适用结构及羟醛缩合温控与交叉缩合考点。",
+      "sourcePages": [17, 18, 19, 20, 21, 22, 23],
+      "points": [
+        {
+          "id": "ch17-kp-06",
+          "title": "α-氢活泼性原因与卤仿（碘仿）反应",
+          "summary": "羰基邻位 α-H 具一定酸性易在碱作用下离去，引发卤代；具有三个 α-H 的乙醛及甲基酮进一步裂解发生卤仿反应。",
+          "keyRules": [
+            "α-H 活泼性三大原因：羰基吸电子诱导效应、羰基与 α-H 间 σ-π 超共轭效应、碳负离子孤对电子与羰基发生 p-π 共轭稳定（第 17 页）。",
+            "卤仿反应：碱性条件下（X2 + NaOH 或 NaOX），具三个 α-H 的乙醛或甲基酮生成三卤代物并迅速分解为卤仿（CHX3）和少一个碳的羧酸盐（RCOONa）（第 18–19 页）。",
+            "碘仿反应鉴别范围（必考）：凡含有 CH3-C(=O)-H(R) 结构的醛酮（即乙醛、甲基酮），以及含有 CH3-CH(OH)-H(R) 结构的醇（乙醇、甲基仲醇，可被 NaOX 氧化为前者）均能发生碘仿反应生成黄色碘仿沉淀 CHI3↓（第 20 页）。"
+          ],
+          "highlights": [
+            { "phrase": "羰基的吸电子诱导效应、σ-π超共轭效应、碳负离子孤对电子与羰基发生p-π共轭", "hint": "α-H 活泼三原因" },
+            { "phrase": "CH3-C(=O)-H(R) 以及 CH3-CH(OH)-H(R) 结构的醇也能发生卤仿反应", "hint": "碘仿反应正性结构通式" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "CC(=O)C", "label": "丙酮 (甲基酮，碘仿阳性)", "formula": "CH3COCH3", "caption": "第 20 页" },
+            { "kind": "smiles", "smiles": "CC(O)C", "label": "异丙醇 (CH3CH(OH)R，碘仿阳性)", "formula": "CH3CH(OH)CH3", "caption": "第 20 页" },
+            { "kind": "smiles", "smiles": "IC(I)I", "label": "碘仿 (CHI3↓)", "formula": "CHI3", "caption": "第 19–22 页" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [17, 18, 19, 20, 21, 22]
+        },
+        {
+          "id": "ch17-kp-07",
+          "title": "羟醛缩合反应 (Aldol Condensation)",
+          "summary": "含 α-H 的醛在稀碱低温下发生两分子加成生成 β-羟基醛，加热则进一步脱水生成 α,β-不饱和醛；不含 α-H 的醛自身不能发生。",
+          "keyRules": [
+            "条件与产物（乙醛例）：在 10% NaOH、5℃ 条件下两分子乙醛缩合生成 3-羟基丁醛（β-羟基醛）；在 Δ 或 OH-、80~100℃ 条件下脱水生成丁-2-烯醛（CH3CH=CHCHO）和 H2O（第 23 页）。",
+            "结构前提：凡是含有 α-氢原子的醛（酮也可）在稀碱下均可发生；α-碳上无氢原子的醛（如甲醛、苯甲醛）自身不能发生该反应（第 23 页）。",
+            "交叉羟醛缩合提示：当一种无 α-H 的醛（如甲醛）与一种含 α-H 的醛（如乙醛）反应时，由含 α-H 者提供碳负离子进攻无 α-H 者的羰基（甲醛羰基活性最高）（第 23 页）。"
+          ],
+          "highlights": [
+            { "phrase": "含有α-氢原子的醛在稀碱条件下都可以发生羟醛缩合反应。α-碳上无氢原子的醛，则不能发生", "hint": "反应结构前提" },
+            { "phrase": "10%NaOH, 5℃ 生成 β-羟基醛；80~100℃ 脱水生成 α,β-不饱和醛", "hint": "温度控向产物" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "CC(O)CC=O", "label": "3-羟基丁醛 (5℃ 产物)", "formula": "CH3CH(OH)CH2CHO", "caption": "第 23 页" },
+            { "kind": "smiles", "smiles": "CC=CC=O", "label": "丁-2-烯醛 (80~100℃ 脱水产物)", "formula": "CH3CH=CHCHO", "caption": "第 23 页" }
+          ],
+          "courseExamples": [
+            {
+              "title": "课件思考题：交叉羟醛缩合产物判断",
+              "prompt": "问题：乙醛和丙醛反应；乙醛和甲醛反应的产物？",
+              "answer": "1) 乙醛与丙醛均含 α-H，各自既可作亲核碳负离子组分又可作羰基受体，理论可得 4 种羟醛缩合产物（自身缩合 2 种：3-羟基丁醛、3-羟基-2-甲基戊醛；交叉缩合 2 种：3-羟基戊醛、3-羟基-2-甲基丁醛）；2) 乙醛与甲醛反应时，甲醛无 α-H 且羰基活性最高，主要生成乙醛 α-C 进攻甲醛羰基的产物 HOCH2CH2CHO（3-羟基丙醛，可继续羟甲基化）。",
+              "sourcePage": 23
+            }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [23]
+        }
+      ]
+    },
+    {
+      "id": "ch17-sec-04",
+      "title": "四、醛酮的氧化还原及重要代表化合物",
+      "overview": "区分托伦、斐林、班氏试剂的组成与现象，掌握催化加氢及福尔马林、水合氯醛、尿丙酮检验与樟脑等医药相关考点。",
+      "sourcePages": [24, 25, 26, 27],
+      "points": [
+        {
+          "id": "ch17-kp-08",
+          "title": "弱氧化剂氧化鉴别（托伦/斐林/班氏）与催化加氢",
+          "summary": "醛易被银氨溶液及碱性铜试剂氧化而酮不能；醛酮经催化加氢分别还原为伯醇和仲醇。",
+          "keyRules": [
+            "托伦试剂（Tollens）：[Ag(NH3)2]+OH-（氢氧化银的氨溶液），氧化醛生成 RCOONH4 与 Ag↓（银镜反应）（第 24 页）。",
+            "斐林试剂（Fehling）：CuSO4 + NaOH + 酒石酸钾钠组成的蓝色混合液，氧化脂肪醛生成 RCOONa 与 Cu2O↓（砖红色沉淀）（第 24 页）。",
+            "班氏试剂（Benedict）：CuSO4 + Na2CO3 + 柠檬酸钠混合液，在临床检验中更常使用（第 25 页）。",
+            "催化加氢（H2/Ni）：醛还原成伯醇（RCH2OH），酮还原成仲醇（RCH(OH)R'）；α,β-不饱和醛（如丁-2-烯醛 CH3CH=CHCHO）催化加氢同时还原双键和羰基生成正丁醇（第 25 页）。"
+          ],
+          "highlights": [
+            { "phrase": "托伦试剂 (Tollens) 即氢氧化银的氨溶液，生成银镜", "hint": "银镜反应试剂" },
+            { "phrase": "斐林试剂 (Fehling) 即硫酸铜、氢氧化钠和酒石酸钾钠组成的蓝色混合溶液，生成砖红色 Cu2O", "hint": "斐林试剂组成与现象" },
+            { "phrase": "班氏试剂 (Benedict) 即硫酸铜、碳酸钠和柠檬酸钠组成的混合液", "hint": "临床常用班氏试剂" },
+            { "phrase": "CH3CH=CHCHO + H2 (Ni) → CH3CH2CH2CH2OH", "hint": "催化加氢同时还原 C=C 与 C=O" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "CCCCO", "label": "正丁醇 (丁-2-烯醛完全加氢产物)", "formula": "CH3CH2CH2CH2OH", "caption": "第 25 页" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [24, 25]
+        },
+        {
+          "id": "ch17-kp-09",
+          "title": "重要醛酮的医药与临床检验应用",
+          "summary": "了解福尔马林、水合氯醛的生成与药理作用，以及尿中丙酮检验和樟脑结构。",
+          "keyRules": [
+            "甲醛（蚁醛）：40% 甲醛水溶液称福尔马林，聚合生成多聚甲醛（第 26 页）。",
+            "水合氯醛：乙醛通氯气得三氯乙醛（CCl3CHO），与水加成得偕二醇稳定结晶“水合三氯乙醛”（水合氯醛），具有催眠和镇静作用（强吸电子 -CCl3 使偕二醇稳定）（第 26 页）。",
+            "丙酮检验（尿丙酮）：① 碘仿反应；② 滴加亚硝酰铁氰化钠 Na2[Fe(CN)5NO] 溶液和氨水于尿中，有丙酮则呈鲜红色（第 27 页）。",
+            "樟脑：学名 2-莰酮（第 27 页）。"
+          ],
+          "highlights": [
+            { "phrase": "40%的甲醛水溶液又称福尔马林", "hint": "福尔马林浓度" },
+            { "phrase": "水合三氯乙醛，简称水合氯醛，具有催眠和镇静作用", "hint": "少见稳定偕二醇" },
+            { "phrase": "滴加亚硝酰铁氰化钠Na2[Fe(CN)5NO]溶液和氨水于尿中，如果有丙酮存在，溶液就呈鲜红色", "hint": "尿丙酮检验法" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "OC(O)C(Cl)(Cl)Cl", "label": "水合三氯乙醛 (水合氯醛)", "formula": "CCl3CH(OH)2", "caption": "第 26 页" },
+            { "kind": "smiles", "smiles": "CC1(C)C2CCC1(C)C(=O)C2", "label": "樟脑 (2-莰酮)", "caption": "第 27 页" }
+          ],
+          "examFrequency": "medium",
+          "sourcePages": [26, 27]
+        }
+      ]
+    }
+  ],
+  "reactions": [
+    {
+      "id": "ch17-rxn-01",
+      "chapterId": "ch17",
+      "name": "醛酮与氢氰酸亲核加成（制备 α-羟基腈）",
+      "substrates": [
+        { "kind": "smiles", "smiles": "CC=O", "label": "乙醛", "formula": "CH3CHO" }
+      ],
+      "reagentsAbove": "\\text{HCN}",
+      "conditionsBelow": "\\text{碱或 }\\text{NaCN}\\text{ 催化加速}",
+      "products": [
+        { "kind": "smiles", "smiles": "CC(O)C#N", "label": "2-羟基丙腈 (α-氰醇)", "formula": "CH3CH(OH)CN" }
+      ],
+      "selectivityHint": "适用于醛、脂肪族甲基酮及碳原子数小于 8 的脂环酮；位阻过大的酮（如二苯酮、高级酮）难以反应。",
+      "mechanismNote": "第一步 CN- 亲核进攻羰基碳（慢，决速步）；第二步烷氧负离子质子化（快）。加酸抑制 HCN 电离而使反应变慢，加碱或 NaCN 加速（第 10–11 页）。",
+      "examTrap": "千万不要误以为酸能像缩醛反应那样催化 HCN 加成——酸会抑制 CN- 生成从而减慢反应！",
+      "tags": ["亲核加成", "HCN", "α-羟基腈"],
+      "sourcePages": [10, 11, 12]
+    },
+    {
+      "id": "ch17-rxn-02",
+      "chapterId": "ch17",
+      "name": "醛与醇加成生成缩醛（及酮与乙二醇成环缩酮）",
+      "substrates": [
+        { "kind": "smiles", "smiles": "CC=O", "label": "乙醛", "formula": "CH3CHO" }
+      ],
+      "reagentsAbove": "2\\ \\text{CH}_3\\text{CH}_2\\text{OH}",
+      "conditionsBelow": "\\text{干燥 }\\text{HCl}",
+      "products": [
+        { "kind": "smiles", "smiles": "CCOC(C)OCC", "label": "乙醛缩二乙醇 (+ H2O)", "formula": "CH3CH(OCH2CH3)2" }
+      ],
+      "selectivityHint": "醛易成缩醛，酮与一元醇成缩酮困难，但酮易与乙二醇在干燥 HCl 或对甲苯磺酸下生成五元环状缩酮（如环己酮缩乙二醇，产率 85%）。",
+      "mechanismNote": "先加成生成半缩醛，再失水与第二分子醇结合成缩醛（第 13–14 页）。",
+      "examTrap": "缩醛对碱、氧化剂、还原剂均稳定，仅在稀酸水溶液中分解还原为原醛，故用于多步合成中“保护醛基”。",
+      "tags": ["亲核加成", "缩醛缩酮", "醛基保护"],
+      "sourcePages": [13, 14, 15]
+    },
+    {
+      "id": "ch17-rxn-03",
+      "chapterId": "ch17",
+      "name": "醛酮与氨衍生物加成-消去（成肟/腙）",
+      "substrates": [
+        { "kind": "smiles", "smiles": "CC(=O)C", "label": "丙酮", "formula": "CH3COCH3" }
+      ],
+      "reagentsAbove": "\\text{H}_2\\text{N-OH}\\text{ (或 }\\text{2,4-}\\text{二硝基苯肼)}",
+      "conditionsBelow": "-\\text{H}_2\\text{O}",
+      "products": [
+        { "kind": "smiles", "smiles": "CC(=NO)C", "label": "丙酮肟 (+ H2O)", "formula": "(CH3)2C=NOH" }
+      ],
+      "selectivityHint": "各类羰基试剂对应产物：羟胺→肟，肼→腙，苯肼→苯腙，2,4-二硝基苯肼→2,4-二硝基苯腙。",
+      "mechanismNote": "先由氮原子亲核进攻羰基碳加成，随后分子内消去一分子水形成 C=N 双键（第 15–16 页）。",
+      "examTrap": "生成肟、腙等通常具有固定熔点（尤其是 2,4-二硝基苯腙为晶体），常用于鉴别醛酮。",
+      "tags": ["加成-消去", "羰基试剂", "肟与腙"],
+      "sourcePages": [15, 16]
+    },
+    {
+      "id": "ch17-rxn-04",
+      "chapterId": "ch17",
+      "name": "碘仿（卤仿）反应",
+      "substrates": [
+        { "kind": "smiles", "smiles": "CC(=O)C", "label": "丙酮 (或乙醛/乙醇/异丙醇)", "formula": "CH3COCH3" }
+      ],
+      "reagentsAbove": "\\text{I}_2 + \\text{NaOH}",
+      "conditionsBelow": "\\text{即 }\\text{NaOI}/\\text{NaOH}",
+      "products": [
+        { "kind": "smiles", "smiles": "IC(I)I", "label": "碘仿↓ (黄色沉淀)", "formula": "CHI3" },
+        { "kind": "smiles", "smiles": "CC(=O)[O-].[Na+]", "label": "乙酸钠 (+ NaI + H2O)", "formula": "CH3COONa" }
+      ],
+      "selectivityHint": "专一识别具有 CH3-C(=O)- 结构（乙醛、甲基酮）及 CH3-CH(OH)- 结构的醇（乙醇、甲基仲醇）。",
+      "mechanismNote": "α-甲基上的三个氢依次被卤代生成 RCOCX3，在碱作用下迅速发生碳-碳键断裂生成卤仿 CHX3 与少一碳羧酸盐（第 19–20 页）。",
+      "examTrap": "醇类中除乙醇外，凡具备 CH3-CH(OH)-R 结构的仲醇也能发生碘仿反应（先被 NaOI 氧化为甲基酮），切勿漏选！甲醛和苯甲醛均不发生。",
+      "tags": ["α-H反应", "碘仿反应", "鉴别反应"],
+      "sourcePages": [19, 20]
+    },
+    {
+      "id": "ch17-rxn-05",
+      "chapterId": "ch17",
+      "name": "羟醛缩合反应 (Aldol Condensation)",
+      "substrates": [
+        { "kind": "smiles", "smiles": "CC=O", "label": "乙醛 (2 分子)", "formula": "2 CH3CHO" }
+      ],
+      "reagentsAbove": "10\\%\\ \\text{NaOH}",
+      "conditionsBelow": "5\\ ^\\circ\\text{C}\\ (\\rightarrow\\ \\text{80\\textasciitilde 100}\\ ^\\circ\\text{C}\\ \\text{脱水})",
+      "products": [
+        { "kind": "smiles", "smiles": "CC(O)CC=O", "label": "5℃ 产物：3-羟基丁醛", "formula": "CH3CH(OH)CH2CHO" },
+        { "kind": "smiles", "smiles": "CC=CC=O", "label": "加热脱水：丁-2-烯醛 (+ H2O)", "formula": "CH3CH=CHCHO" }
+      ],
+      "selectivityHint": "必须至少有一方含有 α-H；低温（5℃）停留在 β-羟基醛阶段，加热（80~100℃）脱水形成共轭 α,β-不饱和醛。",
+      "mechanismNote": "稀碱夺取 α-H 生成碳负离子（烯醇负离子），随后对另一分子羰基发生亲核加成（第 23 页）。",
+      "examTrap": "甲醛、苯甲醛（及叔丁基甲醛）因 α-碳无氢原子，不能自身发生羟醛缩合；乙醛+丙醛交叉缩合会产生四种产物混合物。",
+      "tags": ["α-H反应", "羟醛缩合", "碳链增长"],
+      "sourcePages": [23]
+    },
+    {
+      "id": "ch17-rxn-06",
+      "chapterId": "ch17",
+      "name": "醛与托伦试剂氧化（银镜反应）",
+      "substrates": [
+        { "kind": "smiles", "smiles": "CC=O", "label": "乙醛 (代表脂肪醛/芳醛)", "formula": "CH3CHO" }
+      ],
+      "reagentsAbove": "[\\text{Ag}(\\text{NH}_3)_2]^+\\text{OH}^-",
+      "conditionsBelow": "\\text{托伦试剂 (Tollens)}",
+      "products": [
+        { "kind": "smiles", "smiles": "CC(=O)[O-].[NH4+]", "label": "乙酸铵 (+ Ag↓ 银镜)", "formula": "CH3COONH4 + Ag↓" }
+      ],
+      "selectivityHint": "脂肪醛与芳香醛均可被托伦试剂氧化产生银镜，而普通酮完全不反应。",
+      "mechanismNote": "弱氧化剂氢氧化二氨合银将醛基氧化为羧酸铵盐，自身还原析出金属银附着在管壁（第 24 页）。",
+      "examTrap": "注意与斐林试剂对比：托伦试剂对脂肪醛和芳香醛均有效；产物为羧酸铵盐而非游离羧酸。",
+      "tags": ["氧化反应", "鉴别反应", "银镜反应"],
+      "sourcePages": [24]
+    },
+    {
+      "id": "ch17-rxn-07",
+      "chapterId": "ch17",
+      "name": "醛与斐林/班氏试剂氧化",
+      "substrates": [
+        { "kind": "smiles", "smiles": "CC=O", "label": "乙醛", "formula": "CH3CHO" }
+      ],
+      "reagentsAbove": "\\text{Cu}^{2+} / \\text{NaOH}",
+      "conditionsBelow": "\\text{酒石酸钾钠 (Fehling) 或柠檬酸钠 (Benedict)}",
+      "products": [
+        { "kind": "smiles", "smiles": "CC(=O)[O-].[Na+]", "label": "乙酸钠 (+ Cu2O↓ 砖红色)", "formula": "CH3COONa + Cu2O↓" }
+      ],
+      "selectivityHint": "蓝色铜试剂被醛还原生成砖红色氧化亚铜（Cu2O）沉淀；酮不反应。",
+      "mechanismNote": "酒石酸钾钠（斐林）或柠檬酸钠（班氏）作为配位剂防止 Cu2+ 在碱性条件下提前生成 Cu(OH)2 沉淀，临床检验常用班氏试剂（第 24–25 页）。",
+      "examTrap": "记忆斐林试剂与班氏试剂的三组分差异（酒石酸钾钠+NaOH vs 柠檬酸钠+Na2CO3），生成物沉淀均为砖红色 Cu2O。",
+      "tags": ["氧化反应", "鉴别反应", "斐林试剂"],
+      "sourcePages": [24, 25]
+    },
+    {
+      "id": "ch17-rxn-08",
+      "chapterId": "ch17",
+      "name": "醛酮及 α,β-不饱和醛的催化加氢",
+      "substrates": [
+        { "kind": "smiles", "smiles": "CC=CC=O", "label": "丁-2-烯醛 (α,β-不饱和醛)", "formula": "CH3CH=CHCHO" }
+      ],
+      "reagentsAbove": "\\text{H}_2",
+      "conditionsBelow": "\\text{Ni}",
+      "products": [
+        { "kind": "smiles", "smiles": "CCCCO", "label": "正丁醇 (伯醇)", "formula": "CH3CH2CH2CH2OH" }
+      ],
+      "selectivityHint": "醛催化加氢得伯醇，酮催化加氢得仲醇；对于 α,β-不饱和醛，H2/Ni 会同时还原 C=C 双键和 C=O 羰基。",
+      "mechanismNote": "在金属 Ni 催化下发生多相催化加氢还原（第 25 页）。",
+      "examTrap": "注意课件第 25 页明确给出 CH3CH=CHCHO + H2 (Ni) → CH3CH2CH2CH2OH，碳碳双键与醛基一并被还原。",
+      "tags": ["还原反应", "催化加氢", "醇合成"],
+      "sourcePages": [25]
+    }
+  ],
+  "matrices": [
+    {
+      "id": "ch17-mat-01",
+      "title": "醛与酮的鉴别方法全景对比",
+      "subtitle": "提炼自第十七章第 16、20、24–25、27 页",
+      "relatedChapterIds": ["ch17"],
+      "columns": [
+        { "key": "reagent", "label": "鉴别试剂 / 方法", "accent": "primary" },
+        { "key": "aldehyde", "label": "醛类响应", "accent": "info" },
+        { "key": "ketone", "label": "酮类响应", "accent": "warning" },
+        { "key": "notes", "label": "特例与要点", "accent": "danger" }
+      ],
+      "rows": [
+        {
+          "dimension": "2,4-二硝基苯肼等羰基试剂",
+          "cells": {
+            "reagent": "H2N-Y（如 2,4-二硝基苯肼）",
+            "aldehyde": "反应生成腙沉淀/晶体",
+            "ketone": "反应生成腙沉淀/晶体",
+            "notes": "用于鉴别“是否含羰基”，不用于区分醛与酮"
+          }
+        },
+        {
+          "dimension": "托伦试剂（银镜反应）",
+          "cells": {
+            "reagent": "[Ag(NH3)2]+OH-",
+            "aldehyde": "产生光亮银镜 Ag↓",
+            "ketone": "无银镜（不反应）",
+            "notes": "有效区分醛与酮"
+          }
+        },
+        {
+          "dimension": "斐林 / 班氏试剂",
+          "cells": {
+            "reagent": "Cu2+ + 碱 + 酒石酸钾钠/柠檬酸钠",
+            "aldehyde": "蓝色变砖红色 Cu2O↓",
+            "ketone": "无砖红色沉淀",
+            "notes": "班氏试剂（碳酸钠+柠檬酸钠）在临床检验更常用"
+          }
+        },
+        {
+          "dimension": "碘仿反应",
+          "cells": {
+            "reagent": "I2 + NaOH（NaOI）",
+            "aldehyde": "仅乙醛产生黄色 CHI3↓",
+            "ketone": "仅甲基酮（CH3COR）产生黄色 CHI3↓",
+            "notes": "乙醇及 CH3CH(OH)R 型醇也为阳性"
+          }
+        },
+        {
+          "dimension": "亚硝酰铁氰化钠 + 氨水",
+          "cells": {
+            "reagent": "Na2[Fe(CN)5NO] + NH3·H2O",
+            "aldehyde": "—",
+            "ketone": "尿中含丙酮时呈鲜红色",
+            "notes": "用于临床尿丙酮检查（第 27 页）"
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "区分“含羰基 vs 醇/醚”先用 2,4-二硝基苯肼；再区分“醛 vs 酮”用托伦试剂或斐林/班氏试剂；区分“甲基酮/乙醛 vs 其他醛酮”用碘仿反应。"
+      ],
+      "sourcePages": [16, 20, 24, 25, 27]
+    }
+  ],
+  "identifications": [
+    {
+      "id": "ch17-id-01",
+      "title": "托伦试剂（银镜反应）鉴别醛与酮",
+      "reagent": "[Ag(NH3)2]+OH-（氢氧化银的氨溶液）",
+      "conditions": "水浴微热",
+      "phenomenon": "在试管内壁生成光亮的银镜（Ag↓）。",
+      "targetGroups": ["醛类（RCHO）"],
+      "positiveExamples": [
+        "甲醛、乙醛、苯甲醛等醛类生成银镜与羧酸铵"
+      ],
+      "negativeOrExceptions": [
+        "丙酮、环己酮等普通酮类不反应，无银镜"
+      ],
+      "relatedChapterIds": ["ch17"],
+      "sourcePages": [24]
+    },
+    {
+      "id": "ch17-id-02",
+      "title": "斐林试剂与班氏试剂鉴别醛与酮",
+      "reagent": "斐林试剂（CuSO4 + NaOH + 酒石酸钾钠）或班氏试剂（CuSO4 + Na2CO3 + 柠檬酸钠）",
+      "conditions": "加热",
+      "phenomenon": "蓝色溶液退去并产生砖红色 Cu2O 沉淀。",
+      "targetGroups": ["脂肪醛（RCHO）"],
+      "positiveExamples": [
+        "乙醛、丙醛等脂肪醛生成砖红色 Cu2O 沉淀"
+      ],
+      "negativeOrExceptions": [
+        "普通酮类不反应，无砖红色沉淀"
+      ],
+      "relatedChapterIds": ["ch17"],
+      "sourcePages": [24, 25]
+    },
+    {
+      "id": "ch17-id-03",
+      "title": "碘仿反应鉴别乙醛、甲基酮及对应甲基仲醇",
+      "reagent": "I2 + NaOH（或 NaOI）",
+      "conditions": "微热/室温",
+      "phenomenon": "生成具有特殊气味的淡黄色碘仿沉淀（CHI3↓）。",
+      "targetGroups": ["乙醛 (CH3CHO)", "甲基酮 (CH3COR)", "乙醇及 CH3CH(OH)R 型仲醇"],
+      "positiveExamples": [
+        "乙醛、丙酮、苯乙酮、乙醇、异丙醇均产生黄色 CHI3 沉淀"
+      ],
+      "negativeOrExceptions": [
+        "甲醛、丙醛、3-戊酮、甲醇、1-丙醇不发生碘仿反应"
+      ],
+      "relatedChapterIds": ["ch16", "ch17"],
+      "sourcePages": [20]
+    },
+    {
+      "id": "ch17-id-04",
+      "title": "亚硝酰铁氰化钠检验尿中丙酮",
+      "reagent": "Na2[Fe(CN)5NO] 溶液和氨水",
+      "conditions": "室温滴加",
+      "phenomenon": "溶液呈鲜红色。",
+      "targetGroups": ["丙酮（尿液临床检验）"],
+      "positiveExamples": [
+        "含丙酮尿液滴加亚硝酰铁氰化钠与氨水呈鲜红色"
+      ],
+      "negativeOrExceptions": [
+        "不含丙酮无鲜红色显色"
+      ],
+      "relatedChapterIds": ["ch17"],
+      "sourcePages": [27]
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "ch17-q01",
+      "chapterId": "ch17",
+      "type": "mechanism-comparison",
+      "stem": "下列化合物按发生羰基亲核加成反应活性由高到低排列，完全符合第十七章课件排序的是？",
+      "options": [
+        { "id": "A", "text": "CH3CHO > HCHO > CH3COCH3 > C6H5CHO" },
+        { "id": "B", "text": "HCHO > CH3CHO > C6H5CHO > CH3COCH3" },
+        { "id": "C", "text": "C6H5CHO > HCHO > CH3CHO > CH3COCH3" },
+        { "id": "D", "text": "CH3COCH3 > CH3CHO > HCHO > C6H5CHO" }
+      ],
+      "correctOptionId": "B",
+      "explanation": "课件第 12 页明确给出亲核加成活性排序：HCHO > CH3CHO > RCHO > C6H5-CHO > RCOCH3 > RCOR' > RCOAr > ArCOAr'。",
+      "relatedKnowledgeId": "ch17-kp-03",
+      "sourcePages": [12]
+    },
+    {
+      "id": "ch17-q02",
+      "chapterId": "ch17",
+      "type": "identification",
+      "stem": "以下四种化合物中，既不能与托伦试剂发生银镜反应，又不能发生碘仿反应的是？",
+      "options": [
+        { "id": "A", "text": "乙醛 (CH3CHO)", "structure": { "kind": "smiles", "smiles": "CC=O", "label": "乙醛" } },
+        { "id": "B", "text": "丙酮 (CH3COCH3)", "structure": { "kind": "smiles", "smiles": "CC(=O)C", "label": "丙酮" } },
+        { "id": "C", "text": "戊-3-酮 (CH3CH2COCH2CH3)", "structure": { "kind": "smiles", "smiles": "CCC(=O)CC", "label": "戊-3-酮" } },
+        { "id": "D", "text": "异丙醇 (CH3CH(OH)CH3)", "structure": { "kind": "smiles", "smiles": "CC(O)C", "label": "异丙醇" } }
+      ],
+      "correctOptionId": "C",
+      "explanation": "课件第 20、24 页：乙醛对托伦与碘仿均阳性；丙酮与异丙醇无醛基（托伦阴性）但含 CH3CO- 或 CH3CH(OH)- 结构（碘仿阳性）；戊-3-酮既无醛基也无甲基酮结构，两者均阴性。",
+      "relatedReactionId": "ch17-rxn-04",
+      "sourcePages": [20, 24]
+    },
+    {
+      "id": "ch17-q03",
+      "chapterId": "ch17",
+      "type": "product-reagent",
+      "stem": "两分子乙醛在 10% NaOH 溶液、5℃ 条件下反应后，再升温至 80~100℃ 脱水，依次得到的主要产物是？",
+      "stemStructures": [
+        { "kind": "smiles", "smiles": "CC=O", "label": "乙醛" }
+      ],
+      "options": [
+        { "id": "A", "text": "5℃ 得乙酸乙酯；100℃ 得丁醇" },
+        { "id": "B", "text": "5℃ 得 3-羟基丁醛；100℃ 脱水得丁-2-烯醛" },
+        { "id": "C", "text": "5℃ 得 2-羟基丁醛；100℃ 得丁-3-烯醛" },
+        { "id": "D", "text": "乙醛无 α-H，不能发生反应" }
+      ],
+      "correctOptionId": "B",
+      "explanation": "课件第 23 页：乙醛含 α-H，在 10% NaOH、5℃ 下发生羟醛缩合生成 3-羟基丁醛，加热（80~100℃）脱水生成 α,β-不饱和醛（丁-2-烯醛 CH3CH=CHCHO）。",
+      "relatedReactionId": "ch17-rxn-05",
+      "sourcePages": [23]
+    },
+    {
+      "id": "ch17-q04",
+      "chapterId": "ch17",
+      "type": "product-reagent",
+      "stem": "关于乙醛与醇反应生成的缩醛，以及其在有机合成中的用途，下列说法正确的是？",
+      "options": [
+        { "id": "A", "text": "缩醛在酸中稳定、在碱中易水解" },
+        { "id": "B", "text": "缩醛在碱性溶液中稳定，在稀酸中容易分解为原来的醛，常用以保护醛基" },
+        { "id": "C", "text": "缩醛需在强碱 NaOH 催化下才能由醛和醇生成" },
+        { "id": "D", "text": "酮比醛更容易与一元醇生成缩酮" }
+      ],
+      "correctOptionId": "B",
+      "explanation": "课件第 13–15 页：缩醛在干燥 HCl 催化下形成，在碱性溶液中稳定、稀酸中容易水解为原醛，常用于保护醛基；酮生成缩酮比醛困难，通常使用乙二醇成五元环缩酮。",
+      "relatedKnowledgeId": "ch17-kp-04",
+      "sourcePages": [13, 14, 15]
+    },
+    {
+      "id": "ch17-q05",
+      "chapterId": "ch17",
+      "type": "product-reagent",
+      "stem": "将 α,β-不饱和醛（丁-2-烯醛 CH3CH=CHCHO）与 H2 在 Ni 催化剂下进行催化加氢，课件第 25 页给出的最终还原产物是？",
+      "stemStructures": [
+        { "kind": "smiles", "smiles": "CC=CC=O", "label": "丁-2-烯醛" }
+      ],
+      "options": [
+        { "id": "A", "text": "丁-2-烯-1-醇 (CH3CH=CHCH2OH)" },
+        { "id": "B", "text": "丁醛 (CH3CH2CH2CHO)" },
+        { "id": "C", "text": "正丁醇 (CH3CH2CH2CH2OH)" },
+        { "id": "D", "text": "2-丁酮 (CH3COCH2CH3)" }
+      ],
+      "correctOptionId": "C",
+      "explanation": "课件第 25 页明确写出反应式：CH3CH=CHCHO + H2 (Ni) → CH3CH2CH2CH2OH（碳碳双键与醛基同时被催化加氢还原）。",
+      "relatedReactionId": "ch17-rxn-08",
+      "sourcePages": [25]
+    }
+  ],
+  "figureAuditList": [
+    {
+      "pageNumber": 5,
+      "reason": "包含羰基 sp2 杂化轨道成键与极性电子云分布示意图",
+      "recommendedAssetKind": "svgComponent",
+      "priority": "medium"
+    },
+    {
+      "pageNumber": 12,
+      "reason": "含取代苯甲醛（A/B/C）对比结构式原图，建议视觉核对 A/B/C 对应标注",
+      "recommendedAssetKind": "figureImage",
+      "priority": "high"
+    },
+    {
+      "pageNumber": 24,
+      "reason": "可补充银镜反应与斐林试剂砖红色沉淀实验现象配图",
+      "recommendedAssetKind": "figureImage",
+      "priority": "medium"
+    }
+  ]
+}

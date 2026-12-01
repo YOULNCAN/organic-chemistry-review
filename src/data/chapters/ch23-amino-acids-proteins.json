@@ -1,0 +1,389 @@
+{
+  "id": "ch23",
+  "chapterNumber": 23,
+  "slug": "ch23-amino-acids-proteins",
+  "title": "第二十三章 氨基酸、多肽、蛋白质",
+  "sourceFile": "13-第二十三章 氨基酸、多肽、蛋白质.pdf",
+  "totalPages": 13,
+  "highFreqSummary": [
+    "α-氨基酸结构与手性构型：20 种编码氨基酸中除甘氨酸(R=H)外 α-碳均具手性，除脯氨酸（α-亚氨基酸）外通式均为 R-CH(NH2)-COOH；固态或生理 pH 下多以偶极离子（两性离子/内盐）形式存在；D/L 标记均为 L-型，R/S 标记除半胱氨酸为 R-构型外其余 18 种均为 S-构型（第 2–4 页）。",
+    "两性与等电点（pI）：pH > pI 时呈负离子在电场中向正极移动；pH = pI 时以两性离子浓度最大、电场中不移动且水溶液中溶解度最小（可用于鉴别）；pH < pI 时呈正离子向负极移动（第 5–6 页）。",
+    "氨基酸三大特征反应：与亚硝酸(HNO2)定量放出 N2（范斯莱克 Van Slyke 氨基氮测定法，脯氨酸和羟脯氨酸则生成 N-亚硝基物）；Ba(OH)2 或酶作用下脱羧生成伯胺（鸟氨酸→腐胺、赖氨酸→尸胺、组氨酸→组胺）；有游离氨基者与茚三酮显紫色（罗曼氏紫），用于定性与定量鉴定（第 6–9 页）。",
+    "多肽命名与肽键平面：N-末端（左）与 C-末端（右），命名以 C-末端为母体由 N-端叫起（某氨酰某氨酸）；组成肽单元的 6 个原子共平面（肽键平面），肽键具部分双键性质且一般呈反式构型；维持蛋白质高级结构的副键包括氢键、二硫键、盐键、疏水作用力、酯键、范德华力、配位键（第 10–13 页）。"
+  ],
+  "sections": [
+    {
+      "id": "ch23-sec-01",
+      "title": "一、氨基酸的结构、构型、等电点与化学性质",
+      "overview": "掌握 α-氨基酸的通式与例外（甘氨酸、脯氨酸、半胱氨酸 R 构型），理解两性离子平衡与等电点应用，以及亚硝酸、脱羧、成肽、茚三酮四大反应。",
+      "sourcePages": [2, 3, 4, 5, 6, 7, 8, 9],
+      "points": [
+        {
+          "id": "ch23-kp-01",
+          "title": "α-氨基酸通式、两性离子与 D/L、R/S 构型",
+          "summary": "蛋白质经酶水解生成的 20 种编码 α-氨基酸是构成蛋白质的基本结构单元。",
+          "keyRules": [
+            "通式与结构特例：通式为 R-CH(NH2)-COOH，最简单的是甘氨酸(R=H)；例外为脯氨酸（属于 α-亚氨基酸）（第 3 页）。",
+            "两性离子：氨基酸在固态或生理 pH 条件下多以偶极离子（zwitterion，两性离子，即内盐 R-CH(NH3+)-COO-）形式存在（第 3 页）。",
+            "手性与构型规则：20 种编码氨基酸中除甘氨酸外 α-碳都是手性碳原子（均有旋光性）；按 D/L 标记，构成蛋白质的编码氨基酸均为 L-型；按 R/S 标记，除半胱氨酸为 R-构型外，其余 18 种手性氨基酸的绝对构型均为 S-构型（第 4 页）。"
+          ],
+          "highlights": [
+            { "phrase": "例外为脯氨酸（属于 α-亚氨基酸）", "hint": "不含伯氨基的编码氨基酸" },
+            { "phrase": "偶极离子（zwitterion，两性离子，即内盐 R-CH(NH3+)-COO-）", "hint": "固态或生理 pH 存在形式" },
+            { "phrase": "除半胱氨酸为 R-构型外，其余 18 种手性氨基酸的绝对构型均为 S-构型", "hint": "D/L 全为 L-型，R/S 有 1 个特例" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "NCC(=O)O", "label": "甘氨酸（无手性碳）", "caption": "R=H，第 3–4 页" },
+            { "kind": "smiles", "smiles": "[NH3+]CC(=O)[O-]", "label": "甘氨酸两性离子（内盐）", "caption": "第 3 页" },
+            { "kind": "smiles", "smiles": "C[C@H](N)C(=O)O", "label": "L-丙氨酸（S-构型）", "caption": "第 4 页" },
+            { "kind": "smiles", "smiles": "N[C@@H](CS)C(=O)O", "label": "L-半胱氨酸（R-构型特例）", "caption": "第 4 页" },
+            { "kind": "smiles", "smiles": "O=C(O)[C@@H]1CCCN1", "label": "L-脯氨酸（α-亚氨基酸）", "caption": "第 3 页" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [2, 3, 4]
+        },
+        {
+          "id": "ch23-kp-02",
+          "title": "氨基酸的两性、等电点（pI）及四大特征化学反应",
+          "summary": "围绕氨基与羧基协同性质展开电泳迁移规律、Van Slyke 测氮、生物胺脱羧、成肽及茚三酮显色。",
+          "keyRules": [
+            "两性与等电点(pI)：pH > pI 时主要以负离子存在，电场中向正极移动；pH = pI 时以两性离子形式存在的浓度最大，电场中不移动且水溶液中溶解度最小（可通过测定 pI 鉴别不同氨基酸）；pH < pI 时主要以正离子存在，电场中向负极移动（第 5–6 页）。",
+            "与亚硝酸反应：α-氨基酸与 HNO2 定量反应生成 α-羟基酸、H2O 并定量放出 N2（范斯莱克 Van Slyke 氨基氮测定法）；脯氨酸和羟脯氨酸与 HNO2 反应生成 N-亚硝基化合物（第 6 页）。",
+            "脱羧反应：在 Ba(OH)2 或生物体内酶作用下脱去 CO2 生成伯胺；蛋白质腐败时：鸟氨酸生成腐胺，赖氨酸生成尸胺，组氨酸生成组胺（第 7 页）。",
+            "成肽与茚三酮显色：氨基酸分子间氨基与羧基脱水缩合形成肽键(-CO-NH-)；凡有游离氨基的氨基酸均可与茚三酮反应生成紫色的“罗曼氏紫”（同时脱去 CO2 和 RCHO），用于氨基酸定性与定量鉴定（第 8–9 页）。"
+          ],
+          "highlights": [
+            { "phrase": "pH = pI 时以两性离子形式存在的浓度最大，电场中不移动且水溶液中溶解度最小", "hint": "等电点分离与鉴别原理" },
+            { "phrase": "范斯莱克 Van Slyke 氨基氮测定法", "hint": "与亚硝酸定量放 N2" },
+            { "phrase": "鸟氨酸生成腐胺，赖氨酸生成尸胺，组氨酸生成组胺", "hint": "酶促脱羧产物对应" },
+            { "phrase": "凡有游离氨基的氨基酸均可与茚三酮反应生成紫色的“罗曼氏紫”", "hint": "氨基酸通用显色鉴定" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "O=C1c2ccccc2C(=O)C1(O)O", "label": "茚三酮水合物", "caption": "第 9 页" },
+            { "kind": "smiles", "smiles": "NCCCCN", "label": "腐胺（鸟氨酸脱羧）", "caption": "第 7 页" },
+            { "kind": "smiles", "smiles": "NCCCCCN", "label": "尸胺（赖氨酸脱羧）", "caption": "第 7 页" },
+            { "kind": "smiles", "smiles": "NCCc1c[nH]cn1", "label": "组胺（组氨酸脱羧）", "caption": "第 7 页" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [5, 6, 7, 8, 9]
+        }
+      ]
+    },
+    {
+      "id": "ch23-sec-02",
+      "title": "二、多肽命名、肽键平面与蛋白质结构基础",
+      "overview": "掌握多肽端基书写顺序与系统命名法，理解肽键平面的 6 原子共面与部分双键特征，区分蛋白质主键与维持高级结构的副键。",
+      "sourcePages": [10, 11, 12, 13],
+      "points": [
+        {
+          "id": "ch23-kp-03",
+          "title": "肽链端基、命名规则与肽键平面结构",
+          "summary": "肽的结构不仅取决于氨基酸种类和数目，也取决于排列顺序；肽键具有部分双键性质导致共平面性。",
+          "keyRules": [
+            "端基约定：N-末端（氨基末端）指保留游离 NH2 的一端，一般写在肽链的左边；C-末端（羧基末端）指保留游离 COOH 的一端，通常写在肽链的右边（第 10 页）。",
+            "命名规则：以 C-末端的氨基酸残基为母体，由 N-端叫起，依次称为“某氨酰某氨酸”（第 11 页）。",
+            "肽键结构三大要点：(1) 组成肽单元的 6 个原子共平面，此平面称为肽键平面；(2) 肽键具有部分双键的性质，肽键一般呈反式构型；(3) 相邻的肽键平面可围绕 α-C 旋转，肽键骨架视为一系列通过 α-C 原子衔接的肽键平面（第 12 页）。"
+          ],
+          "highlights": [
+            { "phrase": "以 C-末端的氨基酸残基为母体，由 N-端叫起，依次称为“某氨酰某氨酸”", "hint": "多肽命名顺序" },
+            { "phrase": "组成肽单元的 6 个原子共平面，此平面称为肽键平面", "hint": "肽键结构特征 1" },
+            { "phrase": "肽键具有部分双键的性质，肽键一般呈反式构型", "hint": "肽键结构特征 2" },
+            { "phrase": "相邻的肽键平面可围绕 α-C 旋转", "hint": "肽键平面衔接枢纽" }
+          ],
+          "structures": [
+            { "kind": "svgComponent", "componentId": "peptide-bond-plane", "label": "肽键平面与反式构型示意图", "caption": "6 原子共面及围绕 α-C 旋转，第 12 页" },
+            { "kind": "smiles", "smiles": "NCC(=O)NCC(=O)O", "label": "甘氨酰甘氨酸（二肽示例）", "caption": "第 8、10–11 页" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [10, 11, 12]
+        },
+        {
+          "id": "ch23-kp-04",
+          "title": "蛋白质的主键与高级结构副键",
+          "summary": "蛋白质的生理作用和功能由其组成和特殊空间结构决定，共价肽键与非共价/二硫副键共同维系构象。",
+          "keyRules": [
+            "主键：肽键为蛋白质分子的主键（第 13 页）。",
+            "维持蛋白质高级结构的副键包括：氢键、二硫键、盐键、疏水作用力、酯键、范德华力、配位键（第 13 页）。"
+          ],
+          "highlights": [
+            { "phrase": "氢键、二硫键、盐键、疏水作用力、酯键、范德华力、配位键", "hint": "维持蛋白质高级结构的 7 类副键" }
+          ],
+          "examFrequency": "medium",
+          "sourcePages": [13]
+        }
+      ]
+    }
+  ],
+  "reactions": [
+    {
+      "id": "ch23-rxn-01",
+      "chapterId": "ch23",
+      "name": "氨基酸在酸碱介质中的两性电离平衡",
+      "substrates": [
+        { "kind": "smiles", "smiles": "C[C@H]([NH3+])C(=O)[O-]", "label": "L-丙氨酸两性离子（内盐，pH=pI）" }
+      ],
+      "reagentsAbove": "\\text{H}^+\\ (\\text{pH}<\\text{pI})\\quad /\\quad \\text{OH}^-\\ (\\text{pH}>\\text{pI})",
+      "conditionsBelow": "\\text{等电点}\\ \\text{pH}=\\text{pI}",
+      "products": [
+        { "kind": "smiles", "smiles": "C[C@@H]([NH3+])C(=O)O", "label": "正离子 (pH<pI，向负极移动)" },
+        { "kind": "smiles", "smiles": "C[C@@H](N)C(=O)[O-]", "label": "负离子 (pH>pI，向正极移动)" }
+      ],
+      "selectivityHint": "pH = pI 时两性离子浓度最大、溶解度最小、电场中不移动；酸中向负极移动，碱中向正极移动。",
+      "mechanismNote": "羧基质子化和氨基去质子化决定氨基酸在不同 pH 下的净电荷符号，从而控制电泳迁移方向（第 5–6 页）。",
+      "examTrap": "注意电场迁移方向：带正电的正离子（pH < pI）向负极移动；带负电的负离子（pH > pI）向正极移动！",
+      "tags": ["两性离子", "等电点", "电泳迁移"],
+      "sourcePages": [5, 6]
+    },
+    {
+      "id": "ch23-rxn-02",
+      "chapterId": "ch23",
+      "name": "氨基酸与亚硝酸反应（范斯莱克氨基氮测定法）",
+      "substrates": [
+        { "kind": "smiles", "smiles": "C[C@H](N)C(=O)O", "label": "α-氨基酸（如 L-丙氨酸）" }
+      ],
+      "reagentsAbove": "\\text{HNO}_2",
+      "conditionsBelow": "\\text{定量放出}\\ \\text{N}_2",
+      "products": [
+        { "kind": "smiles", "smiles": "C[C@H](O)C(=O)O", "label": "α-羟基酸 (+ N2↑ + H2O)" }
+      ],
+      "selectivityHint": "伯氨基氨基酸定量放出 1 摩尔 N2，可用于测定氨基氮含量（Van Slyke 法）。",
+      "mechanismNote": "游离伯氨基经重氮化分解成 α-羟基酸与氮气；而仲胺类亚氨基酸（脯氨酸、羟脯氨酸）与 HNO2 生成 N-亚硝基化合物而不放出 N2（第 6 页）。",
+      "examTrap": "脯氨酸和羟脯氨酸是编码氨基酸中的 α-亚氨基酸，与 HNO2 反应不放氮气而生成 N-亚硝基物！",
+      "tags": ["Van Slyke", "亚硝酸", "定量分析"],
+      "sourcePages": [6]
+    },
+    {
+      "id": "ch23-rxn-03",
+      "chapterId": "ch23",
+      "name": "氨基酸脱羧反应生成生物胺",
+      "substrates": [
+        { "kind": "smiles", "smiles": "N[C@@H](Cc1c[nH]cn1)C(=O)O", "label": "组氨酸（例）" }
+      ],
+      "reagentsAbove": "\\text{Ba(OH)}_2\\ \\text{或}\\ \\text{酶}",
+      "conditionsBelow": "-\\text{CO}_2",
+      "products": [
+        { "kind": "smiles", "smiles": "NCCc1c[nH]cn1", "label": "组胺 (+ CO2↑)" }
+      ],
+      "selectivityHint": "蛋白质腐败过程中常见酶促脱羧：鸟氨酸→腐胺、赖氨酸→尸胺、组氨酸→组胺。",
+      "mechanismNote": "强碱 Ba(OH)2 加热或生物体脱羧酶催化 α-氨基酸脱去羧基生成少一个碳的伯胺（第 7 页）。",
+      "tags": ["脱羧反应", "腐胺", "尸胺", "组胺"],
+      "sourcePages": [7]
+    },
+    {
+      "id": "ch23-rxn-04",
+      "chapterId": "ch23",
+      "name": "氨基酸脱水缩合成肽反应",
+      "substrates": [
+        { "kind": "smiles", "smiles": "NCC(=O)O", "label": "甘氨酸（2 分子）" }
+      ],
+      "reagentsAbove": "-\\text{H}_2\\text{O}",
+      "conditionsBelow": "\\text{适当条件缩合}",
+      "products": [
+        { "kind": "smiles", "smiles": "NCC(=O)NCC(=O)O", "label": "二肽：甘氨酰甘氨酸" }
+      ],
+      "selectivityHint": "一分子氨基酸的羧基与另一分子氨基酸的氨基脱水形成酰胺键（肽键 -CO-NH-）。",
+      "mechanismNote": "二分子缩合得二肽，多个肽键相连构成多肽；书写惯例 N-末端在左，C-末端在右（第 8、10 页）。",
+      "examTrap": "肽的命名以 C-末端为母体，由 N-末端叫起，如 Ala-Gly 称为丙氨酰甘氨酸而非甘氨酰丙氨酸。",
+      "tags": ["成肽反应", "肽键", "二肽"],
+      "sourcePages": [8, 10, 11]
+    },
+    {
+      "id": "ch23-rxn-05",
+      "chapterId": "ch23",
+      "name": "氨基酸与茚三酮的显色反应（罗曼氏紫）",
+      "substrates": [
+        { "kind": "smiles", "smiles": "C[C@H](N)C(=O)O", "label": "具游离氨基的 α-氨基酸" },
+        { "kind": "smiles", "smiles": "O=C1c2ccccc2C(=O)C1(O)O", "label": "茚三酮水合物" }
+      ],
+      "reagentsAbove": "\\text{互变异构与氧化脱羧}",
+      "conditionsBelow": "-\\text{CO}_2,\\ -\\text{RCHO},\\ -3\\text{H}_2\\text{O}",
+      "products": [
+        { "kind": "smiles", "smiles": "O=C1c2ccccc2C(=O)C1=NC2C(=O)c3ccccc3C2=O", "label": "罗曼氏紫（紫色产物）" }
+      ],
+      "selectivityHint": "凡具有游离氨基的氨基酸均可与茚三酮发生紫色显色反应，用于定性与定量鉴定。",
+      "mechanismNote": "氨基酸在反应中脱去 CO2 和相应醛(RCHO)，两分子茚三酮骨架通过氨基酸提供的氮原子缩合并互变异构形成共轭的罗曼氏紫（第 9 页）。",
+      "tags": ["茚三酮", "罗曼氏紫", "鉴别反应"],
+      "sourcePages": [9]
+    }
+  ],
+  "matrices": [
+    {
+      "id": "ch23-mat-01",
+      "title": "氨基酸在不同 pH 条件下的电离形态、溶解度与电泳方向",
+      "subtitle": "提炼自第二十三章第 5–6 页等电点核心图解",
+      "relatedChapterIds": ["ch23"],
+      "columns": [
+        { "key": "acidic", "label": "pH < pI（酸性较强）", "accent": "info" },
+        { "key": "isoelectric", "label": "pH = pI（等电点）", "accent": "primary" },
+        { "key": "basic", "label": "pH > pI（碱性较强）", "accent": "warning" }
+      ],
+      "rows": [
+        {
+          "dimension": "主要存在离子形式",
+          "cells": {
+            "acidic": "正离子 RCH(NH3+)COOH",
+            "isoelectric": "两性离子 RCH(NH3+)COO-（浓度最大）",
+            "basic": "负离子 RCH(NH2)COO-"
+          }
+        },
+        {
+          "dimension": "在电场中的移动方向",
+          "cells": {
+            "acidic": "向负极移动",
+            "isoelectric": "不移动",
+            "basic": "向正极移动"
+          }
+        },
+        {
+          "dimension": "水溶液中溶解度与用途",
+          "cells": {
+            "acidic": "溶解度较大",
+            "isoelectric": "溶解度最小（可用于沉淀分离与 pI 鉴别）",
+            "basic": "溶解度较大"
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "等电点时氨基酸净电荷为零，溶解度最小、电场中不发生迁移。",
+        "测定不同氨基酸的 pI 可作为鉴别手段之一。"
+      ],
+      "sourcePages": [5, 6]
+    }
+  ],
+  "identifications": [
+    {
+      "id": "ch23-id-01",
+      "title": "茚三酮显色反应定性与定量鉴定氨基酸",
+      "reagent": "茚三酮",
+      "conditions": "脱 CO2、RCHO 与 3H2O",
+      "phenomenon": "生成紫色产物（罗曼氏紫）。",
+      "targetGroups": ["具有游离氨基的氨基酸"],
+      "positiveExamples": [
+        "甘氨酸、丙氨酸等有游离氨基的 α-氨基酸：呈现紫色"
+      ],
+      "negativeOrExceptions": [
+        "无游离伯氨基结构（非标准游离氨基）需注意区分"
+      ],
+      "relatedChapterIds": ["ch23"],
+      "sourcePages": [9]
+    },
+    {
+      "id": "ch23-id-02",
+      "title": "范斯莱克（Van Slyke）亚硝酸氨基氮测定",
+      "reagent": "HNO2",
+      "conditions": "测量放出 N2 气体体积",
+      "phenomenon": "含游离伯氨基的 α-氨基酸定量放出 N2。",
+      "targetGroups": ["伯氨基 α-氨基酸", "脯氨酸/羟脯氨酸"],
+      "positiveExamples": [
+        "常规 α-氨基酸：生成 α-羟基酸并定量放出 N2"
+      ],
+      "negativeOrExceptions": [
+        "脯氨酸和羟脯氨酸与 HNO2 反应生成 N-亚硝基化合物，不放出 N2"
+      ],
+      "relatedChapterIds": ["ch23"],
+      "sourcePages": [6]
+    },
+    {
+      "id": "ch23-id-03",
+      "title": "等电点（pI）电泳迁移与最小溶解度鉴别",
+      "reagent": "不同 pH 缓冲液 + 直流电场",
+      "conditions": "对比 pH > pI、pH = pI、pH < pI",
+      "phenomenon": "pH = pI 时两性离子浓度最大、溶解度最小且在电场中不移动。",
+      "targetGroups": ["各类氨基酸"],
+      "positiveExamples": [
+        "不同氨基酸因 pI 不同，在指定 pH 下迁移方向或析出点不同，据此可鉴别或分离"
+      ],
+      "negativeOrExceptions": [],
+      "relatedChapterIds": ["ch23"],
+      "sourcePages": [5, 6]
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "ch23-q01",
+      "chapterId": "ch23",
+      "type": "mechanism-comparison",
+      "stem": "关于构成蛋白质的 20 种编码氨基酸的分类与立体构型，完全符合课件第 3–4 页结论的是？",
+      "stemStructures": [
+        { "kind": "smiles", "smiles": "N[C@@H](CS)C(=O)O", "label": "L-半胱氨酸" }
+      ],
+      "options": [
+        { "id": "A", "text": "20 种编码氨基酸全部具有手性 α-碳且全部属于 S-构型" },
+        { "id": "B", "text": "除甘氨酸外均有手性；按 D/L 均为 L-型；按 R/S 除半胱氨酸为 R-构型外其余 18 种均为 S-构型" },
+        { "id": "C", "text": "除甘氨酸外均有手性，且按 D/L 既有 D-型也有 L-型" },
+        { "id": "D", "text": "脯氨酸是含伯氨基的 α-氨基酸，半胱氨酸为 S-构型" }
+      ],
+      "correctOptionId": "B",
+      "explanation": "课件第 3–4 页：甘氨酸(R=H)无手性碳；脯氨酸为 α-亚氨基酸；构成蛋白质的编码氨基酸 D/L 标记均为 L-型；R/S 标记除半胱氨酸因含硫原子次序规则为 R-构型外，其余 18 种均为 S-构型。",
+      "relatedKnowledgeId": "ch23-kp-01",
+      "sourcePages": [3, 4]
+    },
+    {
+      "id": "ch23-q02",
+      "chapterId": "ch23",
+      "type": "mechanism-comparison",
+      "stem": "当溶液 pH 小于某氨基酸的等电点（pH < pI）以及等于等电点（pH = pI）时，该氨基酸在水溶液中的行为依次是？",
+      "options": [
+        { "id": "A", "text": "主要为负离子向正极移动；溶解度最大" },
+        { "id": "B", "text": "主要为正离子向负极移动；以两性离子为主不移动且溶解度最小" },
+        { "id": "C", "text": "主要为正离子向正极移动；以负离子为主不移动" },
+        { "id": "D", "text": "以两性离子为主不移动；溶解度最大" }
+      ],
+      "correctOptionId": "B",
+      "explanation": "课件第 5–6 页：pH < pI 时氨基酸呈正离子，电场中向负极移动；pH = pI 时以两性离子形式存在浓度最大，在电场中不移动且水溶液中溶解度最小。",
+      "relatedReactionId": "ch23-rxn-01",
+      "sourcePages": [5, 6]
+    },
+    {
+      "id": "ch23-q03",
+      "chapterId": "ch23",
+      "type": "identification",
+      "stem": "向编码氨基酸样品中加入亚硝酸（HNO2），可用于 Van Slyke 氨基氮定量测定的现象，以及不会放出 N2 的特例分别是？",
+      "options": [
+        { "id": "A", "text": "生成罗曼氏紫；甘氨酸不反应" },
+        { "id": "B", "text": "定量放出 N2；脯氨酸和羟脯氨酸生成 N-亚硝基化合物" },
+        { "id": "C", "text": "放出 CO2；赖氨酸生成尸胺" },
+        { "id": "D", "text": "产生银镜；半胱氨酸生成 N-亚硝基物" }
+      ],
+      "correctOptionId": "B",
+      "explanation": "课件第 6 页：常规 α-氨基酸与 HNO2 反应生成 α-羟基酸并定量放出 N2（Van Slyke 氨基氮测定法）；而脯氨酸和羟脯氨酸属亚氨基酸，与 HNO2 生成 N-亚硝基化合物。",
+      "relatedReactionId": "ch23-rxn-02",
+      "sourcePages": [6]
+    },
+    {
+      "id": "ch23-q04",
+      "chapterId": "ch23",
+      "type": "product-reagent",
+      "stem": "蛋白质腐败过程中，鸟氨酸、赖氨酸和组氨酸经酶催化脱羧后分别生成的产物是？",
+      "options": [
+        { "id": "A", "text": "腐胺、尸胺、组胺" },
+        { "id": "B", "text": "尸胺、腐胺、组胺" },
+        { "id": "C", "text": "组胺、腐胺、尸胺" },
+        { "id": "D", "text": "罗曼氏紫、缩二脲、组胺" }
+      ],
+      "correctOptionId": "A",
+      "explanation": "课件第 7 页明确列出：蛋白质腐败时，由鸟氨酸生成腐胺，由赖氨酸生成尸胺，由组氨酸生成组胺。",
+      "relatedReactionId": "ch23-rxn-03",
+      "sourcePages": [7]
+    },
+    {
+      "id": "ch23-q05",
+      "chapterId": "ch23",
+      "type": "mechanism-comparison",
+      "stem": "关于肽键平面与蛋白质结构的描述，下列哪一项不符合第二十三章课件内容？",
+      "stemStructures": [
+        { "kind": "svgComponent", "componentId": "peptide-bond-plane", "label": "肽键平面示意图" }
+      ],
+      "options": [
+        { "id": "A", "text": "组成肽单元的 6 个原子共平面，且肽键具有部分双键性质，一般呈反式构型" },
+        { "id": "B", "text": "相邻的肽键平面可围绕 α-C 原子旋转" },
+        { "id": "C", "text": "多肽命名时以 N-末端氨基酸残基为母体，由 C-末端叫起" },
+        { "id": "D", "text": "蛋白质主键为肽键，维持高级结构的副键包括氢键、二硫键、盐键、疏水作用力、酯键、范德华力、配位键" }
+      ],
+      "correctOptionId": "C",
+      "explanation": "课件第 11–13 页：多肽命名时是以 C-末端的氨基酸残基为母体，由 N-端叫起，依次称为某氨酰某氨酸（不是以 N-末端为母体）。",
+      "relatedKnowledgeId": "ch23-kp-03",
+      "sourcePages": [11, 12, 13]
+    }
+  ]
+}

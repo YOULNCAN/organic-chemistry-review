@@ -1,0 +1,580 @@
+{
+  "id": "ch21",
+  "chapterNumber": 21,
+  "slug": "ch21-carbohydrates",
+  "title": "第二十一章 糖类",
+  "sourceFile": "11-第二十一章 糖类.pdf",
+  "totalPages": 54,
+  "highFreqSummary": [
+    "糖类定义与构型规则：多羟基醛、多羟基酮及其缩合物（鼠李糖 C6H12O5 不符通式 Cm(H2O)n 而醋酸、乳酸符合却非糖）；D/L 相对构型由编号最大手性碳构型决定；仅 1 个手性碳构型不同的非对映体称差向异构体（第 3–4、7、10 页）。",
+    "单糖环状半缩醛结构与变旋光：溶液以五元(呋喃型)和六元(吡喃型)环状半缩醛为主（α-D-葡萄糖 +112° 与 β-D-葡萄糖 +18.7° 均变旋光至 +52.3°）；Haworth 式中 O 在右上角碳顺时针排列时，-CH2OH 在上方为 D-型，半缩醛 OH 与 -CH2OH 同侧为 β-型、异侧为 α-型（第 11–23 页）。",
+    "单糖显色与氧化鉴别：所有单糖均是还原糖（可与托伦试剂成银镜、与斐林/班氏试剂成砖红色 Cu2O）；溴水氧化醛糖成糖酸（褪色）而不氧化酮糖（不褪色）；稀 HNO3 氧化醛糖生成糖二酸；Molisch 反应（浓 H2SO4+α-萘酚显紫色）通用检验糖类，Seliwanoff 反应（HCl+间苯二酚显红色，酮糖快）区别醛糖与酮糖（第 33–36 页）。",
+    "糖苷与二糖还原性判定：单糖半缩醛羟基成糖苷后无变旋光、无还原性、碱稳酸水解；还原性二糖（麦芽糖 α-1,4-苷键，纤维二糖 β-1,4-苷键）保留半缩醛羟基，有变旋光、成脎、还原性；蔗糖为 α-D-葡萄糖与 β-D-果糖通过 α,β-1,2-苷键缩合的非还原性二糖（无变旋光、不成脎、无还原性）（第 37–45 页）。",
+    "均多糖结构与碘显色：多糖无还原性、不成脎、无变旋光；直链淀粉（α-1,4 螺旋，每圈约 6 单位，遇碘变蓝）、支链淀粉（α-1,4 为主，每 20–25 单位有 α-1,6 分支）、糖原（每 3–4 单位一分支，遇碘显紫红色）、纤维素（β-1,4 无支链长链氢键聚集）（第 46–52 页）。"
+  ],
+  "sections": [
+    {
+      "id": "ch21-sec-01",
+      "title": "一、糖类的分类、单糖构型与环状半缩醛结构",
+      "overview": "掌握碳水化合物通式的特例、D/L 构型与差向异构体判定，理解开链结构的实验局限、变旋光本质及 Haworth 透视式的书写与翻转不变性。",
+      "sourcePages": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27],
+      "points": [
+        {
+          "id": "ch21-kp-01",
+          "title": "糖类的定义、分类、D/L 构型与差向异构体",
+          "summary": "从结构上看，糖类是指多羟基醛、多羟基酮及其缩合物；按水解情况可分为单糖、双糖、寡糖（3–10 分子单糖）与多糖（10 个以上）。",
+          "keyRules": [
+            "通式 Cm(H2O)n 例外：鼠李糖(C6H12O5)不符合该通式但属于糖类；醋酸(CH3COOH)、乳酸[CH3CH(OH)COOH]符合该通式但不是糖类（第 3 页）。",
+            "最简单单糖：自然界最简单的糖是甘油醛（丙醛糖）和二羟基丙酮（丙酮糖）（第 5 页）。",
+            "相对构型（D/L）：由编号最大的手性碳原子的构型决定（如己醛糖以 C5 羟基在右侧为 D-型，左侧为 L-型）；己醛糖有 4 个手性碳、2^4=16 个旋光异构体（8 对对映体），己酮糖有 3 个手性碳、2^3=8 个旋光异构体（第 7、15 页）。",
+            "差向异构体：在含多个手性碳的非对映体中，若彼此间只有 1 个 *C 构型不同、其余 *C 构型都相同（如 D-葡萄糖与 D-甘露糖为 C2-差向异构体，D-葡萄糖与 D-半乳糖为 C4-差向异构体；D-甘露糖与 D-半乳糖不是差向异构体）（第 10、30 页）。"
+          ],
+          "highlights": [
+            { "phrase": "鼠李糖(C6H12O5)不符合该通式但属于糖类；醋酸(CH3COOH)、乳酸[CH3CH(OH)COOH]符合该通式但不是糖类", "hint": "碳水化合物通式经典陷阱" },
+            { "phrase": "由编号最大的手性碳原子的构型决定", "hint": "D/L 构型判定准则" },
+            { "phrase": "彼此间只有 1 个 *C 构型不同、其余 *C 构型都相同", "hint": "差向异构体定义" }
+          ],
+          "structures": [
+            { "kind": "svgComponent", "componentId": "fischer-dl-glucose", "label": "D/L-葡萄糖 Fischer 投影式", "caption": "对比 C5 决定 D/L 构型，第 6–7 页" },
+            { "kind": "smiles", "smiles": "O=C[C@H](O)CO", "label": "D-甘油醛（最简单醛糖）", "caption": "第 5 页" },
+            { "kind": "smiles", "smiles": "O=C(CO)CO", "label": "二羟基丙酮（最简单酮糖）", "caption": "第 5 页" }
+          ],
+          "courseExamples": [
+            {
+              "title": "第 10 页差向异构体判断",
+              "prompt": "D-葡萄糖与 D-半乳糖是差向异构体吗？D-甘露糖与 D-半乳糖是差向异构体吗？",
+              "answer": "D-葡萄糖与 D-半乳糖仅 C4 构型不同，是 C4-差向异构体；D-甘露糖与 D-半乳糖在 C2 和 C4 两处构型均不同，不是差向异构体。",
+              "sourcePage": 10
+            }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [3, 4, 5, 6, 7, 10, 15, 30]
+        },
+        {
+          "id": "ch21-kp-02",
+          "title": "单糖的环状半缩醛结构、变旋光与 Haworth 式",
+          "summary": "单糖分子内既有羰基又有醇羟基，通过分子内加成形成五元（呋喃型）或六元（吡喃型）环状半缩醛。",
+          "keyRules": [
+            "开链式不能解释的三大实验事实：(1) 单糖晶体 IR 谱在 1800–1600 cm-1 无 νC=O 峰，2700 cm-1 附近无醛氢特征峰；(2) 不与 NaHSO3 加成，且只与 1 分子醇成缩醛；(3) 变旋光现象：冷乙醇结晶的 α-D-葡萄糖（mp 146℃，[α]D +112°）与热吡啶结晶的 β-D-葡萄糖（mp 150℃，[α]D +18.7°）溶液放置后均自行变为 +52.3°（第 11–12、17 页）。",
+            "异头物（端基异构体，anomers）：成环后葡萄糖出现第 5 个手性碳（2^5=32 个旋光异构体），仅 C1 构型不同的一对非对映异构体 α-D-葡萄糖（溶液中 ~36%）与 β-D-葡萄糖（~64%）互为异头物（属于 C1-差向异构体），开链结构仅占 <0.5%（第 14–15 页）。",
+            "Haworth 透视式判定规则：(1) O 在六边形右上角、碳环顺时针排列时，C6 -CH2OH 在环平面上方为 D-型、下方为 L-型；(2) 无论碳环顺/逆时针排列，半缩醛羟基与 -CH2OH 在环平面同侧为 β-型，异侧为 α-型；(3) 其余取代基遵从“左上右下”规则；(4) Haworth 式为实体透视式，任意翻转构型不变（第 19–22 页）。"
+          ],
+          "highlights": [
+            { "phrase": "变旋光现象", "hint": "开链与 α/β 环式互变平衡所致" },
+            { "phrase": "仅 C1 构型不同的一对非对映异构体", "hint": "异头物（端基异构体）" },
+            { "phrase": "半缩醛羟基与 -CH2OH 在环平面同侧为 β-型，异侧为 α-型", "hint": "Haworth 式 α/β 判定金律" },
+            { "phrase": "Haworth 式为实体透视式，任意翻转构型不变", "hint": "区别于 Fischer 投影式横前竖后规则" }
+          ],
+          "structures": [
+            { "kind": "svgComponent", "componentId": "haworth-alpha-beta-glucose", "label": "α/β-D-吡喃葡萄糖 Haworth 透视式", "caption": "半缩醛 OH 与 C6-CH2OH 异侧为 α，同侧为 β，第 18–22 页" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23]
+        }
+      ]
+    },
+    {
+      "id": "ch21-sec-02",
+      "title": "二、单糖的化学性质：异构化、脱水显色、氧化与成苷",
+      "overview": "掌握稀碱差向异构化机理、Molisch 与 Seliwanoff 显色反应、溴水与稀硝酸的氧化选择性，以及糖苷的缩醛特性。",
+      "sourcePages": [28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39],
+      "points": [
+        {
+          "id": "ch21-kp-03",
+          "title": "稀碱差向异构化与强酸脱水显色反应",
+          "summary": "单糖在稀碱中通过烯醇式实现差向异构化，在酸中脱水生成糠醛类产物并与酚类显色。",
+          "keyRules": [
+            "差向异构化：在稀碱溶液中，D-葡萄糖、D-甘露糖和 D-果糖通过共同的烯醇式中间体相互转化（第 29 页）。",
+            "脱水反应：强酸（如 12% HCl）加热下，戊醛糖分子内脱水生成呋喃甲醛（糠醛）；己醛糖脱水生成 5-羟甲基呋喃甲醛（第 32 页）。",
+            "莫里许(Molisch)反应：浓 H2SO4 脱水后再与 α-萘酚反应得紫色产物，是检验糖类的通用试验（第 33 页）。",
+            "谢里瓦诺夫(Seliwanoff)反应：在盐酸作用下加热脱水，再与间苯二酚反应得红色产物，酮糖比醛糖显色快，常用作醛糖和酮糖的区别反应（第 33 页）。"
+          ],
+          "highlights": [
+            { "phrase": "D-葡萄糖、D-甘露糖和 D-果糖通过共同的烯醇式中间体相互转化", "hint": "稀碱差向异构化" },
+            { "phrase": "莫里许(Molisch)反应：浓 H2SO4 脱水后再与 α-萘酚反应得紫色产物，是检验糖类的通用试验", "hint": "糖类通用显色鉴别" },
+            { "phrase": "酮糖比醛糖显色快，常用作醛糖和酮糖的区别反应", "hint": "Seliwanoff 反应（HCl + 间苯二酚显红色）" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "O=Cc1ccco1", "label": "呋喃甲醛（戊醛糖脱水产物）", "caption": "第 32 页" },
+            { "kind": "smiles", "smiles": "O=Cc1ccc(CO)o1", "label": "5-羟甲基呋喃甲醛（己醛糖脱水产物）", "caption": "第 32 页" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [29, 31, 32, 33]
+        },
+        {
+          "id": "ch21-kp-04",
+          "title": "单糖的选择性氧化与成苷反应",
+          "summary": "单糖对不同强度氧化剂反应不同，而半缩醛羟基可与醇/酚等脱水生成具有缩醛性质的糖苷。",
+          "keyRules": [
+            "弱氧化剂氧化：单糖中的醛糖和酮糖都是还原糖，都能被托伦试剂（生成 Ag 银镜）、斐林试剂或班氏试剂（生成砖红色 Cu2O 沉淀）氧化（第 34–35 页）。",
+            "溴水氧化（鉴别醛糖与酮糖）：溴水可氧化醛糖生成糖酸（如 D-葡萄糖 → 葡萄糖酸）而使溴水褪色，但不能氧化酮糖（果糖不使溴水褪色）（第 35–36 页）。",
+            "较强氧化剂氧化：稀 HNO3 氧化醛糖时，醛基和另一端的羟甲基同时被氧化生成糖二酸（如葡萄糖二酸）；生物体内酶作用下醛糖可氧化生成糖醛酸（第 36 页）。",
+            "成苷反应与糖苷性质：单糖环状半缩醛羟基比其余醇型羟基活泼，可与醇、酚(-OH、H2N-、HS-)在干 HCl 等条件下脱水生成 α-或 β-糖苷（含氧苷键、氮苷键、硫苷键、碳苷键）；糖苷具缩醛性质——无变旋光现象、无还原性、碱中稳定、酸中水解（第 37–39 页）。"
+          ],
+          "highlights": [
+            { "phrase": "单糖中的醛糖和酮糖都是还原糖，都能被托伦试剂（生成 Ag 银镜）、斐林试剂或班氏试剂（生成砖红色 Cu2O 沉淀）氧化", "hint": "酮糖也因碱性下异构化为还原糖" },
+            { "phrase": "但不能氧化酮糖（果糖不使溴水褪色）", "hint": "溴水可氧化醛糖成糖酸以区别醛糖与酮糖" },
+            { "phrase": "无变旋光现象、无还原性、碱中稳定、酸中水解", "hint": "糖苷（缩醛）四大共性" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "O=C(O)[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO", "label": "D-葡萄糖酸（溴水氧化）", "caption": "第 36 页" },
+            { "kind": "smiles", "smiles": "O=C(O)[C@H](O)[C@@H](O)[C@H](O)[C@H](O)C(=O)O", "label": "D-葡萄糖二酸（稀 HNO3 氧化）", "caption": "第 36 页" },
+            { "kind": "smiles", "smiles": "CO[C@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O", "label": "α-D-甲基吡喃葡萄糖苷", "caption": "第 37 页" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [34, 35, 36, 37, 38, 39]
+        }
+      ]
+    },
+    {
+      "id": "ch21-sec-03",
+      "title": "三、二糖与多糖的结构和性质",
+      "overview": "区分还原性二糖与非还原性二糖（蔗糖）的成苷键方式，对比直链淀粉、支链淀粉、糖原和纤维素的苷键类型与碘显色行为。",
+      "sourcePages": [40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54],
+      "points": [
+        {
+          "id": "ch21-kp-05",
+          "title": "还原性二糖与非还原性二糖（蔗糖）",
+          "summary": "二糖是由两分子单糖脱水缩合而成的糖苷，是否保留游离半缩醛羟基决定了其是否具有还原性。",
+          "keyRules": [
+            "还原性二糖：由一分子单糖的半缩醛羟基与另一分子单糖的醇型羟基脱水而成，分子中保留一个游离半缩醛羟基，因此具有变旋光现象、成脎反应和还原性；代表如麦芽糖（两分子 D-葡萄糖以 α-1,4-苷键连接）及 β-1,4-苷键连接的二糖（纤维二糖等）（第 41–43 页）。",
+            "非还原性二糖：由两分子单糖均以其半缩醛羟基脱水而成，分子中不再存在半缩醛羟基，故没有变旋光现象、不成脎、无还原性；代表为蔗糖（由 α-D-葡萄糖与 β-D-果糖通过 α,β-1,2-苷键缩合而成，既是 α-D-葡萄糖苷又是 β-D-果糖苷）（第 44–45 页）。"
+          ],
+          "highlights": [
+            { "phrase": "具有变旋光现象、成脎反应和还原性", "hint": "还原性二糖因保留游离半缩醛羟基" },
+            { "phrase": "麦芽糖（两分子 D-葡萄糖以 α-1,4-苷键连接）", "hint": "麦芽糖苷键类型" },
+            { "phrase": "由 α-D-葡萄糖与 β-D-果糖通过 α,β-1,2-苷键缩合而成", "hint": "蔗糖（非还原性二糖）结构" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "OC[C@H]1O[C@H](O[C@H]2[C@H](O)[C@@H](O)C(O)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@@H]1O", "label": "麦芽糖（α-1,4-苷键）", "caption": "还原性二糖，第 42 页" },
+            { "kind": "smiles", "smiles": "OC[C@H]1O[C@H](O[C@]2(CO)O[C@H](CO)[C@@H](O)[C@@H]2O)[C@H](O)[C@@H](O)[C@@H]1O", "label": "蔗糖（α,β-1,2-苷键）", "caption": "非还原性二糖，第 45 页" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [40, 41, 42, 43, 44, 45]
+        },
+        {
+          "id": "ch21-kp-06",
+          "title": "多糖（淀粉、糖原、纤维素、杂多糖与复合多糖）",
+          "summary": "多糖由成百上千个单糖单位通过苷键结合而成，没有还原性、不能成脎、无变旋光现象，酸或酶水解最终得单糖。",
+          "keyRules": [
+            "淀粉（α-D-葡萄糖均多糖）：直链淀粉以 α-1,4-苷键连接呈螺旋形（每圈约 6 个葡萄糖单位），遇碘变蓝；水解按 淀粉(蓝) → 紫糊精(紫) → 红糊精(红) → 无色糊精(不显色) → 麦芽糖 → 葡萄糖 依次进行；支链淀粉主链为 α-1,4-苷键，每 20–25 个单位在分支处以 α-1,6-苷键连接（第 47–50 页）。",
+            "糖原：由 α-D-葡萄糖组成，结构似支链淀粉但分支程度更高，每隔 3–4 个葡萄糖单位就有一个分支，每条支链较短约含 12–18 个单位，遇碘显紫红色（第 51 页）。",
+            "纤维素：结构单位为 D-葡萄糖，以 β-1,4-苷键连接（区别于淀粉的 α-1,4-苷键），为不含支链的链状分子，多条长链并排通过大量羟基氢键聚集成索（第 52 页）。",
+            "杂多糖与复合多糖：结缔组织中的粘多糖（杂多糖）有透明质酸、硫酸软骨质、肝素；复合多糖（糖与蛋白质/脂类结合）代表为糖蛋白（如免疫球蛋白、凝血因子等）（第 53–54 页）。"
+          ],
+          "highlights": [
+            { "phrase": "没有还原性、不能成脎、无变旋光现象", "hint": "多糖共性" },
+            { "phrase": "直链淀粉以 α-1,4-苷键连接呈螺旋形（每圈约 6 个葡萄糖单位），遇碘变蓝", "hint": "淀粉碘显色" },
+            { "phrase": "每隔 3–4 个葡萄糖单位就有一个分支，每条支链较短约含 12–18 个单位，遇碘显紫红色", "hint": "糖原分支与显色" },
+            { "phrase": "以 β-1,4-苷键连接（区别于淀粉的 α-1,4-苷键），为不含支链的链状分子", "hint": "纤维素与淀粉本质区别" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [46, 47, 48, 49, 50, 51, 52, 53, 54]
+        }
+      ]
+    }
+  ],
+  "reactions": [
+    {
+      "id": "ch21-rxn-01",
+      "chapterId": "ch21",
+      "name": "单糖在稀碱中的差向异构化",
+      "substrates": [
+        { "kind": "smiles", "smiles": "O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO", "label": "D-葡萄糖" }
+      ],
+      "reagentsAbove": "\\text{稀碱}\\ (\\text{OH}^-)",
+      "conditionsBelow": "\\text{经烯醇式中间体互变}",
+      "products": [
+        { "kind": "smiles", "smiles": "O=C[C@@H](O)[C@@H](O)[C@H](O)[C@H](O)CO", "label": "D-甘露糖 (C2-差向异构体)" },
+        { "kind": "smiles", "smiles": "OC[C@H](O)[C@H](O)[C@@H](O)C(=O)CO", "label": "D-果糖" }
+      ],
+      "selectivityHint": "体系通过 1,2-烯二醇式互变平衡，生成 D-葡萄糖、D-甘露糖与 D-果糖的混合物。",
+      "mechanismNote": "稀碱夺取 α-H 形成顺/反烯醇式，重新质子化即可生成 C2-差向异构体及对应的酮糖（第 29 页）。",
+      "examTrap": "果糖（酮糖）能被碱性托伦试剂、斐林试剂氧化，正是因为果糖在碱性介质中能异构化为醛糖！",
+      "tags": ["差向异构化", "烯醇化", "酮糖还原性"],
+      "sourcePages": [29]
+    },
+    {
+      "id": "ch21-rxn-02",
+      "chapterId": "ch21",
+      "name": "戊醛糖与己醛糖强酸脱水生成糠醛衍生物",
+      "substrates": [
+        { "kind": "smiles", "smiles": "O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO", "label": "己醛糖（如 D-葡萄糖）" }
+      ],
+      "reagentsAbove": "\\text{强酸}\\ (\\text{如}\\ 12\\%\\ \\text{HCl})",
+      "conditionsBelow": "\\Delta,\\ -3\\text{H}_2\\text{O}",
+      "products": [
+        { "kind": "smiles", "smiles": "O=Cc1ccc(CO)o1", "label": "5-羟甲基呋喃甲醛" },
+        { "kind": "smiles", "smiles": "O=Cc1ccco1", "label": "呋喃甲醛（若底物为戊醛糖）" }
+      ],
+      "selectivityHint": "戊醛糖脱水得呋喃甲醛（糠醛）；己醛糖（及己酮糖）脱水得 5-羟甲基呋喃甲醛。",
+      "mechanismNote": "糖分子中含 β-羟基羰基结构，酸性加热发生 β-消除脱水并环化生成芳香呋喃醛（第 31–32 页）。",
+      "examTrap": "生成的呋喃醛衍生物可继续与 α-萘酚（Molisch 紫色）或间苯二酚（Seliwanoff 红色）显色（第 33 页）。",
+      "tags": ["脱水反应", "Molisch", "Seliwanoff"],
+      "sourcePages": [31, 32, 33]
+    },
+    {
+      "id": "ch21-rxn-03",
+      "chapterId": "ch21",
+      "name": "还原糖与托伦试剂 / 斐林（班氏）试剂的氧化反应",
+      "substrates": [
+        { "kind": "smiles", "smiles": "O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO", "label": "单糖/还原性二糖（如葡萄糖、果糖、麦芽糖）" }
+      ],
+      "reagentsAbove": "\\text{托伦试剂}\\ /\\ \\text{斐林或班氏试剂}",
+      "conditionsBelow": "\\text{碱性弱氧化条件}",
+      "products": [
+        { "kind": "smiles", "smiles": "O=C(O)[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO", "label": "氧化产物（托伦产生 Ag 银镜；斐林产生砖红色 Cu2O↓）" }
+      ],
+      "selectivityHint": "所有单糖（无论醛糖或酮糖）及还原性二糖（麦芽糖等）均为还原糖；糖苷、蔗糖及多糖为非还原糖。",
+      "mechanismNote": "在碱性弱氧化试剂中单糖会发生异构化生成复杂混合物，托伦试剂还原为金属银（银镜），斐林/班氏试剂还原为砖红色 Cu2O（第 34–35 页）。",
+      "examTrap": "不能用托伦或斐林试剂区分醛糖和酮糖！因为酮糖在碱性试剂中也能异构化而显阳性。",
+      "tags": ["还原糖", "托伦试剂", "斐林试剂"],
+      "sourcePages": [34, 35, 41, 44]
+    },
+    {
+      "id": "ch21-rxn-04",
+      "chapterId": "ch21",
+      "name": "溴水选择性氧化醛糖（区别醛糖与酮糖）",
+      "substrates": [
+        { "kind": "smiles", "smiles": "O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO", "label": "醛糖（如 D-葡萄糖）" }
+      ],
+      "reagentsAbove": "\\text{Br}_2\\ /\\ \\text{H}_2\\text{O}",
+      "conditionsBelow": "\\text{酸性/中性水相（不发生烯醇异构化）}",
+      "products": [
+        { "kind": "smiles", "smiles": "O=C(O)[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO", "label": "D-葡萄糖酸（溴水褪色）" }
+      ],
+      "selectivityHint": "溴水可氧化醛糖成糖酸并褪色，但不能氧化酮糖（果糖不使溴水褪色）。",
+      "mechanismNote": "溴水为弱酸/中性体系，酮糖不会发生碱性烯醇异构化为醛糖，因此不与溴水反应（第 35–36 页）。",
+      "examTrap": "这是期末最常考的“区分葡萄糖与果糖（醛糖与酮糖）”的反应之一（另一个为 Seliwanoff 显色速率）。",
+      "tags": ["溴水氧化", "醛糖酮糖鉴别", "糖酸"],
+      "sourcePages": [35, 36]
+    },
+    {
+      "id": "ch21-rxn-05",
+      "chapterId": "ch21",
+      "name": "稀硝酸氧化醛糖生成糖二酸",
+      "substrates": [
+        { "kind": "smiles", "smiles": "O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO", "label": "D-葡萄糖" }
+      ],
+      "reagentsAbove": "\\text{稀}\\ \\text{HNO}_3",
+      "conditionsBelow": "\\text{较强氧化条件}",
+      "products": [
+        { "kind": "smiles", "smiles": "O=C(O)[C@H](O)[C@@H](O)[C@H](O)[C@H](O)C(=O)O", "label": "D-葡萄糖二酸" }
+      ],
+      "selectivityHint": "醛基和碳链另一端的伯醇羟甲基(-CH2OH)同时被氧化为羧基(-COOH)，中间仲醇羟基保留。",
+      "mechanismNote": "稀 HNO3 氧化能力强于溴水，可将两端较活泼的 -CHO 和 -CH2OH 一并氧化；生物体内则在酶催化下保留 -CHO 而将 -CH2OH 氧化成葡萄糖醛酸（第 36 页）。",
+      "examTrap": "注意三种氧化产物的区分：溴水 → 葡萄糖酸（单羧酸）；稀 HNO3 → 葡萄糖二酸（二羧酸）；体内酶 → 葡萄糖醛酸（保留醛基）。",
+      "tags": ["稀硝酸", "糖二酸", "氧化产物对比"],
+      "sourcePages": [36]
+    },
+    {
+      "id": "ch21-rxn-06",
+      "chapterId": "ch21",
+      "name": "单糖半缩醛羟基成苷反应（与醇脱水缩合）",
+      "substrates": [
+        { "kind": "smiles", "smiles": "OC[C@H]1O[C@H](O)[C@H](O)[C@@H](O)[C@@H]1O", "label": "α-D-吡喃葡萄糖" }
+      ],
+      "reagentsAbove": "\\text{CH}_3\\text{OH}",
+      "conditionsBelow": "\\text{干}\\ \\text{HCl}",
+      "products": [
+        { "kind": "smiles", "smiles": "CO[C@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O", "label": "α-D-甲基吡喃葡萄糖苷 (+ β-异构体 + H2O)" }
+      ],
+      "selectivityHint": "仅半缩醛羟基（C1-OH）在干 HCl 下与醇脱水生成缩醛型糖苷，其余醇羟基不反应。",
+      "mechanismNote": "半缩醛羟基比普通醇羟基活泼，成苷后生成 α- 和 β-两种端基异构体糖苷；糖苷在碱中稳定、在酸中可逆水解（第 37–38 页）。",
+      "examTrap": "一旦形成糖苷，半缩醛羟基被锁定无法开环，故糖苷无变旋光现象、无还原性。",
+      "tags": ["成苷反应", "缩醛", "糖苷性质"],
+      "sourcePages": [37, 38]
+    }
+  ],
+  "matrices": [
+    {
+      "id": "ch21-mat-01",
+      "title": "单糖、糖苷、还原性二糖、蔗糖与多糖性质对比",
+      "subtitle": "提炼自第二十一章第 34–46 页高频鉴别结论",
+      "relatedChapterIds": ["ch21"],
+      "columns": [
+        { "key": "monosac", "label": "单糖（醛糖/酮糖）", "accent": "primary" },
+        { "key": "reducingDisac", "label": "还原性二糖（麦芽糖等）", "accent": "info" },
+        { "key": "sucrose", "label": "非还原性二糖（蔗糖）", "accent": "warning" },
+        { "key": "polysac", "label": "糖苷 / 多糖（淀粉/纤维素）", "accent": "danger" }
+      ],
+      "rows": [
+        {
+          "dimension": "是否存在游离半缩醛羟基",
+          "cells": {
+            "monosac": "是（分子内开链/环式平衡）",
+            "reducingDisac": "是（保留 1 个游离半缩醛羟基）",
+            "sucrose": "否（α,β-1,2-苷键耗尽两方半缩醛羟基）",
+            "polysac": "否（糖苷无；多糖末端极微可忽略）"
+          }
+        },
+        {
+          "dimension": "变旋光现象",
+          "cells": {
+            "monosac": "有",
+            "reducingDisac": "有",
+            "sucrose": "无",
+            "polysac": "无"
+          }
+        },
+        {
+          "dimension": "托伦/斐林/班氏反应（还原性）",
+          "cells": {
+            "monosac": "正反应（银镜 / 砖红色 Cu2O）",
+            "reducingDisac": "正反应（银镜 / 砖红色 Cu2O）",
+            "sucrose": "无还原性（阴性）",
+            "polysac": "无还原性（阴性）"
+          }
+        },
+        {
+          "dimension": "成脎反应",
+          "cells": {
+            "monosac": "能成脎",
+            "reducingDisac": "能成脎",
+            "sucrose": "不能成脎",
+            "polysac": "不能成脎"
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "是否具有还原性、变旋光与成脎能力，完全取决于分子中是否存在游离的半缩醛（半缩酮）羟基。",
+        "蔗糖、甲基葡萄糖苷、淀粉、糖原、纤维素均无还原性、不成脎、无变旋光。"
+      ],
+      "sourcePages": [34, 38, 41, 44, 45, 46]
+    },
+    {
+      "id": "ch21-mat-02",
+      "title": "均多糖（直链淀粉、支链淀粉、糖原、纤维素）结构与显色对比",
+      "subtitle": "提炼自第二十一章第 47–52 页核心参数",
+      "relatedChapterIds": ["ch21"],
+      "columns": [
+        { "key": "amylose", "label": "直链淀粉", "accent": "primary" },
+        { "key": "amylopectin", "label": "支链淀粉", "accent": "info" },
+        { "key": "glycogen", "label": "糖原", "accent": "warning" },
+        { "key": "cellulose", "label": "纤维素", "accent": "danger" }
+      ],
+      "rows": [
+        {
+          "dimension": "基本单糖单位",
+          "cells": {
+            "amylose": "α-D-葡萄糖",
+            "amylopectin": "α-D-葡萄糖",
+            "glycogen": "α-D-葡萄糖",
+            "cellulose": "β-D-葡萄糖"
+          }
+        },
+        {
+          "dimension": "苷键连接与分支情况",
+          "cells": {
+            "amylose": "α-1,4-苷键，呈螺旋形（每圈约 6 个单位）",
+            "amylopectin": "主链 α-1,4-苷键；每 20–25 个单位有 α-1,6-苷键分支",
+            "glycogen": "主链 α-1,4-苷键；分支更高，每 3–4 个单位有 α-1,6-分支（支链 12–18 单位）",
+            "cellulose": "β-1,4-苷键，不含支链的链状分子，链间氢键聚集成索"
+          }
+        },
+        {
+          "dimension": "遇碘显色",
+          "cells": {
+            "amylose": "蓝色（水解至紫糊精显紫、红糊精显红、无色糊精不显色）",
+            "amylopectin": "—（随分支与链长变化）",
+            "glycogen": "紫红色",
+            "cellulose": "不显蓝/紫红"
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "淀粉和糖原均为 α-D-葡萄糖（α-1,4 及 α-1,6 分支），纤维素为 β-D-葡萄糖（β-1,4 无支链）。",
+        "糖原分支密度（每 3–4 单位）显著高于支链淀粉（每 20–25 单位），遇碘显紫红色而非蓝色。"
+      ],
+      "sourcePages": [47, 48, 49, 50, 51, 52]
+    }
+  ],
+  "identifications": [
+    {
+      "id": "ch21-id-01",
+      "title": "莫里许（Molisch）反应检验糖类",
+      "reagent": "浓 H2SO4 + α-萘酚",
+      "conditions": "浓硫酸脱水后再与 α-萘酚作用",
+      "phenomenon": "产生紫色产物（或紫色环）。",
+      "targetGroups": ["所有糖类（单糖、二糖、多糖通用检验）"],
+      "positiveExamples": [
+        "葡萄糖、果糖、蔗糖、淀粉等糖类均呈紫色阳性"
+      ],
+      "negativeOrExceptions": [
+        "非糖有机化合物（如醋酸、乳酸）阴性"
+      ],
+      "relatedChapterIds": ["ch21"],
+      "sourcePages": [33]
+    },
+    {
+      "id": "ch21-id-02",
+      "title": "谢里瓦诺夫（Seliwanoff）反应区分醛糖与酮糖",
+      "reagent": "HCl + 间苯二酚",
+      "conditions": "在盐酸作用下加热脱水后与间苯二酚反应",
+      "phenomenon": "产生红色产物，酮糖显色速率远快于醛糖。",
+      "targetGroups": ["酮糖（快显红色）", "醛糖（慢/极弱）"],
+      "positiveExamples": [
+        "果糖（及可水解出果糖的蔗糖）：迅速呈红色"
+      ],
+      "negativeOrExceptions": [
+        "葡萄糖等醛糖显色很慢，据此区分醛糖与酮糖"
+      ],
+      "relatedChapterIds": ["ch21"],
+      "sourcePages": [33]
+    },
+    {
+      "id": "ch21-id-03",
+      "title": "托伦试剂 / 斐林（班氏）试剂鉴别还原糖与非还原糖",
+      "reagent": "托伦试剂 / 斐林试剂或班氏试剂",
+      "conditions": "水浴微热",
+      "phenomenon": "托伦试剂产生银镜（Ag）；斐林或班氏试剂产生砖红色沉淀（Cu2O）。",
+      "targetGroups": ["全部单糖（醛糖、酮糖）", "还原性二糖（麦芽糖、纤维二糖等）"],
+      "positiveExamples": [
+        "葡萄糖、果糖、麦芽糖、纤维二糖：出现银镜或砖红色 Cu2O 沉淀"
+      ],
+      "negativeOrExceptions": [
+        "蔗糖（非还原性二糖）、甲基葡萄糖苷、淀粉、纤维素等均不反应"
+      ],
+      "relatedChapterIds": ["ch21"],
+      "sourcePages": [34, 35, 38, 41, 44, 46]
+    },
+    {
+      "id": "ch21-id-04",
+      "title": "溴水鉴别醛糖与酮糖",
+      "reagent": "Br2 水溶液",
+      "conditions": "常温水相",
+      "phenomenon": "醛糖使溴水红棕色褪去并生成糖酸；酮糖不反应、溴水不褪色。",
+      "targetGroups": ["醛糖", "酮糖"],
+      "positiveExamples": [
+        "D-葡萄糖（醛糖）：溴水褪色，生成葡萄糖酸"
+      ],
+      "negativeOrExceptions": [
+        "D-果糖（酮糖）：溴水不褪色"
+      ],
+      "relatedChapterIds": ["ch21"],
+      "sourcePages": [35, 36]
+    },
+    {
+      "id": "ch21-id-05",
+      "title": "碘液显色区分淀粉、糊精与糖原",
+      "reagent": "I2 溶液",
+      "conditions": "室温显色",
+      "phenomenon": "直链淀粉遇碘显蓝色；糖原遇碘显紫红色；淀粉水解中间体随聚合度降低依次显蓝→紫→红→不显色。",
+      "targetGroups": ["直链淀粉", "糖原", "糊精"],
+      "positiveExamples": [
+        "直链淀粉：蓝色",
+        "紫糊精：紫色；红糊精：红色",
+        "糖原：紫红色"
+      ],
+      "negativeOrExceptions": [
+        "无色糊精、麦芽糖、葡萄糖与碘不显色"
+      ],
+      "relatedChapterIds": ["ch21"],
+      "sourcePages": [48, 49, 51]
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "ch21-q01",
+      "chapterId": "ch21",
+      "type": "identification",
+      "stem": "下列物质中，不符合碳水化合物通式 Cm(H2O)n 但属于糖类，以及符合通式却不是糖类的组合分别是？",
+      "options": [
+        { "id": "A", "text": "果糖；蔗糖" },
+        { "id": "B", "text": "鼠李糖 (C6H12O5)；醋酸 (CH3COOH) 和乳酸" },
+        { "id": "C", "text": "葡萄糖；纤维素" },
+        { "id": "D", "text": "半乳糖；甘油醛" }
+      ],
+      "correctOptionId": "B",
+      "explanation": "课件第 3 页明确提示：鼠李糖(C6H12O5)不符合 Cm(H2O)n 却属于糖类；醋酸(CH3COOH)和乳酸[CH3CH(OH)COOH]符合 Cm(H2O)n 但不是糖类。",
+      "relatedKnowledgeId": "ch21-kp-01",
+      "sourcePages": [3]
+    },
+    {
+      "id": "ch21-q02",
+      "chapterId": "ch21",
+      "type": "mechanism-comparison",
+      "stem": "关于 D-葡萄糖的环状半缩醛结构与 Haworth 透视式规则，下列说法正确的是？",
+      "stemStructures": [
+        { "kind": "svgComponent", "componentId": "haworth-alpha-beta-glucose", "label": "α/β-D-吡喃葡萄糖" }
+      ],
+      "options": [
+        { "id": "A", "text": "Haworth 式遵循 Fischer 投影式“横前竖后”规则，不可任意翻转" },
+        { "id": "B", "text": "α-D-葡萄糖与 β-D-葡萄糖是一对对映异构体" },
+        { "id": "C", "text": "在吡喃葡萄糖的 Haworth 式中，半缩醛羟基与 -CH2OH 在环平面同侧为 β-型，异侧为 α-型" },
+        { "id": "D", "text": "水溶液中开链式 D-葡萄糖占比超过 50%" }
+      ],
+      "correctOptionId": "C",
+      "explanation": "课件第 14–15、20–21 页：Haworth 式可看作实体透视式，任意翻转构型不变；α-D-与 β-D-葡萄糖是仅 C1 构型不同的非对映异构体（异头物）；水溶液中开链式 <0.5%，β-型约 64%、α-型约 36%；半缩醛 OH 与 -CH2OH 同侧为 β-型，异侧为 α-型。",
+      "relatedKnowledgeId": "ch21-kp-02",
+      "sourcePages": [14, 15, 20, 21]
+    },
+    {
+      "id": "ch21-q03",
+      "chapterId": "ch21",
+      "type": "identification",
+      "stem": "实验室内需要一次性将 D-葡萄糖（醛糖）与 D-果糖（酮糖）明确区分开，应优先选用的试剂组合是？",
+      "options": [
+        { "id": "A", "text": "托伦试剂或斐林试剂" },
+        { "id": "B", "text": "溴水（或 Seliwanoff 试剂：HCl + 间苯二酚）" },
+        { "id": "C", "text": "Molisch 试剂（浓 H2SO4 + α-萘酚）" },
+        { "id": "D", "text": "碘液" }
+      ],
+      "correctOptionId": "B",
+      "explanation": "课件第 33–35 页：葡萄糖与果糖均可与托伦/斐林试剂反应（均为还原糖），且均呈 Molisch 紫色；只有溴水（葡萄糖使溴水褪色，果糖不褪色）和 Seliwanoff 反应（果糖显红色更快）可区分醛糖与酮糖。",
+      "relatedReactionId": "ch21-rxn-04",
+      "sourcePages": [33, 34, 35]
+    },
+    {
+      "id": "ch21-q04",
+      "chapterId": "ch21",
+      "type": "product-reagent",
+      "stem": "D-葡萄糖分别用溴水和稀 HNO3 氧化，得到的产物依次是？",
+      "stemStructures": [
+        { "kind": "smiles", "smiles": "O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO", "label": "D-葡萄糖" }
+      ],
+      "options": [
+        { "id": "A", "text": "均为葡萄糖二酸" },
+        { "id": "B", "text": "葡萄糖醛酸；葡萄糖酸" },
+        { "id": "C", "text": "葡萄糖酸；葡萄糖二酸" },
+        { "id": "D", "text": "葡萄糖酸；葡萄糖醛酸" }
+      ],
+      "correctOptionId": "C",
+      "explanation": "课件第 36 页：溴水温和地将醛基氧化为羧基得葡萄糖酸；较强氧化剂稀 HNO3 同时氧化醛基和 C6 羟甲基生成葡萄糖二酸；体内酶作用才生成葡萄糖醛酸。",
+      "relatedReactionId": "ch21-rxn-05",
+      "sourcePages": [36]
+    },
+    {
+      "id": "ch21-q05",
+      "chapterId": "ch21",
+      "type": "identification",
+      "stem": "下列糖类或衍生物中，分子内保留游离半缩醛羟基、从而同时具有变旋光现象、能成脎且呈还原性的是？",
+      "options": [
+        { "id": "A", "text": "α-D-甲基吡喃葡萄糖苷" },
+        { "id": "B", "text": "蔗糖" },
+        { "id": "C", "text": "麦芽糖" },
+        { "id": "D", "text": "淀粉" }
+      ],
+      "correctOptionId": "C",
+      "explanation": "课件第 38、41–46 页：麦芽糖由两分子 D-葡萄糖通过 α-1,4-苷键缩合，保留一个游离半缩醛羟基，属还原性二糖，有变旋光、成脎和还原性；甲基葡萄糖苷、蔗糖（α,β-1,2-苷键）与淀粉均无游离半缩醛羟基。",
+      "relatedKnowledgeId": "ch21-kp-05",
+      "sourcePages": [38, 41, 42, 44, 45, 46]
+    },
+    {
+      "id": "ch21-q06",
+      "chapterId": "ch21",
+      "type": "mechanism-comparison",
+      "stem": "对比直链淀粉、支链淀粉、糖原与纤维素的结构和显色特征，下列表述不正确的是？",
+      "options": [
+        { "id": "A", "text": "直链淀粉呈螺旋形（每圈约 6 个葡萄糖单位），遇碘变蓝" },
+        { "id": "B", "text": "糖原分支程度高于支链淀粉（每 3–4 个单位一分支），遇碘显紫红色" },
+        { "id": "C", "text": "支链淀粉分支处以 α-1,6-苷键连接，纤维素则以 β-1,4-苷键连接且无支链" },
+        { "id": "D", "text": "淀粉彻底水解产物为果糖，纤维素水解最终产物为麦芽糖" }
+      ],
+      "correctOptionId": "D",
+      "explanation": "课件第 47–52 页：淀粉和纤维素均由 D-葡萄糖组成，淀粉（α-D-葡萄糖）与纤维素（β-1,4-苷键连接的 D-葡萄糖）酸/酶彻底水解最终产物均为葡萄糖。",
+      "relatedKnowledgeId": "ch21-kp-06",
+      "sourcePages": [47, 48, 49, 51, 52]
+    }
+  ]
+}

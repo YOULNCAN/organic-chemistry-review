@@ -1,0 +1,723 @@
+{
+  "id": "ch16",
+  "chapterNumber": 16,
+  "slug": "ch16-alcohols-phenols-ethers",
+  "title": "第十六章 醇、酚、醚",
+  "sourceFile": "6-第十六章 醇、酚、醚.pdf",
+  "totalPages": 35,
+  "highFreqSummary": [
+    "醇的酸性 H2O > R-OH（醇钠遇水立即水解）；与氢卤酸亲核取代活性：烯丙型醇 > 3°醇 > 2°醇 > 1°醇，卢卡斯试剂（浓 HCl + 无水 ZnCl2）可区分 C6 以下伯、仲、叔醇（第 12、15–16 页）。",
+    "醇在浓 H2SO4 或 H3PO4 下脱水方式随温度变化：乙醇 140℃ 分子间脱水生成乙醚，170℃ 分子内脱水生成乙烯（消除遵循查依采夫规则）；橙色铬酸试剂（K2Cr2O7/H+ 或 CrO3/H2SO4）氧化伯醇得醛→羧酸、仲醇得酮（溶液变蓝绿，用于酒驾呼气检测），叔醇一般不反应（第 17–19 页）。",
+    "酚因苯环共轭具有弱酸性，酸性介于醇与碳酸之间（H2CO3 Ka=10^-7 > 苯酚 Ka=10^-10 > ROH），向酚钠通入 CO2 可游离析出苯酚；酚能与 FeCl3 显色生成 [Fe(OAr)6]3-，与 Br2 水室温反应立即生成 2,4,6-三溴苯酚白色沉淀（定性与定量）（第 23–24 页）。",
+    "醚相当稳定，仅在浓强酸低温下成𨦡盐溶解（区别于烷烃、卤代烃）；加热下浓 HI 最有效使醚键断裂，较小烃基成卤代烃、较大烃基成醇（芳醚生成酚与碘代烷；R-OCH3 定量生成 CH3I）（第 29–31 页）。",
+    "硫醇（-SH）酸性强于对应醇，能与 Hg/Pb/As 等重金属生成难溶盐（二巯基丙醇 BAL 等作解毒剂），易被弱氧化剂氧化生成二硫键 R-S-S-R；硫醚氧化生成亚砜（如 DMSO）或砜（第 32–35 页）。"
+  ],
+  "sections": [
+    {
+      "id": "ch16-sec-01",
+      "title": "一、醇的结构、分类、命名与物理性质",
+      "overview": "掌握醇分子中 sp3 杂化氧及极性 O-H / C-O 键、偕二醇/烯醇不稳定性、多元醇与不饱和醇命名及特性基团优先次序。",
+      "sourcePages": [2, 3, 4, 5, 6, 7, 8, 9, 10],
+      "points": [
+        {
+          "id": "ch16-kp-01",
+          "title": "醇的杂化结构、分类与不稳定羟基结构",
+          "summary": "醇通式为 R-OH，氧原子采用 sp3 杂化，O-H 与 C-O 键均具较强极性。注意按烃基、羟基数目及 α-碳类型分类，以及偕二醇和烯醇的不稳定性。",
+          "keyRules": [
+            "按烃基分：饱和醇（乙醇）、不饱和醇（烯丙醇）、脂环醇（环己醇）、芳香醇（苄醇）（第 4 页）。",
+            "按羟基数目分一元醇、二元醇（乙二醇）、三元醇（甘油）；按羟基所连碳类型分伯醇(1°)、仲醇(2°)、叔醇(3°)（第 5 页）。",
+            "同一碳原子上连两个或三个羟基（偕二醇等）很不稳定，易脱水生成稳定的醛、酮或羧酸（第 6 页）。",
+            "当 -OH 直接连在双键碳上时称为烯醇，往往发生重排异构化生成较稳定的醛或酮（第 6 页）。"
+          ],
+          "highlights": [
+            { "phrase": "氧采用sp3杂化", "hint": "醇氧原子杂化方式" },
+            { "phrase": "同一碳原子上连接两个或三个羟基的结构很不稳定，易脱水成稳定的醛、酮或羧酸", "hint": "偕二醇规律" },
+            { "phrase": "当-OH直接连在双键碳上时——烯醇，往往发生异构化，生成较稳定的醛或酮", "hint": "烯醇重排" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "CCO", "label": "乙醇 (饱和伯醇)", "formula": "CH3CH2OH", "caption": "第 4 页" },
+            { "kind": "smiles", "smiles": "C=CCO", "label": "烯丙醇 (不饱和醇)", "formula": "CH2=CHCH2OH", "caption": "第 4 页" },
+            { "kind": "smiles", "smiles": "OC1CCCCC1", "label": "环己醇 (脂环仲醇)", "formula": "C6H11OH", "caption": "第 4 页" },
+            { "kind": "smiles", "smiles": "OCc1ccccc1", "label": "苄醇 (芳香醇)", "formula": "C6H5CH2OH", "caption": "第 4 页" },
+            { "kind": "smiles", "smiles": "OCC(O)CO", "label": "丙三醇 (甘油)", "formula": "HOCH2CH(OH)CH2OH", "caption": "第 5、8 页" }
+          ],
+          "examFrequency": "medium",
+          "sourcePages": [2, 3, 4, 5, 6]
+        },
+        {
+          "id": "ch16-kp-02",
+          "title": "醇的命名原则与特性基团优先次序",
+          "summary": "简单一元醇可用普通命名法；复杂醇及多元醇需选连有尽可能多羟基的碳链为主链，多官能团化合物按特性基团优先次序确定主体基团。",
+          "keyRules": [
+            "普通命名法：甲醇、异丙醇、叔丁醇（第 7 页）。",
+            "系统命名法：多元醇应选择连有尽可能多羟基的碳链作主链（如 4-甲基戊-2-醇、5-苯基戊-3-烯-2-醇、4-甲基己-5-炔-2-醇、3-甲基丁-1,2,4-三醇）（第 7–8 页）。",
+            "-X、-NO2、-NO 在命名时只能作为取代基；特性基团优先序：羧基 > 磺酸基 > 酯基 > 卤代甲酰基 > 氨基甲酰基 > 氰基 > 醛基 > 羰基 > 羟基 > 巯基 > 氨基 > 烷氧基 > 碳碳双键 > 碳碳叁键 > 烷基（第 9 页）。"
+          ],
+          "highlights": [
+            { "phrase": "选择连有尽可能多羟基的碳链作为主链", "hint": "多元醇主链选择" },
+            { "phrase": "-X、-NO2、-NO在命名时只能作为取代基", "hint": "固定取代基" },
+            { "phrase": "醛基 > 羰基 > 羟基 > 巯基 > 氨基", "hint": "常见含氧氮硫基团优先序" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "CC(O)C", "label": "异丙醇", "formula": "(CH3)2CHOH", "caption": "第 7 页" },
+            { "kind": "smiles", "smiles": "CC(C)(C)O", "label": "叔丁醇", "formula": "(CH3)3COH", "caption": "第 7 页" },
+            { "kind": "smiles", "smiles": "CC(O)C=CCc1ccccc1", "label": "5-苯基戊-3-烯-2-醇", "caption": "第 8 页" },
+            { "kind": "smiles", "smiles": "C#CC(C)CC(O)C", "label": "4-甲基己-5-炔-2-醇", "caption": "第 8 页" }
+          ],
+          "examFrequency": "medium",
+          "sourcePages": [7, 8, 9]
+        },
+        {
+          "id": "ch16-kp-03",
+          "title": "醇的物理性质（氢键效应）",
+          "summary": "醇分子间以及醇与水分子间均可形成氢键，导致其沸点与水溶性显著异于同碳数烃类。",
+          "keyRules": [
+            "醇分子间存在氢键，沸点比相应的烃高得多（第 10 页）。",
+            "醇分子能与水分子形成氢键，故低级醇在水中的溶解度较大（第 10 页）。"
+          ],
+          "highlights": [
+            { "phrase": "醇的沸点要比相应的烃高得多", "hint": "分子间氢键" },
+            { "phrase": "醇在水中的溶解度也较大", "hint": "与水形成氢键" }
+          ],
+          "examFrequency": "basic",
+          "sourcePages": [10]
+        }
+      ]
+    },
+    {
+      "id": "ch16-sec-02",
+      "title": "二、醇的化学性质与多元醇特性反应",
+      "overview": "围绕 O-H 键异裂（酸性、酯化）、C-O 键异裂（与 HX 取代、脱水成烯/成醚）及 α-H 氧化反应构建醇的核心知识网。",
+      "sourcePages": [11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+      "points": [
+        {
+          "id": "ch16-kp-04",
+          "title": "醇的酸性、与活泼金属反应及无机含氧酸酯化",
+          "summary": "醇的酸性比水弱，与金属钠反应生成醇钠并放出 H2；醇可与亚硝酸、硝酸、硫酸、POCl3 等无机含氧酸（或酰氯）生成相应无机酸酯。",
+          "keyRules": [
+            "酸性比较：H2O > R-OH；2ROH + 2Na → 2RONa + H2↑，醇钠碱性强，遇水立即水解生成醇和 NaOH（第 12 页）。",
+            "与亚硝酸/硝酸成酯：异戊醇 + HONO → 亚硝酸异戊酯（缓解心绞痛）；甘油 + HNO3 → 甘油三硝酸酯/硝化甘油（缓解心绞痛药物及炸药）（第 13 页）。",
+            "硫酸酯与磷酸酯：H2SO4 与醇低温生成酸式酯（如硫酸氢甲酯）或中性酯（如硫酸二甲酯，有毒，优良烷基化试剂；C8～C18 硫酸酯钠盐为合成洗涤剂；温度不能太高否则成烯或醚）；醇与 POCl3 可制备一、二、三烷基磷酸酯（第 14 页）。"
+          ],
+          "highlights": [
+            { "phrase": "酸性：H2O＞R－OH", "hint": "水与醇酸性排序" },
+            { "phrase": "当醇钠遇水时立即生成醇和氢氧化钠", "hint": "醇钠强碱性" },
+            { "phrase": "硫酸二甲酯和硫酸二乙酯是很好的烷基化试剂", "hint": "硫酸酯应用" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "CC(C)CCON=O", "label": "亚硝酸异戊酯", "caption": "缓解心绞痛药物，第 13 页" },
+            { "kind": "smiles", "smiles": "O=[N+]([O-])OCC(CO[N+]([O-])=O)O[N+]([O-])=O", "label": "甘油三硝酸酯 (硝化甘油)", "caption": "第 13 页" },
+            { "kind": "smiles", "smiles": "COS(=O)(=O)OC", "label": "硫酸二甲酯", "caption": "烷基化试剂（有毒），第 14 页" }
+          ],
+          "examFrequency": "medium",
+          "sourcePages": [11, 12, 13, 14]
+        },
+        {
+          "id": "ch16-kp-05",
+          "title": "醇与氢卤酸反应及卢卡斯(Lucas)试剂鉴别",
+          "summary": "醇与 HX 发生 C-O 键断裂的亲核取代生成卤代烃，利用卢卡斯试剂反应速率差异可鉴别六碳以下伯、仲、叔醇。",
+          "keyRules": [
+            "氢卤酸活性顺序：HI > HBr > HCl；醇的活性顺序：烯丙型醇 > 3°醇 > 2°醇 > 1°醇（第 15 页）。",
+            "卢卡斯试剂组成：浓盐酸 + 无水氯化锌（浓 HCl / 无水 ZnCl2），用于区别 C6 以下伯、仲、叔醇（第 15–16 页）。",
+            "鉴别现象：叔醇/烯丙型醇活性最高最先浑浊分层；仲醇反应较快；伯醇室温下无明显现象，与 HX 反应极慢（即使加热也需数小时）（第 16 页）。"
+          ],
+          "highlights": [
+            { "phrase": "HI＞HBr＞HCl", "hint": "氢卤酸活性" },
+            { "phrase": "烯丙型醇＞3º醇＞2º醇＞1º醇", "hint": "醇与 HX 反应活性" },
+            { "phrase": "浓盐酸与无水氯化锌所配成的试剂称为卢卡斯(Lucas)试剂", "hint": "Lucas 试剂配方" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [15, 16]
+        },
+        {
+          "id": "ch16-kp-06",
+          "title": "醇的脱水反应、氧化反应与邻二醇显色",
+          "summary": "醇在浓硫酸催化下随温度发生分子间脱水（成醚）或分子内脱水（成烯）；伯仲醇可被铬酸试剂氧化并伴随颜色变化；邻二醇与 Cu(OH)2 呈深蓝色。",
+          "keyRules": [
+            "脱水条件控向：乙醇在浓 H2SO4（或 H3PO4）140℃ 分子间脱水生成乙醚；170℃ 分子内脱水生成乙烯（消除遵循 Saytzeff 规则）（第 17 页）。",
+            "氧化规律：伯醇 → 醛 → 羧酸；仲醇 → 酮；叔醇在同样条件下一般不被氧化（第 18 页）。",
+            "铬酸试剂颜色变化：橙色的 K2Cr2O7/H+ 或 CrO3 硫酸溶液与伯、仲醇反应转变成蓝绿色，用于呼吸分析仪检测酒后驾车（第 19 页）。",
+            "多元醇特性：甘油等邻二醇与新制 Cu(OH)2 反应生成深蓝色甘油铜溶液，用于鉴定邻二醇结构（第 20 页）。"
+          ],
+          "highlights": [
+            { "phrase": "140℃ 分子间脱水生成乙醚；170℃ 分子内脱水生成乙烯", "hint": "温度决定脱水产物" },
+            { "phrase": "遵循Saytzeff规则", "hint": "醇分子内消除方向" },
+            { "phrase": "橙色的铬酸试剂(K2Cr2O7/H+或CrO3的硫酸溶液)与伯醇或仲醇发生反应，会转变成蓝绿色", "hint": "酒驾呼气检测原理" },
+            { "phrase": "甘油与氢氧化铜反应可生成深蓝色的甘油铜溶液", "hint": "邻二醇鉴别" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "CCOCC", "label": "乙醚 (140℃ 产物)", "formula": "CH3CH2OCH2CH3", "caption": "第 17 页" },
+            { "kind": "smiles", "smiles": "C=C", "label": "乙烯 (170℃ 产物)", "formula": "CH2=CH2", "caption": "第 17 页" },
+            { "kind": "smiles", "smiles": "CC1=CCCCC1", "label": "1-甲基环己烯 (Saytzeff 主产物)", "caption": "第 17 页环醇脱水例" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [17, 18, 19, 20]
+        }
+      ]
+    },
+    {
+      "id": "ch16-sec-03",
+      "title": "三、酚的结构、酸性、显色与芳环亲电取代",
+      "overview": "酚羟基与苯环产生 p-π 共轭，表现出强于醇但弱于碳酸的弱酸性、极高芳环亲电取代活性以及三氯化铁特征显色。",
+      "sourcePages": [21, 22, 23, 24, 25, 26],
+      "points": [
+        {
+          "id": "ch16-kp-07",
+          "title": "酚的结构特点、命名与酸性对比",
+          "summary": "酚通式为 Ar-OH，具有弱酸性、活化苯环、酚羟基不易被取代三大结构特征。掌握典型酚的命名及与 NaOH、CO2 的反应。",
+          "keyRules": [
+            "命名：通常以酚为母体，如 2,4-二甲基苯酚、2,4,6-三硝基苯酚（苦味酸）、邻苯二酚（儿茶酚）；若芳环上有优先序更高的特性基团，酚羟基作取代基（第 21 页）。",
+            "酸性比较：苯酚酸性较醇强，但苯酚（Ka = 10^-10）比碳酸（Ka = 10^-7）弱（第 23 页）。",
+            "酸碱反应：苯酚可溶于 NaOH 溶液生成苯酚钠；向酚钠溶液中通入 CO2，因碳酸酸性更强，苯酚重新游离析出（同时生成 NaHCO3）（第 23 页）。"
+          ],
+          "highlights": [
+            { "phrase": "弱酸性、活化苯环、酚羟基不易被取代", "hint": "酚的三大结构特征" },
+            { "phrase": "苯酚的酸性(Ka为10-10)比碳酸(Ka为10-7)弱", "hint": "酸性定量比较" },
+            { "phrase": "向酚钠溶液中通入二氧化碳，苯酚游离析出", "hint": "分离提纯或鉴别酚" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "Oc1ccccc1", "label": "苯酚", "formula": "C6H5OH", "caption": "第 23 页" },
+            { "kind": "smiles", "smiles": "Oc1c([N+]([O-])=O)cc([N+]([O-])=O)cc1[N+]([O-])=O", "label": "2,4,6-三硝基苯酚 (苦味酸)", "caption": "第 21 页" },
+            { "kind": "smiles", "smiles": "Oc1ccccc1O", "label": "邻苯二酚 (儿茶酚)", "caption": "第 21 页" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [21, 22, 23]
+        },
+        {
+          "id": "ch16-kp-08",
+          "title": "酚的 FeCl3 显色、溴代、硝化与氧化反应",
+          "summary": "烯醇型结构使酚与 FeCl3 显色；极强活化作用使酚在温和条件下迅速发生邻对位溴代、稀硝酸硝化及氧化成醌。",
+          "keyRules": [
+            "FeCl3 显色：具有烯醇型结构的化合物（含酚）一般与 FeCl3 反应生成有色配合物 [Fe(OAr)6]3-（第 24 页）。",
+            "溴代反应：苯酚与 Br2 水迅速反应生成 2,4,6-三溴苯酚白色沉淀，灵敏度极高，常用作苯酚定性检验与定量测定（第 24 页）。",
+            "稀硝酸硝化与氢键沸点差异：苯酚与稀 HNO3 室温生成邻硝基苯酚与对硝基苯酚；邻硝基苯酚因分子内氢键沸点较低（214℃），对硝基苯酚因分子间氢键沸点较高（279℃）（第 25 页）。",
+            "氧化反应：苯酚易被氧化成对苯醌，多元酚更易被氧化，邻苯二酚被氧化为邻苯醌（第 26 页）。"
+          ],
+          "highlights": [
+            { "phrase": "具有烯醇型结构的化合物(酚也具有这样的结构特征)，一般都能与三氯化铁产生颜色反应", "hint": "FeCl3 显色适用范围" },
+            { "phrase": "2,4,6-三溴苯酚白色沉淀，常用作苯酚的定性检验和定量测定", "hint": "溴水鉴别酚" },
+            { "phrase": "分子内氢键 b.p. 214℃；分子间氢键 b.p. 279℃", "hint": "邻/对硝基苯酚沸点差" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "Oc1c(Br)cc(Br)cc1Br", "label": "2,4,6-三溴苯酚 (白色沉淀)", "caption": "第 24 页" },
+            { "kind": "smiles", "smiles": "Oc1ccccc1[N+]([O-])=O", "label": "邻硝基苯酚 (b.p. 214℃)", "caption": "分子内氢键，第 25 页" },
+            { "kind": "smiles", "smiles": "Oc1ccc([N+]([O-])=O)cc1", "label": "对硝基苯酚 (b.p. 279℃)", "caption": "分子间氢键，第 25 页" },
+            { "kind": "smiles", "smiles": "O=C1C=CC(=O)C=C1", "label": "对苯醌", "caption": "第 26 页" },
+            { "kind": "smiles", "smiles": "O=C1C=CC=CC1=O", "label": "邻苯醌", "caption": "第 26 页" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [24, 25, 26]
+        }
+      ]
+    },
+    {
+      "id": "ch16-sec-04",
+      "title": "四、醚与硫醇、硫醚",
+      "overview": "掌握醚的命名、化学稳定性、𨦡盐生成及浓 HI 断裂规律；掌握硫醇酸性、重金属解毒机制及二硫键，以及硫醚氧化生成亚砜与砜。",
+      "sourcePages": [27, 28, 29, 30, 31, 32, 33, 34, 35],
+      "points": [
+        {
+          "id": "ch16-kp-09",
+          "title": "醚的命名、𨦡盐生成、过氧化物与醚键断裂",
+          "summary": "醚可分为单醚、混醚和环醚（如 THF、1,4-二氧六环），化学性质稳定（仅次于烷烃），特色反应为低温成𨦡盐、形成过氧化物及加热与浓 HI 断裂。",
+          "keyRules": [
+            "命名：单醚如乙醚、二苯醚；混醚将英文首字母较小烃基放前（如乙甲醚、甲苯醚）；复杂醚以烷氧基 -OR 为取代基（如 2-甲氧基戊烷、4-乙氧基丁-2-醇）；环醚常用俗名（四氢呋喃 THF、1,4-二氧六环）（第 27–28 页）。",
+            "稳定性与𨦡盐：醚与强碱、氧化剂、还原剂及活泼金属均不起作用；在低温下可与浓 HX 或浓 H2SO4 生成𨦡盐而溶解，借此区分醚与烷烃或卤代烃（第 29–30 页）。",
+            "过氧化物：乙醚久置易与 O2 生成 α-过氧化氢乙醚（第 30 页）。",
+            "醚键断裂：加热下与浓 HI（最有效）反应断裂，通常较小烃基生成卤代烃，较大烃基生成醇（过量 HI 可进一步把醇转为卤代烷）；芳醚（如苯甲醚）断裂生成酚和碘代烷；R-OCH3 与 HI 作用定量生成 CH3I（第 31 页）。"
+          ],
+          "highlights": [
+            { "phrase": "醚由于生成𨦡盐而溶解于浓强酸中，可利用此现象区别醚与烷烃或卤代烃", "hint": "区分醚与烷烃" },
+            { "phrase": "浓的HI是最有效的分解醚的试剂", "hint": "醚键断裂试剂" },
+            { "phrase": "通常是较小的烃基生成卤代烃,较大的烃基生成醇(芳基则生成酚)", "hint": "混醚/芳醚断裂规律" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "C1CCOC1", "label": "四氢呋喃 (THF)", "caption": "第 28 页" },
+            { "kind": "smiles", "smiles": "C1COCCO1", "label": "1,4-二氧六环", "caption": "第 28 页" },
+            { "kind": "smiles", "smiles": "COc1ccccc1", "label": "苯甲醚 (甲苯醚)", "formula": "C6H5OCH3", "caption": "第 27、31 页" },
+            { "kind": "smiles", "smiles": "CC(O)CCOCC", "label": "4-乙氧基丁-2-醇", "caption": "第 28 页" }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [27, 28, 29, 30, 31]
+        },
+        {
+          "id": "ch16-kp-10",
+          "title": "硫醇与硫醚的医药及生化性质",
+          "summary": "硫醇（-SH）具有极难闻臭味与强于醇的酸性，是重金属解毒剂与蛋白质二硫键前体；硫醚可逐步氧化为亚砜与砜。",
+          "keyRules": [
+            "硫醇酸性比相应的醇强（能与 NaOH 水溶液成盐 RSNa），具极难闻臭味（作工业臭味剂）（第 32 页）。",
+            "与重金属作用：硫醇能与 Hg、Pb、As 等重金属氧化物或盐生成不溶于水的硫醇盐；二巯基丙醇(BAL)、二巯基丙磺酸钠、二巯基丁二酸钠可与重金属形成稳定水溶性配合物随尿排出，作重金属解毒剂（第 33 页）。",
+            "氧化生成二硫键：硫醇易被空气、H2O2、I2 等弱氧化剂氧化生成二硫化物 R-S-S-R；巯基-二硫键氧化还原在生物体内极为重要，维持蛋白质分子高级结构（第 34 页）。",
+            "硫醚氧化：硫醚经 [O] 氧化依次生成亚砜和砜；二甲亚砜(DMSO)是强极性溶剂，医药上作药物透皮吸收载体（第 35 页）。"
+          ],
+          "highlights": [
+            { "phrase": "硫醇的酸性比相应的醇强", "hint": "RSH vs ROH" },
+            { "phrase": "二巯基丙醇(BAL)、二巯基丙磺酸钠、二巯基丁二酸钠可作为重金属盐类中毒的解毒剂", "hint": "巯基解毒剂" },
+            { "phrase": "二甲亚砜(DMSO)是极为有用的强极性溶剂", "hint": "DMSO 医药应用" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "CCS", "label": "乙硫醇", "formula": "CH3CH2SH", "caption": "第 32 页" },
+            { "kind": "smiles", "smiles": "OCC(S)CS", "label": "二巯基丙醇 (BAL)", "caption": "重金属解毒剂，第 33 页" },
+            { "kind": "smiles", "smiles": "CS(C)=O", "label": "二甲亚砜 (DMSO)", "formula": "(CH3)2SO", "caption": "第 35 页" },
+            { "kind": "smiles", "smiles": "CS(C)(=O)=O", "label": "二甲砜", "formula": "(CH3)2SO2", "caption": "第 35 页" }
+          ],
+          "examFrequency": "medium",
+          "sourcePages": [32, 33, 34, 35]
+        }
+      ]
+    }
+  ],
+  "reactions": [
+    {
+      "id": "ch16-rxn-01",
+      "chapterId": "ch16",
+      "name": "醇与金属钠反应及醇钠水解",
+      "substrates": [
+        { "kind": "smiles", "smiles": "CCO", "label": "乙醇", "formula": "CH3CH2OH" }
+      ],
+      "reagentsAbove": "\\text{Na}",
+      "conditionsBelow": "\\text{醇钠遇 }\\text{H}_2\\text{O}\\text{ 立即水解}",
+      "products": [
+        { "kind": "smiles", "smiles": "CC[O-].[Na+]", "label": "乙醇钠 (+ 1/2 H2↑)", "formula": "CH3CH2ONa" }
+      ],
+      "selectivityHint": "酸性顺序为 H2O > R-OH，故醇钠（RONa）的碱性强于 NaOH，遇水立即彻底水解生成原醇与 NaOH。",
+      "mechanismNote": "反应涉及醇的 O-H 键异裂；活泼金属（Na）置换羟基氢放出 H2（第 12 页）。",
+      "examTrap": "切勿在含水体系中直接用 NaOH 与醇制备醇钠；酚可用 NaOH 成盐，而普通脂肪醇不能与 NaOH 成盐（酚酸性 > 水 > 醇）。",
+      "tags": ["酸性", "O-H异裂", "醇钠"],
+      "sourcePages": [12]
+    },
+    {
+      "id": "ch16-rxn-02",
+      "chapterId": "ch16",
+      "name": "醇与氢卤酸亲核取代（及卢卡斯试剂鉴别）",
+      "substrates": [
+        { "kind": "smiles", "smiles": "CC(C)(C)O", "label": "叔丁醇 (3°醇)", "formula": "(CH3)3COH" }
+      ],
+      "reagentsAbove": "\\text{浓 }\\text{HCl}",
+      "conditionsBelow": "\\text{无水 }\\text{ZnCl}_2\\text{ (Lucas 试剂)}",
+      "products": [
+        { "kind": "smiles", "smiles": "CC(C)(C)Cl", "label": "叔丁基氯 (+ H2O)", "formula": "(CH3)3CCl" }
+      ],
+      "selectivityHint": "氢卤酸活性：HI > HBr > HCl；醇的活性：烯丙型醇 > 3°醇 > 2°醇 > 1°醇。",
+      "mechanismNote": "在 H+ 质子化羟基后发生 C-O 键异裂（亲核取代）；卢卡斯试剂利用不同级数醇反应速率差异使生成的氯代烷浑浊分层从而鉴别 C6 以下伯、仲、叔醇（第 15–16 页）。",
+      "examTrap": "伯醇室温下与卢卡斯试剂无明显现象（即使加热也需数小时才反应）；烯丙型醇虽然是 1° 结构但活性极高，最易反应。",
+      "tags": ["亲核取代", "卢卡斯试剂", "鉴别反应"],
+      "sourcePages": [15, 16]
+    },
+    {
+      "id": "ch16-rxn-03",
+      "chapterId": "ch16",
+      "name": "乙醇分子间脱水成醚（140℃）",
+      "substrates": [
+        { "kind": "smiles", "smiles": "CCO", "label": "乙醇 (2 分子)", "formula": "2 CH3CH2OH" }
+      ],
+      "reagentsAbove": "\\text{浓 }\\text{H}_2\\text{SO}_4",
+      "conditionsBelow": "140\\ ^\\circ\\text{C}",
+      "products": [
+        { "kind": "smiles", "smiles": "CCOCC", "label": "乙醚 (+ H2O)", "formula": "CH3CH2OCH2CH3" }
+      ],
+      "selectivityHint": "控制较低温度（140℃）偏向两分子醇间脱水生成单醚。",
+      "mechanismNote": "酸催化下两分子乙醇脱去一分子水形成 C-O-C 醚键（第 17 页）。",
+      "examTrap": "温度升高至 170℃ 则转为分子内消除生成乙烯；该法通常适用于对称单醚制备。",
+      "tags": ["脱水反应", "乙醚制备", "温控选择性"],
+      "sourcePages": [17]
+    },
+    {
+      "id": "ch16-rxn-04",
+      "chapterId": "ch16",
+      "name": "醇分子内脱水成烯（170℃ / Saytzeff 规则）",
+      "substrates": [
+        { "kind": "smiles", "smiles": "CCO", "label": "乙醇", "formula": "CH3CH2OH" }
+      ],
+      "reagentsAbove": "\\text{浓 }\\text{H}_2\\text{SO}_4",
+      "conditionsBelow": "170\\ ^\\circ\\text{C}",
+      "products": [
+        { "kind": "smiles", "smiles": "C=C", "label": "乙烯 (+ H2O)", "formula": "CH2=CH2" }
+      ],
+      "selectivityHint": "分子内脱水属于 β-消除反应，遵循查依采夫（Saytzeff）规则，优先消去含氢较少的 β-C 上氢生成取代基更多的稳定烯烃（如环醇脱水主得双键在多取代侧的烯烃）。",
+      "mechanismNote": "浓 H2SO4 或 H3PO4 催化共热下质子化羟基离去并脱去 β-H（第 17 页）。",
+      "examTrap": "务必看清反应温度：乙醇在浓 H2SO4 中 140℃ 得乙醚，170℃ 得乙烯。",
+      "tags": ["消除反应", "脱水成烯", "查依采夫规则"],
+      "sourcePages": [17]
+    },
+    {
+      "id": "ch16-rxn-05",
+      "chapterId": "ch16",
+      "name": "醇的铬酸氧化反应（酒驾呼气检测原理）",
+      "substrates": [
+        { "kind": "smiles", "smiles": "CCO", "label": "乙醇 (1°醇)", "formula": "CH3CH2OH" }
+      ],
+      "reagentsAbove": "\\text{K}_2\\text{Cr}_2\\text{O}_7 / \\text{H}^+",
+      "conditionsBelow": "\\text{或 }\\text{CrO}_3/\\text{H}_2\\text{SO}_4\\text{（橙色}\\rightarrow\\text{蓝绿色）}",
+      "products": [
+        { "kind": "smiles", "smiles": "CC=O", "label": "乙醛 (中间)", "formula": "CH3CHO" },
+        { "kind": "smiles", "smiles": "CC(=O)O", "label": "乙酸 (终产物)", "formula": "CH3COOH" }
+      ],
+      "selectivityHint": "伯醇氧化先成醛并进一步氧化为羧酸；仲醇氧化生成酮；叔醇在此条件下一般不被氧化。",
+      "mechanismNote": "经羟基与 α-H 脱去两分子元素生成羰基，水合醛继续氧化得羧酸；橙色 Cr(VI) 被还原为蓝绿色 Cr(III)（第 18–19 页）。",
+      "examTrap": "叔醇由于 α-碳上无氢原子，在同样铬酸条件下一般不被氧化，橙色不转蓝绿。",
+      "tags": ["氧化反应", "鉴别反应", "铬酸试剂"],
+      "sourcePages": [18, 19]
+    },
+    {
+      "id": "ch16-rxn-06",
+      "chapterId": "ch16",
+      "name": "苯酚与 NaOH 成盐及酚钠通 CO2 游离",
+      "substrates": [
+        { "kind": "smiles", "smiles": "[Na+].[O-]c1ccccc1", "label": "苯酚钠", "formula": "C6H5ONa" }
+      ],
+      "reagentsAbove": "\\text{CO}_2 + \\text{H}_2\\text{O}",
+      "conditionsBelow": "\\text{强酸制弱酸}",
+      "products": [
+        { "kind": "smiles", "smiles": "Oc1ccccc1", "label": "苯酚 (+ NaHCO3)", "formula": "C6H5OH" }
+      ],
+      "selectivityHint": "酸性排序：RCOOH > H2CO3 (Ka=10^-7) > ArOH (苯酚 Ka=10^-10) > H2O > ROH。",
+      "mechanismNote": "苯酚能溶于 NaOH 得酚钠，但不溶于 NaHCO3；向酚钠溶液通入 CO2 生成更弱酸苯酚与 NaHCO3（第 23 页）。",
+      "examTrap": "注意苯酚不能使 NaHCO3 分解放出 CO2（这是羧酸区别于酚的关键性质），且向酚钠通过量 CO2 产物副盐是 NaHCO3。",
+      "tags": ["酚的酸性", "分离提纯", "CO2游离"],
+      "sourcePages": [23]
+    },
+    {
+      "id": "ch16-rxn-07",
+      "chapterId": "ch16",
+      "name": "苯酚与溴水反应（定性与定量测定）",
+      "substrates": [
+        { "kind": "smiles", "smiles": "Oc1ccccc1", "label": "苯酚", "formula": "C6H5OH" }
+      ],
+      "reagentsAbove": "\\text{Br}_2\\text{ (水)}",
+      "conditionsBelow": "\\text{无需催化剂，室温立即反应}",
+      "products": [
+        { "kind": "smiles", "smiles": "Oc1c(Br)cc(Br)cc1Br", "label": "2,4,6-三溴苯酚↓ (白色 + 3HBr)", "formula": "Br3C6H2OH" }
+      ],
+      "selectivityHint": "酚羟基是强邻、对位定位基并强烈活化苯环，使邻、对位三个氢同时被溴取代。",
+      "mechanismNote": "酚羟基氧孤对电子与苯环发生 p-π 共轭使环电子云密度剧增，反应极灵敏（第 24 页）。",
+      "examTrap": "常用于苯酚的定性检验与定量测定；注意产物为白色沉淀，不需 FeBr3 催化。",
+      "tags": ["芳环亲电取代", "鉴别反应", "苯酚"],
+      "sourcePages": [24]
+    },
+    {
+      "id": "ch16-rxn-08",
+      "chapterId": "ch16",
+      "name": "苯酚与稀硝酸室温硝化",
+      "substrates": [
+        { "kind": "smiles", "smiles": "Oc1ccccc1", "label": "苯酚", "formula": "C6H5OH" }
+      ],
+      "reagentsAbove": "\\text{HNO}_3\\text{ (稀)}",
+      "conditionsBelow": "\\text{室温}",
+      "products": [
+        { "kind": "smiles", "smiles": "Oc1ccccc1[N+]([O-])=O", "label": "邻硝基苯酚 (b.p. 214℃)", "formula": "o-O2NC6H4OH" },
+        { "kind": "smiles", "smiles": "Oc1ccc([N+]([O-])=O)cc1", "label": "对硝基苯酚 (b.p. 279℃)", "formula": "p-O2NC6H4OH" }
+      ],
+      "selectivityHint": "主要生成邻位和对位一硝基取代产物；邻位产物因分子内氢键沸点明显低于形成分子间氢键的对位产物。",
+      "mechanismNote": "强活化苯环在室温稀硝酸条件下即可发生亲电硝化取代（第 25 页）。",
+      "examTrap": "常考邻硝基苯酚（分子内氢键，214℃）与对硝基苯酚（分子间氢键，279℃）的沸点及水蒸气蒸馏分离原理。",
+      "tags": ["芳环亲电取代", "氢键", "硝化"],
+      "sourcePages": [25]
+    },
+    {
+      "id": "ch16-rxn-09",
+      "chapterId": "ch16",
+      "name": "苯甲醚与浓 HI 加热断裂",
+      "substrates": [
+        { "kind": "smiles", "smiles": "COc1ccccc1", "label": "苯甲醚", "formula": "C6H5OCH3" }
+      ],
+      "reagentsAbove": "\\text{浓 }\\text{HI}",
+      "conditionsBelow": "\\Delta",
+      "products": [
+        { "kind": "smiles", "smiles": "Oc1ccccc1", "label": "苯酚", "formula": "C6H5OH" },
+        { "kind": "smiles", "smiles": "CI", "label": "碘甲烷", "formula": "CH3I" }
+      ],
+      "selectivityHint": "混醚断裂通常较小烃基成卤代烷、较大烃基成醇；芳香醚断裂始终生成酚和脂肪族碘代烷（不会断芳基 C-O 键生成碘苯）。",
+      "mechanismNote": "浓 HI 是最有效的醚键分解试剂；由于 Ar-O 键具有部分双键性质（p-π 共轭）键能大，断键一定发生在烷基-氧键处（第 31 页）。",
+      "examTrap": "甲氧基醚 R-OCH3 与 HI 作用可定量生成 CH3I；切勿将苯甲醚 + HI 的产物错写成碘苯 + 甲醇！",
+      "tags": ["醚键断裂", "浓HI", "芳醚"],
+      "sourcePages": [31]
+    },
+    {
+      "id": "ch16-rxn-10",
+      "chapterId": "ch16",
+      "name": "硫醇氧化成二硫键与硫醚氧化成亚砜/砜",
+      "substrates": [
+        { "kind": "smiles", "smiles": "CSC", "label": "二甲硫醚", "formula": "CH3SCH3" }
+      ],
+      "reagentsAbove": "[\\text{O}]",
+      "conditionsBelow": "\\text{分步氧化}",
+      "products": [
+        { "kind": "smiles", "smiles": "CS(C)=O", "label": "二甲亚砜 (DMSO)", "formula": "(CH3)2SO" },
+        { "kind": "smiles", "smiles": "CS(C)(=O)=O", "label": "二甲砜", "formula": "(CH3)2SO2" }
+      ],
+      "selectivityHint": "硫醚被氧化生成亚砜进而成砜；而硫醇（R-SH）被空气、H2O2 或 I2 等弱氧化剂氧化则生成二硫化物（R-S-S-R）。",
+      "mechanismNote": "硫原子存在未共用电子对与可利用 d 轨道，硫醇易于在两分子间偶联成二硫键（维持蛋白质高级结构），硫醚则加氧成亚砜与砜（第 34–35 页）。",
+      "examTrap": "注意区分：醇氧化得到醛酮羧酸（碳氧双键），而硫醇弱氧化生成二硫化物 R-S-S-R（硫硫单键）！",
+      "tags": ["硫醚", "硫醇", "氧化反应"],
+      "sourcePages": [34, 35]
+    }
+  ],
+  "matrices": [
+    {
+      "id": "ch16-mat-01",
+      "title": "醇、酚、水与碳酸的酸性及反应行为对比",
+      "subtitle": "提炼自第十六章第 12、23、32 页核心规律",
+      "relatedChapterIds": ["ch16"],
+      "columns": [
+        { "key": "alcohol", "label": "脂肪醇 (ROH)", "accent": "info" },
+        { "key": "water", "label": "水 (H2O)", "accent": "primary" },
+        { "key": "phenol", "label": "苯酚 (ArOH, Ka=10^-10)", "accent": "warning" },
+        { "key": "carbonic", "label": "碳酸 (H2CO3, Ka=10^-7)", "accent": "danger" }
+      ],
+      "rows": [
+        {
+          "dimension": "酸性相对强弱",
+          "cells": {
+            "alcohol": "最弱（低于水）",
+            "water": "中性标准（强于醇）",
+            "phenol": "弱酸性（强于水与醇，弱于碳酸）",
+            "carbonic": "强于苯酚（可从酚钠中游离苯酚）"
+          }
+        },
+        {
+          "dimension": "与 Na 反应",
+          "cells": {
+            "alcohol": "反应放出 H2（得 RONa）",
+            "water": "剧烈反应放出 H2（得 NaOH）",
+            "phenol": "反应放出 H2（得 ArONa）",
+            "carbonic": "反应放出 H2"
+          }
+        },
+        {
+          "dimension": "与 NaOH 水溶液反应",
+          "cells": {
+            "alcohol": "不反应（RONa 遇水反而水解）",
+            "water": "—",
+            "phenol": "成盐溶解（生成 ArONa）",
+            "carbonic": "中和生成碳酸盐"
+          }
+        },
+        {
+          "dimension": "与 NaHCO3 反应",
+          "cells": {
+            "alcohol": "不反应",
+            "water": "不反应",
+            "phenol": "不反应（酚钠通 CO2 可析出苯酚）",
+            "carbonic": "—"
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "酸性总序：RCOOH > H2CO3 > ArOH > H2O > ROH；另注意硫醇（RSH）酸性强于对应醇，能与 NaOH 水溶液反应。",
+        "分离混合的羧酸、酚与醇时：先加 NaHCO3 溶解羧酸（放出 CO2），再加 NaOH 溶解酚（通 CO2 再生），剩余有机相为醇。"
+      ],
+      "sourcePages": [12, 23, 32]
+    }
+  ],
+  "identifications": [
+    {
+      "id": "ch16-id-01",
+      "title": "卢卡斯(Lucas)试剂鉴别 C6 以下伯、仲、叔醇",
+      "reagent": "浓盐酸 (HCl) + 无水氯化锌 (ZnCl2)",
+      "conditions": "室温对比反应快慢（必要时加热）",
+      "phenomenon": "醇转化为不溶于试剂的氯代烷，溶液变浑浊或分层。",
+      "targetGroups": ["C6 以下伯醇、仲醇、叔醇、烯丙型醇"],
+      "positiveExamples": [
+        "叔醇、烯丙型醇：活性最高，最快出现浑浊分层",
+        "仲醇：较快发生反应出现浑浊"
+      ],
+      "negativeOrExceptions": [
+        "伯醇：室温下无明显现象（反应很慢，即使加热也需数小时）"
+      ],
+      "relatedChapterIds": ["ch16"],
+      "sourcePages": [15, 16]
+    },
+    {
+      "id": "ch16-id-02",
+      "title": "铬酸试剂鉴别伯、仲醇与叔醇",
+      "reagent": "K2Cr2O7/H+ 或 CrO3 硫酸溶液",
+      "conditions": "酸性介质氧化",
+      "phenomenon": "溶液由橙色转变为蓝绿色。",
+      "targetGroups": ["伯醇", "仲醇"],
+      "positiveExamples": [
+        "乙醇、异丙醇等伯、仲醇：橙色试剂迅速转为蓝绿色（用于呼气酒驾检测）"
+      ],
+      "negativeOrExceptions": [
+        "叔醇（如叔丁醇）：在同样条件下一般不被氧化，溶液保持橙色"
+      ],
+      "relatedChapterIds": ["ch16"],
+      "sourcePages": [18, 19]
+    },
+    {
+      "id": "ch16-id-03",
+      "title": "新制氢氧化铜鉴定邻二醇结构",
+      "reagent": "Cu(OH)2 悬浊液",
+      "conditions": "常温混匀",
+      "phenomenon": "絮状氢氧化铜溶解，生成深蓝色溶液（如甘油铜）。",
+      "targetGroups": ["邻二醇、多元醇（如丙三醇/甘油）"],
+      "positiveExamples": [
+        "甘油与 Cu(OH)2 作用生成深蓝色甘油铜溶液"
+      ],
+      "negativeOrExceptions": [
+        "一元醇不能形成稳定螯合物，无深蓝色溶液生成"
+      ],
+      "relatedChapterIds": ["ch16"],
+      "sourcePages": [20]
+    },
+    {
+      "id": "ch16-id-04",
+      "title": "三氯化铁显色与溴水鉴别酚（及烯醇型结构）",
+      "reagent": "FeCl3 溶液 / Br2 水",
+      "conditions": "室温",
+      "phenomenon": "FeCl3 生成有色配合物 [Fe(OAr)6]3-；Br2 水褪色并立即生成 2,4,6-三溴苯酚白色沉淀。",
+      "targetGroups": ["酚类（Ar-OH）及具烯醇型结构的化合物"],
+      "positiveExamples": [
+        "苯酚与 FeCl3 发生特征显色反应；与溴水迅速生成白色沉淀（可定性及定量）"
+      ],
+      "negativeOrExceptions": [
+        "普通脂肪醇与醚不与 FeCl3 显色，也不使溴水产生白色三溴苯酚沉淀"
+      ],
+      "relatedChapterIds": ["ch16"],
+      "sourcePages": [24]
+    },
+    {
+      "id": "ch16-id-05",
+      "title": "浓强酸低温成𨦡盐鉴别醚与烷烃/卤代烃",
+      "reagent": "浓 HX 或浓 H2SO4",
+      "conditions": "较低温度",
+      "phenomenon": "醚分子接受质子生成𨦡盐而溶解在浓强酸中。",
+      "targetGroups": ["醚类 (R-O-R')"],
+      "positiveExamples": [
+        "乙醚等醚类在低温下溶解于浓 H2SO4 或浓 HCl"
+      ],
+      "negativeOrExceptions": [
+        "烷烃与卤代烃不生成𨦡盐，不溶于浓强酸"
+      ],
+      "relatedChapterIds": ["ch16"],
+      "sourcePages": [30]
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "ch16-q01",
+      "chapterId": "ch16",
+      "type": "identification",
+      "stem": "下列各组醇中，在室温下加入卢卡斯试剂（浓 HCl + 无水 ZnCl2）后无明显现象（需加热且数小时才反应）的是？",
+      "options": [
+        { "id": "A", "text": "烯丙醇 (CH2=CHCH2OH)", "structure": { "kind": "smiles", "smiles": "C=CCO", "label": "烯丙醇" } },
+        { "id": "B", "text": "叔丁醇 ((CH3)3COH)", "structure": { "kind": "smiles", "smiles": "CC(C)(C)O", "label": "叔丁醇" } },
+        { "id": "C", "text": "乙醇 (CH3CH2OH)", "structure": { "kind": "smiles", "smiles": "CCO", "label": "乙醇" } },
+        { "id": "D", "text": "异丙醇 ((CH3)2CHOH)", "structure": { "kind": "smiles", "smiles": "CC(O)C", "label": "异丙醇" } }
+      ],
+      "correctOptionId": "C",
+      "explanation": "课件第 15–16 页：醇与 HX 活性顺序为烯丙型醇 > 3°醇 > 2°醇 > 1°醇。伯醇（如乙醇）与卢卡斯试剂反应极慢，室温下无明显现象。",
+      "relatedReactionId": "ch16-rxn-02",
+      "sourcePages": [15, 16]
+    },
+    {
+      "id": "ch16-q02",
+      "chapterId": "ch16",
+      "type": "product-reagent",
+      "stem": "乙醇在浓硫酸催化下于 140℃ 加热和 170℃ 加热时，各自得到的主要有机产物分别是？",
+      "stemStructures": [
+        { "kind": "smiles", "smiles": "CCO", "label": "乙醇" }
+      ],
+      "options": [
+        { "id": "A", "text": "140℃ 生成乙烯；170℃ 生成乙醚" },
+        { "id": "B", "text": "140℃ 生成乙醚；170℃ 生成乙烯" },
+        { "id": "C", "text": "两温度均只生成乙醚" },
+        { "id": "D", "text": "140℃ 生成乙醛；170℃ 生成乙烯" }
+      ],
+      "correctOptionId": "B",
+      "explanation": "课件第 17 页：醇脱水方式随温度而异，乙醇在浓 H2SO4 催化下 140℃ 分子间脱水生成乙醚，170℃ 分子内脱水生成乙烯。",
+      "relatedReactionId": "ch16-rxn-03",
+      "sourcePages": [17]
+    },
+    {
+      "id": "ch16-q03",
+      "chapterId": "ch16",
+      "type": "mechanism-comparison",
+      "stem": "向苯酚钠水溶液中通入二氧化碳气体，观察到苯酚重新游离析出，同时生成碳酸氢钠。该实验说明的酸性关系为？",
+      "options": [
+        { "id": "A", "text": "苯酚 (Ka=10^-10) > 碳酸 (Ka=10^-7)" },
+        { "id": "B", "text": "碳酸 (Ka=10^-7) > 苯酚 (Ka=10^-10) > 脂肪醇" },
+        { "id": "C", "text": "脂肪醇 > 苯酚 > 碳酸" },
+        { "id": "D", "text": "苯酚与碳酸氢钠可直接发生中和反应放出 CO2" }
+      ],
+      "correctOptionId": "B",
+      "explanation": "课件第 23 页明确指出：苯酚呈弱酸性且比醇强，但苯酚（Ka=10^-10）比碳酸（Ka=10^-7）弱，故向酚钠溶液通入 CO2 可游离析出苯酚。",
+      "relatedKnowledgeId": "ch16-kp-07",
+      "sourcePages": [23]
+    },
+    {
+      "id": "ch16-q04",
+      "chapterId": "ch16",
+      "type": "product-reagent",
+      "stem": "将苯甲醚（C6H5OCH3）与浓氢碘酸（HI）共热发生醚键断裂反应，生成的主要产物是？",
+      "stemStructures": [
+        { "kind": "smiles", "smiles": "COc1ccccc1", "label": "苯甲醚" }
+      ],
+      "options": [
+        { "id": "A", "text": "碘苯 + 甲醇" },
+        { "id": "B", "text": "苯酚 + 碘甲烷" },
+        { "id": "C", "text": "碘苯 + 碘甲烷" },
+        { "id": "D", "text": "苯甲醇 + 碘化氢" }
+      ],
+      "correctOptionId": "B",
+      "explanation": "课件第 31 页：浓 HI 与芳醚作用时，较小脂肪烃基生成卤代烃，芳基总是生成酚；R-OCH3 与 HI 作用定量生成 CH3I，故产物为苯酚与碘甲烷。",
+      "relatedReactionId": "ch16-rxn-09",
+      "sourcePages": [31]
+    },
+    {
+      "id": "ch16-q05",
+      "chapterId": "ch16",
+      "type": "identification",
+      "stem": "关于邻硝基苯酚与对硝基苯酚的性质差异，以及苯酚的检验方法，下列说法正确的是？",
+      "options": [
+        { "id": "A", "text": "邻硝基苯酚形成分子间氢键，沸点 (279℃) 高于对硝基苯酚 (214℃)" },
+        { "id": "B", "text": "邻硝基苯酚形成分子内氢键，沸点 (214℃) 低于形成分子间氢键的对硝基苯酚 (279℃)" },
+        { "id": "C", "text": "苯酚与溴水需 FeBr3 催化才能生成白色沉淀" },
+        { "id": "D", "text": "只有苯酚能与 FeCl3 显色，其他烯醇型化合物不能" }
+      ],
+      "correctOptionId": "B",
+      "explanation": "课件第 24–25 页：邻硝基苯酚因形成分子内氢键沸点为 214℃，对硝基苯酚因形成分子间氢键沸点为 279℃；苯酚室温直接与溴水生成 2,4,6-三溴苯酚白色沉淀；所有具烯醇型结构的化合物一般都能与 FeCl3 显色。",
+      "relatedKnowledgeId": "ch16-kp-08",
+      "sourcePages": [24, 25]
+    },
+    {
+      "id": "ch16-q06",
+      "chapterId": "ch16",
+      "type": "nomenclature",
+      "stem": "用系统命名法命名化合物 CH3-CH(OH)-CH=CH-CH2-C6H5，正确名称是？",
+      "stemStructures": [
+        { "kind": "smiles", "smiles": "CC(O)C=CCc1ccccc1", "label": "不饱和芳香醇" }
+      ],
+      "options": [
+        { "id": "A", "text": "1-苯基戊-2-烯-4-醇" },
+        { "id": "B", "text": "5-苯基戊-3-烯-2-醇" },
+        { "id": "C", "text": "4-羟基-1-苯基戊-2-烯" },
+        { "id": "D", "text": "2-羟基-5-苯基戊-3-烯" }
+      ],
+      "correctOptionId": "B",
+      "explanation": "课件第 8–9 页：羟基优先序高于碳碳双键与苯基，应以醇为母体并从靠近羟基一端编号，羟基在 2 位，双键在 3 位，苯基在 5 位，故名 5-苯基戊-3-烯-2-醇。",
+      "relatedKnowledgeId": "ch16-kp-02",
+      "sourcePages": [8, 9]
+    }
+  ],
+  "figureAuditList": [
+    {
+      "pageNumber": 16,
+      "reason": "包含卢卡斯试剂鉴别 1°/2°/3° 醇的试管实验现象图，建议后期核对补充试管浑浊现象裁图",
+      "recommendedAssetKind": "figureImage",
+      "priority": "high"
+    },
+    {
+      "pageNumber": 19,
+      "reason": "含铬酸试剂变色及呼气酒精检测示意图",
+      "recommendedAssetKind": "figureImage",
+      "priority": "medium"
+    },
+    {
+      "pageNumber": 20,
+      "reason": "含甘油与氢氧化铜生成深蓝色甘油铜溶液实物对比图",
+      "recommendedAssetKind": "figureImage",
+      "priority": "medium"
+    }
+  ]
+}

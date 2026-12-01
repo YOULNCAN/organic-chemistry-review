@@ -1,0 +1,293 @@
+{
+  "id": "ch00",
+  "chapterNumber": 0,
+  "slug": "ch00-nomenclature",
+  "title": "有机化合物命名",
+  "sourceFile": "0-有机化合物命名 张.pdf",
+  "totalPages": 44,
+  "highFreqSummary": [
+    "系统命名法五段式构成：取代基位次-取代基名称-母体氢化物-后缀位次-后缀（第 2、30、39 页）。",
+    "烷烃命名遵循“最长碳链 + 取代基最多 + 最低位次组 + 英文字母序”；di-/tri-/tetra-/sec-/tert- 不参与排序，iso-/cyclo- 参与排序（第 21–27 页）。",
+    "含多种特性基团时按优先次序选主体基团作后缀：羧酸 > 磺酸 > 酸酐 > 酯 > 酰卤 > 酰胺 > 腈 > 醛 > 酮 > 醇 > 酚 > 巯醇 > 胺 > 醚 > 硫醚；卤素、硝基、亚硝基只能作前缀（第 35 页）。",
+    "CCS2017 规则更新：位次标注紧跟碳碳不饱和键与特性基团名称（如戊-4-炔-1-醇、丙-1,3-二醇），取代基排序统一采用英文字母顺序（第 40–44 页）。"
+  ],
+  "sections": [
+    {
+      "id": "ch00-sec-01",
+      "title": "一、系统命名法构成与常见烃基/取代基",
+      "overview": "明确系统命名法总框架、碳原子伯仲叔季分类、常见烃基中英文缩写及常见特性基团前后缀名称。",
+      "sourcePages": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "points": [
+        {
+          "id": "ch00-kp-01",
+          "title": "系统命名法构成与碳原子分类（伯/仲/叔/季）",
+          "summary": "系统命名法基本顺序为：取代基位次-取代基名称-母体氢化物-后缀位次-后缀。烷烃中除甲烷外，按与其它碳原子直接相连数目分为伯(1°)、仲(2°)、叔(3°)、季(4°)碳原子。",
+          "keyRules": [
+            "伯碳(1°)：只与 1 个其它碳原子直接相连；仲碳(2°)：2 个；叔碳(3°)：3 个；季碳(4°)：4 个（第 4 页）。",
+            "常见烷基英文后缀以 -yl 代替烷烃母体 -ane：Me(甲基)、Et(乙基)、Pr(丙基)、i-Pr(异丙基)、Bu(丁基)、s-Bu(仲丁基)、i-Bu(异丁基)、t-Bu(叔丁基)（第 6–7 页）。",
+            "注意区分易混烯基：丙-2-烯基中文俗称烯丙基(allyl, CH2=CH-CH2-)；丙-1-烯基中文俗称丙烯基(propenyl, CH3-CH=CH-)（第 8 页）。",
+            "苯基缩写 Ph，苯甲基俗称苄基(benzyl, Bn)；复杂取代基从游离价键编号为 1 位，如 1,1-二甲基乙基、4-甲基苯基（第 9、12 页）。"
+          ],
+          "highlights": [
+            { "phrase": "取代基位次-取代基名称-母体氢化物-后缀位次-后缀", "hint": "系统命名五段式" },
+            { "phrase": "丙-2-烯基中文俗称烯丙基", "hint": "CH2=CH-CH2-" },
+            { "phrase": "从游离价键编号为 1 位", "hint": "复杂取代基编号起点" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "CC(C)C", "label": "异丁烷 (2-甲基丙烷)", "caption": "含 3 个伯碳(1°)与 1 个叔碳(3°)，第 7 页" },
+            { "kind": "smiles", "smiles": "C=CC", "label": "丙烯 (propene)", "caption": "烯丙基/丙烯基对应母体，第 8 页" },
+            { "kind": "smiles", "smiles": "Cc1ccccc1", "label": "甲苯", "caption": "苯基(Ph)与苄基(Bn)相关芳烃母体，第 9 页" }
+          ],
+          "courseExamples": [
+            {
+              "title": "碳原子类型判断（第 5 页）",
+              "prompt": "指出 2,2,3-三甲基丁烷中各碳原子的伯、仲、叔、季归属。",
+              "answer": "末端五个甲基均为伯碳(1°)；连三个甲基的 C2 为季碳(4°)；连两个甲基的 C3 为叔碳(3°)。",
+              "structures": [
+                { "kind": "smiles", "smiles": "CC(C)C(C)(C)C", "label": "2,2,3-三甲基丁烷" }
+              ],
+              "sourcePage": 5
+            }
+          ],
+          "examFrequency": "high",
+          "sourcePages": [2, 4, 5, 6, 7, 8, 9, 12]
+        },
+        {
+          "id": "ch00-kp-02",
+          "title": "常见特性基团与前缀/后缀名称",
+          "summary": "掌握羟基、巯基、烃氧基、甲酰基、乙酰基、氧亚基、羧基、磺酸基、氨基、硝基、氰基等中英文名称与结构对应。",
+          "keyRules": [
+            "氧亚基(oxo, =O)、甲酰基(formyl, -CHO)、乙酰基(acetyl, -COCH3)、磺酸基(sulfo, -SO3H)、羧基(carboxy, -COOH)（第 10 页）。",
+            "甲氨基(-NHCH3)、二甲氨基(-N(CH3)2)、氨甲基(-CH2NH2)、三氟甲基(-CF3)（第 11 页）。"
+          ],
+          "highlights": [
+            { "phrase": "氧亚基(oxo, =O)", "hint": "醛酮作取代基时的前缀名" },
+            { "phrase": "甲酰基(formyl, -CHO)", "hint": "醛基作取代基" }
+          ],
+          "sourcePages": [10, 11]
+        }
+      ]
+    },
+    {
+      "id": "ch00-sec-02",
+      "title": "二、烃类母体氢化物命名（烷、烯、炔、单环环烃）",
+      "overview": "覆盖主链选取、最低位次组比较、英文字母排序词缀规则、重键最小编号及超过十碳加“碳”字规范。",
+      "sourcePages": [21, 22, 23, 24, 25, 26, 27, 29, 30, 31, 32],
+      "points": [
+        {
+          "id": "ch00-kp-03",
+          "title": "烷烃命名四步法与最低位次组原则",
+          "summary": "依次确定主链、主链位次、取代基列出顺序并写出名称。",
+          "keyRules": [
+            "选主链：选最长碳链；若存在相等最长碳链，选择包含取代基最多的最长碳链作主链（第 21–22 页）。",
+            "定编号：遵循“最低位次组”(lowest set of locants)——各组位次由小及大排列，从首位逐次比较，小者优先（第 23–24 页）。",
+            "位次相同时：按取代基英文字母顺序，使排列在前的取代基位次较小（第 25 页）。",
+            "排序词缀规则：di-, tri-, tetra-, sec-, tert- 不参与取代基英文字母排序；iso-, cyclo- 等参与排序（第 27 页）。"
+          ],
+          "highlights": [
+            { "phrase": "包含取代基最多的最长碳链", "hint": "等长碳链竞争规则" },
+            { "phrase": "最低位次组", "hint": "从首位逐次比较位次" },
+            { "phrase": "di-, tri-, tetra-, sec-, tert- 不参与取代基英文字母排序", "hint": "排序词缀高频考点" },
+            { "phrase": "iso-, cyclo- 等参与排序", "hint": "排序词缀高频考点" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "CC(C)CC(C)(C)C", "label": "2,2,4-三甲基戊烷（2,2,4- 优于 2,4,4-）", "caption": "最低位次组实例，第 24 页" },
+            { "kind": "smiles", "smiles": "CCC(CC)CC(C)CC", "label": "3-乙基-5-甲基庚烷", "caption": "位次同为 3,5 时 e 在 m 前故给乙基 3 号，第 25 页" },
+            { "kind": "smiles", "smiles": "CCC(CC)CC(CCCC)C(C)(C)C", "label": "5-叔丁基-3-乙基辛烷", "caption": "tert- 不参与排序，b(butyl) 在 e(ethyl) 前，第 27 页" }
+          ],
+          "sourcePages": [21, 22, 23, 24, 25, 26, 27]
+        },
+        {
+          "id": "ch00-kp-04",
+          "title": "烯烃、炔烃与单环环烃命名要点",
+          "summary": "含重键时优先选含重键最长链并给重键最小位次；超过十个碳时加“碳”字；单环按最低位次组与字母序编号。",
+          "keyRules": [
+            "主链含碳碳双键或叁键时称为“某烯”(-ene)或“某炔”(-yne)，重键取两个碳中较小位次并置于“烯/炔”前，用连字符连接（第 29–30 页）。",
+            "主链碳原子数多于十个时，中文数字与烯/炔间加“碳”字，如 十一碳-5-烯（第 30–31 页）。",
+            "单环烃无官能团时同样遵循最低位次组，如 2-乙基-1,4-二甲基环庚烷（位次组 1,2,4 小于 1,3,4）、1-乙基-2,3-二甲基环己烷（第 32 页）。"
+          ],
+          "highlights": [
+            { "phrase": "给予重键最小编号", "hint": "烯炔编号首要原则" },
+            { "phrase": "多于十个时，中文数字与烯/炔间加“碳”字", "hint": "十一碳-5-烯" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "C=CCC(C)C", "label": "4-甲基戊-1-烯", "caption": "第 30 页" },
+            { "kind": "smiles", "smiles": "CC#CC(CC)C(C)C", "label": "4-乙基-5-甲基己-2-炔", "caption": "第 30 页" },
+            { "kind": "smiles", "smiles": "C=CC=CC", "label": "戊-1,3-二烯", "caption": "第 31 页" },
+            { "kind": "smiles", "smiles": "CC1C(CC)CCC(C)CC1", "label": "2-乙基-1,4-二甲基环庚烷", "caption": "最低位次组 1,2,4 优于 1,3,4，第 32 页" },
+            { "kind": "smiles", "smiles": "CC1C(C)CCCC1CC", "label": "1-乙基-2,3-二甲基环己烷", "caption": "第 32 页" },
+            { "kind": "smiles", "smiles": "CC(C)CC(C)C1CCC1", "label": "2-环丁基-4-甲基戊烷", "caption": "链烃碳数多于环碳数时以链烃为母体，第 32 页" }
+          ],
+          "sourcePages": [29, 30, 31, 32]
+        }
+      ]
+    },
+    {
+      "id": "ch00-sec-03",
+      "title": "三、含特性基团化合物命名与 CCS2017 规则更新",
+      "overview": "多官能团分子确定主体基团的优先顺序、编号起点及 1 位省略规范。",
+      "sourcePages": [35, 36, 37, 39, 40, 41, 42, 43, 44],
+      "points": [
+        {
+          "id": "ch00-kp-05",
+          "title": "主体基团优先次序与多官能团编号规则",
+          "summary": "多特性基团化合物只能选择一个最高优先次序基团作后缀（主体基团），其余作为前缀取代基。",
+          "keyRules": [
+            "卤素、硝基(-NO2)、亚硝基(-NO) 只能作为前缀取代基，不能作后缀（第 35 页）。",
+            "主体基团优先次序（由高到低）：羧酸 > 磺酸 > 酸酐 > 酯 > 酰卤 > 酰胺 > 腈 > 醛 > 酮 > 醇 > 酚 > 巯醇 > 胺 > 醚 > 硫醚（第 35 页）。",
+            "碳碳双键与叁键不作为特性基团；处于主链中时以“…烯/…炔”置于词根后、主体基团之前（第 36 页）。",
+            "编号首先使主体基团位次最低；醛基、羧基、酰卤、酯、酸酐、酰胺作主体基团时，编号 1 位不需标注（第 37、39 页）。",
+            "CCS2017 变化点：母体氢化物扩展到杂原子链；优先选最长碳链；位次紧跟不饱和键与特性基团名称；取代基排序统一用英文字母顺序（第 44 页）。"
+          ],
+          "highlights": [
+            { "phrase": "卤素、硝基(-NO2)、亚硝基(-NO) 只能作为前缀取代基", "hint": "永不作后缀" },
+            { "phrase": "羧酸 > 磺酸 > 酸酐 > 酯 > 酰卤 > 酰胺 > 腈 > 醛 > 酮 > 醇 > 酚 > 巯醇 > 胺 > 醚 > 硫醚", "hint": "主体基团优先级" },
+            { "phrase": "醛基、羧基、酰卤、酯、酸酐、酰胺作主体基团时，编号 1 位不需标注", "hint": "端基官能团省略 1 位" }
+          ],
+          "structures": [
+            { "kind": "smiles", "smiles": "CC(C)CCC(C)O", "label": "5-甲基己-2-醇", "caption": "羟基优先决定编号为 2 位，第 40 页" },
+            { "kind": "smiles", "smiles": "C#CCCCO", "label": "戊-4-炔-1-醇", "caption": "醇优先于炔，故醇取 1 位，第 40 页" },
+            { "kind": "smiles", "smiles": "CC(C)CC(CC)C=O", "label": "2-乙基-4-甲基戊醛", "caption": "醛基 1 位不标注，第 40 页" },
+            { "kind": "smiles", "smiles": "O=CCC(=O)O", "label": "3-氧亚基丙酸", "caption": "羧酸优先于醛酮，醛氧作氧亚基前缀，第 41 页" },
+            { "kind": "smiles", "smiles": "O=C(O)CC(O)C(=O)O", "label": "2-羟基丁二酸（酒石酸）", "caption": "第 42 页" }
+          ],
+          "sourcePages": [35, 36, 37, 39, 40, 41, 42, 43, 44]
+        }
+      ]
+    }
+  ],
+  "reactions": [],
+  "quizzes": [
+    {
+      "id": "ch00-q01",
+      "chapterId": "ch00",
+      "type": "nomenclature",
+      "stem": "按照系统命名法，CH3-CH(CH3)-CH2-C(CH3)3 的正确名称及编号依据是？",
+      "stemStructures": [
+        { "kind": "smiles", "smiles": "CC(C)CC(C)(C)C", "label": "待命名烷烃" }
+      ],
+      "options": [
+        { "id": "A", "text": "2,4,4-三甲基戊烷（按取代基位次之和最小）" },
+        { "id": "B", "text": "2,2,4-三甲基戊烷（按最低位次组原则，2,2,4 小于 2,4,4）" },
+        { "id": "C", "text": "1,1,1,3-四甲基丁烷" },
+        { "id": "D", "text": "2-甲基-4,4-二甲基戊烷" }
+      ],
+      "correctOptionId": "B",
+      "explanation": "依据课件第 23–24 页“最低位次组”原则，比较位次组 (2,2,4) 与 (2,4,4)，第一位相同比第二位，2 小于 4，故命名为 2,2,4-三甲基戊烷。",
+      "relatedKnowledgeId": "ch00-kp-03",
+      "sourcePages": [23, 24]
+    },
+    {
+      "id": "ch00-q02",
+      "chapterId": "ch00",
+      "type": "nomenclature",
+      "stem": "英文名称中下列哪个词缀参与取代基的英文字母排列顺序？",
+      "options": [
+        { "id": "A", "text": "di-（二）" },
+        { "id": "B", "text": "tert-（叔）" },
+        { "id": "C", "text": "sec-（仲）" },
+        { "id": "D", "text": "iso-（异）与 cyclo-（环）" }
+      ],
+      "correctOptionId": "D",
+      "explanation": "课件第 27 页明确指出：di-, tri-, tetra-, sec-, tert- 词缀不参与取代基排序；iso-, cyclo- 等词缀参与取代基排序。",
+      "relatedKnowledgeId": "ch00-kp-03",
+      "sourcePages": [27]
+    },
+    {
+      "id": "ch00-q03",
+      "chapterId": "ch00",
+      "type": "nomenclature",
+      "stem": "化合物 HC≡C-CH2-CH2-CH2-OH 的系统名称是？",
+      "stemStructures": [
+        { "kind": "smiles", "smiles": "C#CCCCO", "label": "HC≡C-CH2-CH2-CH2-OH" }
+      ],
+      "options": [
+        { "id": "A", "text": "5-羟基戊-1-炔" },
+        { "id": "B", "text": "戊-1-炔-5-醇" },
+        { "id": "C", "text": "戊-4-炔-1-醇" },
+        { "id": "D", "text": "1-羟基戊-4-炔" }
+      ],
+      "correctOptionId": "C",
+      "explanation": "课件第 36、40 页：碳碳叁键不作为特性基团，羟基(-OH)为主体基团作后缀，编号优先使主体基团位次最低，故命名为戊-4-炔-1-醇 (pent-4-yn-1-ol)。",
+      "relatedKnowledgeId": "ch00-kp-05",
+      "sourcePages": [36, 40]
+    },
+    {
+      "id": "ch00-q04",
+      "chapterId": "ch00",
+      "type": "nomenclature",
+      "stem": "化合物 OHC-CH2-COOH 按照主体基团优先次序规则应命名为？",
+      "stemStructures": [
+        { "kind": "smiles", "smiles": "O=CCC(=O)O", "label": "OHC-CH2-COOH" }
+      ],
+      "options": [
+        { "id": "A", "text": "3-氧亚基丙酸" },
+        { "id": "B", "text": "2-羧基乙醛" },
+        { "id": "C", "text": "3-甲酰基丙酸" },
+        { "id": "D", "text": "丙酮酸" }
+      ],
+      "correctOptionId": "A",
+      "explanation": "课件第 35、41 页：羧酸优先级高于醛，故羧基为主体基团（丙酸，C1）；3 位碳上的醛基氧作为氧亚基(oxo)前缀，命名为 3-氧亚基丙酸 (3-oxopropanoic acid)。",
+      "relatedKnowledgeId": "ch00-kp-05",
+      "sourcePages": [35, 41]
+    },
+    {
+      "id": "ch00-q05",
+      "chapterId": "ch00",
+      "type": "nomenclature",
+      "stem": "以下关于 CCS2017 命名规则中特性基团定位与编号省略的说法，正确的是？",
+      "options": [
+        { "id": "A", "text": "卤素和硝基在仅存在自身时可以作为母体后缀" },
+        { "id": "B", "text": "醛基、羧基、酰卤、酯、酸酐、酰胺作主体基团时，编号 1 位不需标注" },
+        { "id": "C", "text": "醇作主体基团时，1 位羟基也不需要标注位次" },
+        { "id": "D", "text": "位次数字应写在整个化合物名称的最前方，如 1-戊-4-炔醇" }
+      ],
+      "correctOptionId": "B",
+      "explanation": "课件第 35、39、44 页：卤素、硝基、亚硝基只能作前缀；醛基、羧基、酰卤、酯、酸酐、酰胺作主体基团时 1 位不需标注，其它特性基团作母体时需标注编号，且位次标注紧跟不饱和键与特性基团名称。",
+      "relatedKnowledgeId": "ch00-kp-05",
+      "sourcePages": [35, 39, 44]
+    },
+    {
+      "id": "ch00-q06",
+      "chapterId": "ch00",
+      "type": "nomenclature",
+      "stem": "下列化合物中，“烯丙基”对应的正确结构简式是？",
+      "options": [
+        { "id": "A", "text": "CH2=CH-", "structure": { "kind": "smiles", "smiles": "C=C", "label": "乙烯基母体示意图" } },
+        { "id": "B", "text": "CH3-CH=CH-" },
+        { "id": "C", "text": "CH2=CH-CH2-" },
+        { "id": "D", "text": "C6H5-CH2-" }
+      ],
+      "correctOptionId": "C",
+      "explanation": "课件第 8 页明确区分：CH2=CH- 为乙烯基(vinyl)；CH3-CH=CH- 为丙-1-烯基（中文俗称丙烯基）；CH2=CH-CH2- 为丙-2-烯基（中文俗称烯丙基 allyl）。",
+      "relatedKnowledgeId": "ch00-kp-01",
+      "sourcePages": [8]
+    }
+  ],
+  "figureAuditList": [
+    {
+      "pageNumber": 22,
+      "reason": "包含最长碳链与等长碳链分支虚线框选示例图（母体壬烷/庚烷对比）",
+      "recommendedAssetKind": "figureImage",
+      "priority": "medium"
+    },
+    {
+      "pageNumber": 28,
+      "reason": "低文字页（chars=0, contentImgs=1），为纯图片取代基排序/烷烃命名示例页，需核对裁图确认内容",
+      "recommendedAssetKind": "figureImage",
+      "priority": "high"
+    },
+    {
+      "pageNumber": 33,
+      "reason": "低文字页（chars=21），包含“用系统命名法命名下列化合物”的纯图形环烷烃/烯烃练习题",
+      "recommendedAssetKind": "figureImage",
+      "priority": "high"
+    },
+    {
+      "pageNumber": 38,
+      "reason": "低文字页（chars=0, contentImgs=1），含多官能团命名示例图片，需阶段 2 核对导出",
+      "recommendedAssetKind": "figureImage",
+      "priority": "high"
+    }
+  ]
+}
